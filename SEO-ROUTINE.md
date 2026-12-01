@@ -134,7 +134,7 @@ Queue extension (23 Oct). Topics marked (ask) need the owner to confirm we make 
 - [x] how to request and evaluate a nonwoven sample: SKIPPED (16 Nov), already covered by /guides/how-to-test-a-nonwoven-felt-sample.
 
 Queue extension (16 Nov, keyword check). Every topic above that is still unticked needs the owner to confirm what we make (recycled PET, building acoustic felt, appliance insulation, mattress felt), so the queue was stalled. SERP check on 16 Nov added these; the first two use products and claims already on the site:
-- [ ] geotextile for pipeline and cable protection India (bedding, padding, coating protection; we have the /products/geotextile/pipeline-cable-protection-geotextile product and no guide yet; SERP is mostly foreign pages and PDFs, only a few Indian pages)
+- [x] geotextile for pipeline and cable protection India (18 Nov) -> /guides/geotextile-pipeline-cable-protection-india
 - [ ] how long nonwoven geotextile lasts: what decides its life (polymer, sunlight before cover, burial conditions, chemistry). No years promised. Informational, high search interest.
 - [ ] (ask) paving fabric under asphalt overlays, India (bitumen-absorbing nonwoven interlayer, reflective crack control). SERP is manufacturer product pages. Needs the owner to confirm we make a paving-grade nonwoven (bitumen retention, heat stability) before anything is written; skip until answered.
 Checked and NOT added: "needle punched felt supplier Jaipur" (crowded with local Jaipur makers and traders; /india and /needle-punched-felt-india already cover it) and "geotextile for river bank and flood embankments" (overlaps the gabion, geobag and hill slope guides).
