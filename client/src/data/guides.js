@@ -4657,6 +4657,115 @@ export const guides = [
     ],
   },
   {
+    slug: 'how-long-nonwoven-geotextile-lasts-india',
+    title: 'How long does nonwoven geotextile last: what decides its life, and why we give no number',
+    seoTitle: 'How Long Does Nonwoven Geotextile Last',
+    description:
+      'What decides how long nonwoven geotextile lasts in the ground or in the sun in India: polymer, sunlight, soil chemistry, installation damage. No years promised.',
+    readMins: 7,
+    published: '2026-12-02',
+    intro:
+      'Buyers often ask how many years a nonwoven geotextile will last. There is no honest single answer, because the life of a geotextile is not a property of the fabric alone. It depends on the polymer, how long it sees sunlight before it is covered, the chemistry of the soil and water, the temperature, and how well it survives being installed. Any figure on a web page is for someone else’s fabric under someone else’s conditions. This guide lists what decides life, so you can ask the right questions, and says what we do and do not state.',
+    sections: [
+      {
+        h: 'Buried and exposed are two different questions',
+        p: [
+          'A geotextile buried under stone and soil is protected from light and from most oxygen, and ages slowly. A geotextile left exposed to sunlight ages much faster. Much of the avoidable damage comes not from years in the ground but from weeks on the surface before the cover goes on. That is why the install guides say to cover soon after laying; see [how to install nonwoven geotextile](/guides/how-to-install-nonwoven-geotextile).',
+        ],
+      },
+      {
+        h: 'What decides how long it lasts',
+        table: {
+          head: ['Factor', 'What it does', 'What to tell the supplier or the engineer'],
+          rows: [
+            ['Sunlight before cover', 'Prolonged UV weakens synthetic fibre, polypropylene in particular', 'How long the fabric will lie uncovered on site'],
+            ['Polymer', 'Polypropylene resists alkalis and most soil chemicals; polyester has more heat margin and handles hot bitumen better', 'The job, the soil and the temperature the fabric will see'],
+            ['Soil and water chemistry', 'Strongly alkaline ground, such as fresh lime or cement-treated soil, and aggressive water can attack some fibres more than others', 'The pH and salts, if known'],
+            ['Temperature', 'Heat speeds ageing and softens polypropylene sooner than polyester', 'The highest temperature at the fabric, for example hot mix or a heated pipe'],
+            ['Installation damage', 'Tears and punctures while laying and filling often cost more life than ageing does', 'How the fill is placed and what stone goes on top'],
+            ['The job it does', 'A filter that clogs, or a fabric that is stressed beyond what it was chosen for, fails earlier than one that is not', 'The function, the load and the soil it filters'],
+          ],
+        },
+        p: [
+          'Rot and biological attack are not the usual cause of failure for polypropylene and polyester, which is why they are used in buried work, but that does not mean they last forever.',
+        ],
+      },
+      {
+        h: 'What a design life actually is',
+        p: [
+          'When an engineer sets a design life for a structure, such as a road or a drain, the geotextile is one component of it. The figure comes from the design and from laboratory ageing tests on the fabric, run by an independent laboratory, not from the supplier’s promise. Tests such as UV exposure, and the chemical resistance of the polymer, are named in [geotextile test methods explained](/guides/geotextile-test-methods-explained). Confirm the current edition of any standard with your engineer.',
+        ],
+      },
+      {
+        h: 'Signs a geotextile is failing early',
+        list: [
+          'Tears at overlaps, seams or fixing points',
+          'Fabric that has gone brittle or crumbles, after a long time uncovered',
+          'A filter that has clogged, so the drain no longer drains',
+          'Colour change and chalking on fabric left in the sun',
+          'Punctures where stone has been placed from height',
+        ],
+        p: [
+          'Most of these are laying and cover problems, not fabric defects. Careful placing and quick cover usually matter more for life than a heavier fabric does.',
+        ],
+      },
+      {
+        h: 'How to get a sensible answer from a supplier',
+        list: [
+          'Say how long the fabric will be uncovered, and whether it will be exposed in service',
+          'Give the soil and water chemistry, if known, and the temperature',
+          'Name the function and the structure’s design life, as the engineer set it',
+          'Ask which test data exists for the polymer and the weight, and from which laboratory',
+          'Ask for a sample and confirm the specification against it before you order in bulk',
+        ],
+        p: [
+          'Be wary of a supplier who gives a number of years without asking any of these.',
+        ],
+      },
+      {
+        h: 'What we state, and what we do not',
+        p: [
+          'We make needle punched and thermal bonded nonwoven fabric in polyester and polypropylene, virgin and recycled. We do not state a design life or a warranty period for any fabric on this page, and we do not quote a figure in years. Tell us the conditions and the specification, and we will say whether the material we make suits them. Test reports come from an independent laboratory, and the current edition of any standard should be confirmed with your engineer. Send the details through the [enquiry form](/contact#enquiry). Samples are free, to any location.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How long does nonwoven geotextile last?',
+        a: 'There is no single figure. It depends on the polymer, how long it is exposed to sunlight before cover, the soil and water chemistry, the temperature and how well it survives installation. Buried fabric ages slowly; exposed fabric ages much faster.',
+      },
+      {
+        q: 'How long can geotextile be left in the sun?',
+        a: 'As short a time as possible. Prolonged sunlight weakens synthetic fibre, polypropylene in particular, so the specification normally limits how long it can stay uncovered. Keep rolls wrapped until use.',
+      },
+      {
+        q: 'Does geotextile rot underground?',
+        a: 'Polypropylene and polyester are not attacked by rot or biological activity in the way natural fibres are, which is why they are used in buried work. They can still age from sunlight, heat and chemistry.',
+      },
+      {
+        q: 'Which lasts longer, polyester or polypropylene?',
+        a: 'Neither is longer in every case. Polypropylene resists alkalis and most soil chemicals; polyester has more heat margin. The right one depends on the soil, the temperature and the job. See polyester vs polypropylene.',
+      },
+      {
+        q: 'Do you give a warranty or design life for your geotextile?',
+        a: 'No. We do not state a warranty or a design life in years. Tell us the conditions and the specification, and we will say whether the material suits them.',
+      },
+      {
+        q: 'How do I check how a geotextile ages?',
+        a: 'Ask for ageing test data, such as UV exposure and chemical resistance, from an independent laboratory for the polymer and weight you plan to buy, and confirm the standard edition with your engineer.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: [
+      'polyester-vs-polypropylene-nonwoven',
+      'how-to-install-nonwoven-geotextile',
+      'geotextile-test-methods-explained',
+    ],
+  },
+  {
     slug: 'rolls-per-container-nonwoven-felt-india',
     title: 'How many felt rolls fit in a 20 ft or 40 ft container: the method, not a number',
     seoTitle: 'Felt Rolls per 20 ft and 40 ft Container',
