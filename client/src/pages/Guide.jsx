@@ -5,6 +5,7 @@ import PageHero from '../components/PageHero.jsx';
 import Faq from '../components/Faq.jsx';
 import RichText from '../components/RichText.jsx';
 import RollCalculator from '../components/RollCalculator.jsx';
+import ContainerCalculator from '../components/ContainerCalculator.jsx';
 import ProductCard, { ProductGrid } from '../components/ProductCard.jsx';
 import { useCatalogue } from '../CatalogueContext.jsx';
 import { guideBySlug, guides, GUIDES_PUBLISHED } from '../data/guides.js';
@@ -195,6 +196,7 @@ export default function Guide() {
                     ))
                   : null}
                 {s.tool === 'roll-calculator' ? <RollCalculator /> : null}
+                {s.tool === 'container-calculator' ? <ContainerCalculator /> : null}
               </section>
             ))}
 

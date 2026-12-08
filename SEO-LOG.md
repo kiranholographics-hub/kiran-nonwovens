@@ -38,6 +38,25 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
+## 8 Dec 2026 (Tuesday: rolls per container calculator)
+
+- Rank check: in the engine we checked, queries like "how many geotextile rolls fit in a 40 ft
+  container" have no direct answer on any site. The domain's only visible page there is the roll
+  calculator. A tool fills this gap better than another article.
+- New tool `client/src/components/ContainerCalculator.jsx`, added at the top of
+  /guides/rolls-per-container-nonwoven-felt-india (section `tool: 'container-calculator'`, hook in
+  `Guide.jsx`). Inputs: container (20 ft, 40 ft, 40 ft high cube; typical inside sizes), GSM,
+  width (= roll length), length on the roll, thickness, core diameter, optional measured diameter,
+  weight limit. Output: estimated diameter, roll weight, along × across × high, rolls by space,
+  rolls by weight, the lower of the two, and the load's weight and area. It is labelled as an
+  upper limit, and the forwarder confirms the plan. No rolls-per-container figure is claimed for
+  our felt.
+- Guide: new title/seoTitle "Rolls per Container Calculator (20 ft, 40 ft)", a high cube row,
+  2 FAQs (calculator, high cube), updated 2026-12-08. The roll weight calculator now links to it.
+- Checks: build (93 pages), smoke passed, lint passed, browser check at 390 px (40 ft = 72 rolls
+  for 200 GSM 5.2 × 50 m; switches to the weight limit at high GSM; no horizontal scroll).
+- After deploy: request indexing for the guide URL.
+
 ## 16 Nov 2026 (Monday: rank check + calculator upgrade)
 
 - Rank check (web search): **/guides/geotextile-gsm-for-road-construction-india is now #1** for
