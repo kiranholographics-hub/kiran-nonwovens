@@ -2584,7 +2584,7 @@ export const guides = [
         h: 'Roll calculator',
         tool: 'roll-calculator',
         p: [
-          'Enter the GSM, the roll width and length, and the area you need to cover. The figures update as you type. The formula behind them is set out below, with worked examples for 5.0 m and 5.2 m wide rolls.',
+          'Enter the GSM, the roll width and length, and the area you need to cover. The figures update as you type. The formula behind them is set out below, with worked examples for 5.0 m and 5.2 m wide rolls. To see how many of these rolls fit in a 20 ft or 40 ft container, use the [rolls per container calculator](/guides/rolls-per-container-nonwoven-felt-india).',
         ],
       },
       {
@@ -4658,15 +4658,23 @@ export const guides = [
   },
   {
     slug: 'rolls-per-container-nonwoven-felt-india',
-    title: 'How many felt rolls fit in a 20 ft or 40 ft container: the method, not a number',
-    seoTitle: 'Felt Rolls per 20 ft and 40 ft Container',
+    updated: '2026-12-08',
+    title: 'Rolls per container calculator: how many felt or geotextile rolls fit in a 20 ft or 40 ft',
+    seoTitle: 'Rolls per Container Calculator (20 ft, 40 ft)',
     description:
-      'How to work out how many wide nonwoven felt or geotextile rolls fit in a 20 ft or 40 ft container: roll weight, diameter, fit along and across, and weight limit.',
+      'Free calculator: how many felt or geotextile rolls fit in a 20 ft, 40 ft or 40 ft high cube container, from GSM, width, length and thickness, with a weight check.',
     readMins: 7,
     published: '2026-11-16',
     intro:
-      'Buyers ask early how many rolls go in one container. There is no single answer, because it depends on the roll diameter, the roll weight and the way the container is loaded. This page gives the method, so you can work it out for your own specification, and says what to confirm with your freight forwarder. It does not give a rolls-per-container figure for our felt: that figure follows the specification, and a loading plan belongs to the forwarder.',
+      'Buyers ask early how many rolls go in one container. There is no single answer, because it depends on the roll diameter, the roll weight and the way the container is loaded. This page gives a calculator and the method behind it, so you can work it out for your own specification, and says what to confirm with your freight forwarder. It does not give a rolls-per-container figure for our felt: that figure follows the specification, and a loading plan belongs to the forwarder.',
     sections: [
+      {
+        h: 'Rolls per container calculator',
+        tool: 'container-calculator',
+        p: [
+          'Pick the container and enter the roll specification. The calculator estimates the roll diameter from the core, the thickness and the length of fabric on the roll, or uses the diameter you measured. It then counts the rolls that fit by space and by weight, and shows the lower of the two. The method behind it is set out step by step below.',
+        ],
+      },
       {
         h: 'The roll is a long cylinder, and that changes the layout',
         p: [
@@ -4680,10 +4688,11 @@ export const guides = [
           rows: [
             ['20 ft standard', 'about 5.9 m', 'about 2.35 m', 'about 2.39 m'],
             ['40 ft standard', 'about 12.0 m', 'about 2.35 m', 'about 2.39 m'],
+            ['40 ft high cube', 'about 12.0 m', 'about 2.35 m', 'about 2.69 m'],
           ],
         },
         p: [
-          'These are typical inside dimensions. Containers vary a little by owner and type, and a high-cube container is taller. Check the figures for the container you are given.',
+          'These are typical inside dimensions. Containers vary a little by owner and type. The extra 0.3 m of a high cube adds a layer only when it is more than one roll diameter; for a 0.37 m roll it does not, for a 0.25 m roll it does. Check the figures for the container you are given.',
         ],
       },
       {
@@ -4763,6 +4772,14 @@ export const guides = [
       {
         q: 'Can I get narrower rolls to load differently?',
         a: 'Yes, rolls can be cut narrower than 5.0 m. Tell us the width that suits your site handling and your container plan when you send the enquiry.',
+      },
+      {
+        q: 'Is there a calculator for rolls per container?',
+        a: 'Yes, at the top of this page. Enter the GSM, width, length on the roll, thickness and core diameter, pick a 20 ft, 40 ft or 40 ft high cube container, and it estimates the roll diameter and the rolls that fit by space and by weight. It is an upper limit; the forwarder confirms the real loading plan.',
+      },
+      {
+        q: 'Does a 40 ft high cube take more felt rolls?',
+        a: 'Only if the extra height of about 0.3 m is more than one roll diameter, so it adds a layer for thin rolls but not for thick ones. Try both containers in the calculator with your roll diameter.',
       },
       {
         q: 'Do you give a rolls-per-container figure?',
