@@ -126,7 +126,7 @@ Queue extension (23 Oct). Topics marked (ask) need the owner to confirm we make 
 - [x] painter's felt / floor protection mat: SKIPPED, owner said no (23 Oct). Do not write it.
 - [x] exhibition carpet / needle punched event carpet India (owner said yes, 23 Oct) (25 Oct)
 - [x] craft and DIY coloured felt sheets: SKIPPED, owner said no (23 Oct). Do not write it.
-- [ ] felt thickness vs GSM: how they relate
+- [x] felt thickness vs GSM: how they relate (10 Dec) -> /guides/felt-thickness-vs-gsm (with density calculator)
 - [x] how to read a nonwoven test report (what each line means) (5 Nov): geotextile side covered in /guides/geotextile-test-methods-explained; a felt-only version only if Search Console asks for it
 - [x] what decides the price of needle punched felt (factors only, no prices) (11 Nov) -> /guides/needle-punched-felt-price-factors-india
 - [x] FOB, CIF and other Incoterms for buying nonwovens from India: SKIPPED (16 Nov), already covered by /guides/incoterms-nonwoven-felt-india.

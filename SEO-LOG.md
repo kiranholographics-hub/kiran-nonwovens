@@ -38,6 +38,23 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
+## 10 Dec 2026 (Thursday: thickness vs GSM guide + density calculator)
+
+- Container calculator merged and deployed on 9 Dec (PR #86, deploy success). Live check: new
+  title and the calculator render on the live page. Indexing requested by the owner.
+- New guide /guides/felt-thickness-vs-gsm (queue item "felt thickness vs GSM"), with a third
+  tool `client/src/components/DensityCalculator.jsx` (`tool: 'density-calculator'`): GSM and
+  measured thickness give bulk density (GSM ÷ mm = kg/m³), fibre share and porosity (polyester
+  1,380, PP 910 kg/m³, the same figures as the PP vs polyester guide), and the thickness at
+  another GSM. Covers why the same GSM differs in thickness, ISO 9073-2 (bulky nonwovens
+  definition), ISO 9863-1 at 2 kPa and ASTM D5199, which number to specify per use, 6 FAQs. No
+  thickness is claimed for our felt; examples are arithmetic only.
+- Links in: GSM guide (density paragraph), sample-checking guide (thickness row).
+- Off-page: offpage/2026-12-10-calculator-outreach.md (forwarder and export blogs for the
+  container tool, textile and acoustic pages for the density tool, two Quora answers).
+- Checks: build (94 pages), smoke passed, lint passed, browser check at 390 px, no errors.
+- After deploy: request indexing for /guides/felt-thickness-vs-gsm.
+
 ## 8 Dec 2026 (Tuesday: rolls per container calculator)
 
 - Rank check: in the engine we checked, queries like "how many geotextile rolls fit in a 40 ft
