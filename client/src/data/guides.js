@@ -140,7 +140,7 @@ export const guides = [
       {
         h: 'GSM, thickness and density are three different numbers',
         p: [
-          'Thickness is measured in millimetres. Density is how much fibre is packed into that thickness. Two fabrics with the same GSM can have different thicknesses depending on the fibre, the needling or bonding, and how much loft is left in the web.',
+          'Thickness is measured in millimetres. Density is how much fibre is packed into that thickness. Two fabrics with the same GSM can have different thicknesses depending on the fibre, the needling or bonding, and how much loft is left in the web. The arithmetic that links the three, with a calculator, is in [felt thickness vs GSM](/guides/felt-thickness-vs-gsm).',
           'That is why a good specification gives GSM and thickness together — and, where it matters, the density or the feel you are after (soft and lofty, or firm and dense).',
         ],
       },
@@ -5073,7 +5073,7 @@ export const guides = [
         table: {
           head: ['What to check', 'How', 'Why it matters'],
           rows: [
-            ['Thickness', 'Measure at several points, under the same light pressure each time', 'Two felts of one weight can differ in loft'],
+            ['Thickness', 'Measure at several points, under the same light pressure each time', 'Two felts of one weight can differ in loft; see [felt thickness vs GSM](/guides/felt-thickness-vs-gsm)'],
             ['Feel and body', 'Handle it, fold it, pull it', 'Firmness decides how it drapes, cuts and holds shape'],
             ['Surface and edge', 'Look at the face; cut an edge', 'Fraying and fuzz show up at the cutting step'],
             ['Colour', 'Compare under your own lighting, against your reference', 'Colour looks different under a shop light and a window'],
@@ -5459,6 +5459,145 @@ export const guides = [
       'geotextile/pipeline-cable-protection-geotextile',
     ],
     relatedGuides: ['geotextile-canal-pond-lining-india', 'geotextile-landfill-mining-india', 'woven-vs-nonwoven-geotextile', 'geotextile-test-methods-explained'],
+  },
+  {
+    slug: 'felt-thickness-vs-gsm',
+    title: 'Felt thickness vs GSM: how weight, thickness and density relate',
+    seoTitle: 'Felt Thickness vs GSM (with Density Calculator)',
+    description:
+      'How GSM and thickness relate in needle punched felt and geotextile: density = GSM ÷ thickness, why it varies, how thickness is measured, and a free calculator.',
+    readMins: 6,
+    published: '2026-12-10',
+    intro:
+      'Buyers often ask "how thick is 300 GSM felt?" There is no fixed answer, because GSM is weight and thickness is a separate measurement. What links them is density, and one line of arithmetic turns any two of the three into the third. This page gives that line, a calculator, the reasons the same GSM can come out at different thicknesses, and how to write both numbers into a specification.',
+    keyPoints: [
+      'GSM is weight per square metre; thickness is in millimetres; density links them.',
+      'Bulk density in kg/m³ = GSM ÷ thickness in mm. A 300 GSM felt that measures 3 mm is 100 kg/m³.',
+      'The same GSM can be thin and firm or thick and soft, depending on fibre, needling and finish.',
+      'Thickness changes with the pressure it is measured under, so name the method and the pressure.',
+    ],
+    sections: [
+      {
+        h: 'GSM, thickness and density calculator',
+        tool: 'density-calculator',
+        p: [
+          'Enter the GSM and a measured thickness. The calculator gives the bulk density, the share of the felt that is fibre and the share that is air, and the thickness another GSM would have at the same density. It is arithmetic on your figures, not a property of any one felt.',
+        ],
+      },
+      {
+        h: 'The one line that links them',
+        p: [
+          'GSM is grams per square metre. Divide it by the thickness and you get mass per volume. Because 1 g/m² spread over 1 mm is 1 kg/m³, the units fall out neatly: bulk density in kg/m³ is simply GSM divided by the thickness in millimetres. Turn it round and you get the other two.',
+        ],
+        list: [
+          'Density (kg/m³) = GSM ÷ thickness (mm)',
+          'Thickness (mm) = GSM ÷ density (kg/m³)',
+          'GSM = density (kg/m³) × thickness (mm)',
+          'Example: 300 GSM at 3 mm = 100 kg/m³. The same 300 GSM at 2 mm = 150 kg/m³: same weight, firmer felt',
+        ],
+      },
+      {
+        h: 'How much of a felt is air',
+        p: [
+          'A needle punched felt is mostly air between the fibres. Divide the bulk density by the density of the fibre itself to get the share that is fibre. Polyester fibre is about 1,380 kg/m³ and polypropylene about 910 kg/m³ (see [polyester vs polypropylene](/guides/polyester-vs-polypropylene-nonwoven)).',
+          'A polyester felt at 100 kg/m³ is therefore about 7% fibre and 93% air by volume. That open structure is what lets felt cushion, filter, drain and absorb sound, and it is also why the thickness reading moves when you press on it.',
+        ],
+        table: {
+          head: ['Bulk density', 'Polyester: fibre share', 'Polypropylene: fibre share', 'How it tends to feel'],
+          rows: [
+            ['50 kg/m³', 'about 3.6%', 'about 5.5%', 'Soft, lofty, compresses easily'],
+            ['100 kg/m³', 'about 7.2%', 'about 11%', 'Medium body'],
+            ['200 kg/m³', 'about 14.5%', 'about 22%', 'Firm, dense'],
+          ],
+        },
+      },
+      {
+        h: 'Why the same GSM comes out at different thicknesses',
+        list: [
+          'Needling: more needle punches per square centimetre, or deeper needling, pack the fibres tighter and make the felt thinner and firmer at the same weight. See [needle punched vs thermal bonded](/guides/needle-punched-vs-thermal-bonded-nonwoven)',
+          'Fibre: polypropylene is lighter than polyester, so at the same GSM and the same packing it fills more volume',
+          'Fibre fineness and crimp: finer and more crimped fibre holds more loft',
+          'Finishing: calendering or heat-setting presses the surface and reduces thickness; a thermal bonded felt sets its loft with heat',
+          'Recovery after rolling: a felt wound tight on a roll can read thinner straight off the roll than after it has relaxed',
+        ],
+        p: [
+          'So a thickness figure without the weight, or a weight without the thickness, does not describe a felt. The pair does, along with the fibre.',
+        ],
+      },
+      {
+        h: 'Thickness depends on how it is measured',
+        p: [
+          'A felt is compressible, so its thickness is always "thickness under some pressure". The standards fix that pressure so two laboratories get the same reading. For nonwovens, ISO 9073-2 sets the method, with a separate procedure for bulky nonwovens, defined as those that compress by 20% or more when the pressure rises from 0.1 to 0.5 kPa. For geotextiles, ISO 9863-1 measures thickness at 2 kPa as the standard reading, and ASTM D5199 is the common US method; designs sometimes also ask for thickness at higher pressures. See [geotextile test methods explained](/guides/geotextile-test-methods-explained).',
+          'For a quick check at your own desk, measure several points with the same light pressure each time and compare like with like. A reading taken by squeezing with calipers will be thinner than a standard reading. Our [sample checking guide](/guides/how-to-test-a-nonwoven-felt-sample) sets out a simple routine.',
+        ],
+      },
+      {
+        h: 'Which number to specify',
+        table: {
+          head: ['Use', 'Number that matters most', 'Why'],
+          rows: [
+            ['Geotextile for roads, drainage and lining', 'GSM with the design properties', 'Designs specify mass per area, strength, puncture and permeability; thickness is a check. See [geotextile GSM for road construction](/guides/geotextile-gsm-for-road-construction-india)'],
+            ['Acoustic and thermal felt', 'Thickness and density', 'Sound absorption and insulation follow thickness and how open the felt is'],
+            ['Padding, underlay and packaging felt', 'Thickness and how firm it feels', 'The part has a gap to fill and a load to cushion'],
+            ['Felt moulded or laminated into parts', 'GSM, thickness and density together', 'All three change how the felt forms in the tool'],
+          ],
+        },
+        p: [
+          'Whichever leads, write all three with tolerances, the fibre, and the method and pressure for thickness. Then the sample and the bulk can be checked against the same numbers.',
+        ],
+      },
+      {
+        h: 'What to send us',
+        list: [
+          'The application, and what the felt has to do',
+          'Target GSM with a tolerance',
+          'Target thickness with a tolerance, and the method or pressure you measure it under',
+          'Fibre: polyester, polypropylene or a blend',
+          'Width, roll length and colour',
+          'A sample of the felt you use now, if you have one: we can measure it and match it',
+        ],
+        p: [
+          'We make felt and geotextile from 100 to 1200 GSM, with thickness and density set for each order. Send the figures through the [enquiry form](/contact#enquiry). For what the weight number means on its own, see [GSM in nonwoven fabric](/guides/gsm-in-nonwoven-fabric).',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How thick is 300 GSM felt?',
+        a: 'It depends on the density. At 100 kg/m³ it is about 3 mm; at 150 kg/m³ about 2 mm; at 60 kg/m³ about 5 mm. The fibre, the needling and the finish set the density, so measure a sample or specify the thickness you need.',
+      },
+      {
+        q: 'How do I convert GSM to thickness?',
+        a: 'You need the density. Thickness in mm = GSM ÷ density in kg/m³. Without the density there is no single conversion, because the same GSM can be made thin and firm or thick and soft.',
+      },
+      {
+        q: 'How do I calculate the density of a felt?',
+        a: 'Divide the GSM by the thickness in millimetres. The answer is the bulk density in kg/m³. For example 400 GSM at 4 mm is 100 kg/m³.',
+      },
+      {
+        q: 'Does a higher GSM always mean a thicker felt?',
+        a: 'Only if the density stays the same. A heavier felt is often needled harder, so it can be denser and not much thicker. Compare GSM and thickness together.',
+      },
+      {
+        q: 'Why does my thickness reading differ from the specification?',
+        a: 'Usually the pressure. Felt compresses, so a reading under a heavier foot or a squeeze with calipers comes out thinner. Measure by the method named in the specification, at several points, after the felt has relaxed off the roll.',
+      },
+      {
+        q: 'Can you make a felt to a set GSM and thickness?',
+        a: 'Yes. GSM, thickness and density are set for each order across our 100–1200 GSM range. Send both figures with tolerances, or a sample to match.',
+      },
+    ],
+    relatedProducts: [
+      'industrial/customised-nonwoven-solutions',
+      'automotive/acoustic-thermal-insulation-felt',
+      'industrial/flooring-underlay-felt',
+    ],
+    relatedGuides: [
+      'gsm-in-nonwoven-fabric',
+      'how-to-test-a-nonwoven-felt-sample',
+      'polyester-vs-polypropylene-nonwoven',
+      'needle-punched-vs-thermal-bonded-nonwoven',
+    ],
   },
 ];
 
