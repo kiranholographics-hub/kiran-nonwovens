@@ -43,8 +43,9 @@ const GUIDES_FOR_AREA = {
     'geotextile-gabion-stone-pitching-india',
     'how-to-install-nonwoven-geotextile',
     'geotextile-under-paver-blocks-india',
+    'how-long-does-geotextile-last',
   ],
-  automotive: ['automotive-nvh-felt-guide', 'automotive-felt-oem-interiors-india'],
+  automotive: ['automotive-nvh-felt-guide', 'automotive-felt-oem-interiors-india', 'felt-thickness-vs-gsm'],
   'apparel-footwear': [
     'nonwoven-fabric-for-footwear-and-apparel',
     'shoulder-pad-nonwoven-fabric-india',
@@ -57,6 +58,7 @@ const GUIDES_FOR_AREA = {
     'luggage-bag-support-felt-india',
     'packaging-protective-felt-india',
     'needle-punched-felt-price-factors-india',
+    'felt-thickness-vs-gsm',
   ],
 };
 const ALWAYS_GUIDES = [
@@ -101,7 +103,11 @@ export default function ExportRegion() {
 
   const guideSlugs = [
     ...new Set([
-      ...regionFocus(region.region).flatMap((f) => GUIDES_FOR_AREA[f] || []),
+      ...regionFocus(region.region)
+        .flatMap((f) => GUIDES_FOR_AREA[f] || [])
+        .slice(0, 3),
+      // Every overseas buyer plans a container, so the calculator is always linked.
+      'rolls-per-container-nonwoven-felt-india',
       ...ALWAYS_GUIDES,
     ]),
   ];

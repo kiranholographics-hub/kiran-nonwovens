@@ -282,7 +282,7 @@ export const guides = [
       {
         h: 'Polypropylene or polyester?',
         p: [
-          'Both are used for needle punched geotextiles. The choice depends on the soil chemistry, temperature and exposure on your site — see our comparison of [polyester and polypropylene nonwoven](/guides/polyester-vs-polypropylene-nonwoven).',
+          'Both are used for needle punched geotextiles. The choice depends on the soil chemistry, temperature and exposure on your site — see our comparison of [polyester and polypropylene nonwoven](/guides/polyester-vs-polypropylene-nonwoven). How each one ages, in sunlight and underground, is set out in [how long geotextile lasts](/guides/how-long-does-geotextile-last).',
         ],
       },
       {
@@ -296,6 +296,7 @@ export const guides = [
           'How long the fabric will be exposed before it is covered',
         ],
         p: [
+          'To turn the area into rolls and weight, use the [geotextile roll calculator](/guides/geotextile-roll-weight-and-coverage); for shipping, the [rolls per container calculator](/guides/rolls-per-container-nonwoven-felt-india).',
           'Follow the project engineer’s installation details for overlaps and cover. Polypropylene is sensitive to prolonged sunlight, so geotextiles are normally covered soon after they are laid; follow the exposure limit in your specification. The [installation guide](/guides/how-to-install-nonwoven-geotextile) covers overlaps, anchoring and cover.',
         ],
       },

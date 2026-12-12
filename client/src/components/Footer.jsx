@@ -71,6 +71,7 @@ export default function Footer() {
               </Link>
             ))}
             <Link to="/guides">Buyer’s guides</Link>
+            <Link to="/guides#calculators">Free calculators</Link>
             <Link to="/contact">Contact</Link>
           </div>
 
