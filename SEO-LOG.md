@@ -38,6 +38,23 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
+## 13 Dec 2026 (Sunday: calculators hub + internal links)
+
+- Geotextile life guide merged and deployed 12 Dec (PR #88); indexing requested.
+- Topic queue: every remaining item needs the owner to confirm the product (recycled PET,
+  building acoustic felt, appliance insulation, mattress felt, paving fabric). Asked the user
+  to check with Sir.
+- /guides: new "Free calculators" strip (id `calculators`) listing every guide with a tool
+  (roll weight, rolls per container, GSM/thickness/density); calculator guides tagged
+  "Calculator" in the list. Footer: "Free calculators" link to /guides#calculators on every
+  page.
+- Region pages (6): guide block now = 3 focus guides + the container calculator + the always
+  guides (before, the slice of 5 never reached the always list). Thickness vs GSM added to the
+  automotive and industrial focus lists, geotextile life to the geotextile list.
+- Hub /guides/nonwoven-geotextile-guide: links to the geotextile life guide and to both
+  geotextile calculators.
+- Checks: build, smoke passed, lint passed, content test passed.
+
 ## 12 Dec 2026 (Saturday: geotextile life guide)
 
 - Thickness vs GSM guide merged and deployed 10 Dec (PR #87); indexing requested by the owner.
