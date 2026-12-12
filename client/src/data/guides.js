@@ -1315,7 +1315,7 @@ export const guides = [
         h: 'Durability underground, and exposure above it',
         p: [
           'Polypropylene and polyester nonwovens are resistant to moisture, rot, biological attack and most soil chemistry, which is why they last in a buried drain. [Polyester vs polypropylene](/guides/polyester-vs-polypropylene-nonwoven) sets out how the two differ.',
-          'Sunlight is the one real weakness. Geotextiles lose strength with prolonged UV exposure, which is why they are specified to be covered soon after they are laid. If your programme means fabric will stay open for an extended period, say so when you enquire so it can be factored into the material and the handling.',
+          'Sunlight is the one real weakness. Geotextiles lose strength with prolonged UV exposure, which is why they are specified to be covered soon after they are laid. [How long geotextile lasts](/guides/how-long-does-geotextile-last) sets out every factor. If your programme means fabric will stay open for an extended period, say so when you enquire so it can be factored into the material and the handling.',
         ],
       },
       {
@@ -3549,7 +3549,7 @@ export const guides = [
       {
         h: 'Sunlight and storage',
         p: [
-          'Synthetic geotextiles weaken under long exposure to sunlight, and polypropylene in particular. Keep rolls wrapped until they are used, unroll only what can be covered soon, and cover laid fabric within the time the specification allows. The [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide) covers how PP and polyester compare.',
+          'Synthetic geotextiles weaken under long exposure to sunlight, and polypropylene in particular ([what decides geotextile life](/guides/how-long-does-geotextile-last)). Keep rolls wrapped until they are used, unroll only what can be covered soon, and cover laid fabric within the time the specification allows. The [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide) covers how PP and polyester compare.',
         ],
       },
       {
@@ -5597,6 +5597,131 @@ export const guides = [
       'how-to-test-a-nonwoven-felt-sample',
       'polyester-vs-polypropylene-nonwoven',
       'needle-punched-vs-thermal-bonded-nonwoven',
+    ],
+  },
+  {
+    slug: 'how-long-does-geotextile-last',
+    title: 'How long does nonwoven geotextile last? What decides its life',
+    seoTitle: 'How Long Does Geotextile Last? What Decides It',
+    description:
+      'What decides the life of a nonwoven geotextile: polymer, sunlight before cover, soil chemistry and temperature, damage when laid, and how durability is tested.',
+    readMins: 7,
+    published: '2026-12-12',
+    intro:
+      '"How many years will this geotextile last?" is a fair question with no single number for an answer. A buried, well-covered geotextile in ordinary soil can outlast the road above it; the same fabric left in the sun for a season can be weak before it is ever covered. This page sets out what actually decides the life, how durability is tested and declared, and what to put in a specification. It does not promise a number of years for any fabric, ours included: that figure comes from the design and from tests on the specific product.',
+    keyPoints: [
+      'Sunlight before cover is the biggest risk. Once buried, a polymer geotextile is protected from it.',
+      'Polypropylene can oxidise and polyester can hydrolyse; soil pH and temperature decide how fast.',
+      'Durability is declared for set conditions, typically natural soil with pH 4 to 9 and soil temperature up to 25 °C.',
+      'Damage during laying and compaction often shortens life more than slow ageing does.',
+    ],
+    sections: [
+      {
+        h: 'The short answer',
+        p: [
+          'A geotextile does not wear out on a calendar. It loses strength through a few known mechanisms, each with a cause you can control or design for: ultraviolet light, oxidation, hydrolysis, and mechanical damage. Remove the sunlight by covering it, keep it within the chemistry and temperature its polymer suits, and lay it without tearing it, and the fabric is expected to last the design life the project sets. That is why durability is written as conditions plus tests, not as a promise of years.',
+        ],
+      },
+      {
+        h: 'What shortens the life of a geotextile',
+        table: {
+          head: ['Cause', 'What happens', 'Which polymer', 'How it is controlled'],
+          rows: [
+            ['Sunlight (UV)', 'Fibres lose strength while the fabric lies exposed', 'Both; polypropylene more', 'Store rolls wrapped, cover laid fabric within the allowed exposure time, UV stabiliser where the design needs it'],
+            ['Oxidation', 'Slow chemical ageing, faster when warm', 'Polypropylene', 'Antioxidant stabilisation, tested by oxidation screening'],
+            ['Hydrolysis', 'Water breaks polymer chains, much faster in alkaline conditions', 'Polyester', 'Keep polyester away from high pH, such as fresh concrete or lime-treated soil'],
+            ['Laying damage', 'Holes and tears from stone, plant and compaction', 'Both', 'Enough weight and puncture strength for the fill, careful placement'],
+            ['Microbes and rot', 'Little effect on PP and PET', 'Neither in normal soil', 'Tested where a design asks for it'],
+          ],
+        },
+        p: [
+          'For the fibre side of this, see [polyester vs polypropylene](/guides/polyester-vs-polypropylene-nonwoven).',
+        ],
+      },
+      {
+        h: 'Sunlight: the risk before it is buried',
+        p: [
+          'Most of the strength a geotextile loses in its life can be lost on site, before it is covered. Ultraviolet light breaks down the polymer at the surface of the fibres, and a thin nonwoven has a lot of surface. Polypropylene is the more sensitive of the two common polymers.',
+          'So specifications set a maximum exposure time between unrolling and covering, and the product declaration states the time the fabric is suited to, based on an accelerated weathering test (EN 12224 in Europe; ASTM D4355 is the common US test). As one example from that system, a fabric that keeps more than 80% of its strength in the weathering test is declared for up to a month of exposure; lower results mean shorter times. On site: keep rolls wrapped and off the ground, unroll only what can be covered the same day or soon after, and cover within the time your specification allows. The [installation guide](/guides/how-to-install-nonwoven-geotextile) covers handling and cover.',
+        ],
+      },
+      {
+        h: 'Underground: chemistry and temperature',
+        p: [
+          'Once covered, the geotextile is out of the light and ageing slows down sharply. What remains is chemistry, and temperature speeds all of it.',
+          'Polypropylene resists acids and alkalis well, which is why it is common in geotextile, but it can oxidise slowly; antioxidants in the polymer hold this back, and an oxidation screening test (EN ISO 13438) checks them. Polyester does not oxidise in the same way, but it hydrolyses, and the rate climbs in alkaline water. Natural soils usually fall between pH 4 and pH 9, and pH 9 is generally treated as the upper limit for polyester; next to fresh concrete or lime the pH can be well above that.',
+          'This is why durability statements for geotextiles are usually written for "natural soil with a pH between 4 and 9 and a soil temperature up to 25 °C". Outside those conditions, such as landfill leachate, mine tailings, hot climates near the surface or contact with cement, the design should ask for test evidence for that environment. See [geotextile for landfill and mining](/guides/geotextile-landfill-mining-india).',
+        ],
+      },
+      {
+        h: 'Damage when it is laid',
+        p: [
+          'A hole made by a sharp stone on day one is permanent. Installation damage from dumping coarse fill, running plant over a thin cover or compacting angular stone directly on the fabric often matters more than decades of slow ageing. The answer is the right grade for the fill and the subgrade, and placing the fill rather than dropping it. Puncture and tear values in the design are there for this reason; see [geotextile GSM for road construction](/guides/geotextile-gsm-for-road-construction-india) and [geotextile test methods explained](/guides/geotextile-test-methods-explained).',
+        ],
+      },
+      {
+        h: 'How durability is tested and declared',
+        p: [
+          'In the European system, a geotextile declared for use in roads, drainage, earthworks or erosion control carries a durability statement based on a set of tests. The product standards group designs by required service life, for example up to 25, 50 or 100 years, and the tests needed rise with it.',
+        ],
+        list: [
+          'Weathering (EN 12224): sets the allowed exposure time before cover',
+          'Oxidation (EN ISO 13438): for polypropylene and other polyolefins',
+          'Hydrolysis (EN 12447): for polyester',
+          'Microbiological resistance (EN 12225): where the design calls for it',
+          'Guidance on the whole subject: ISO/TR 13434, guidelines on the durability of geotextiles',
+        ],
+      },
+      {
+        h: 'What to write in the specification',
+        list: [
+          'The design life of the work, as the engineer sets it',
+          'The polymer, or the conditions that decide it: soil pH, contact with concrete or lime, temperature',
+          'The maximum exposure time between laying and cover',
+          'Any test evidence the design needs for durability, by method',
+          'The weight, puncture and strength values for the fill and subgrade',
+        ],
+        p: [
+          'We make needle punched nonwoven geotextile in polypropylene and polyester, 100–1200 GSM, in 5.0–5.2 m widths. Send the specification, including the site conditions above, through the [enquiry form](/contact#enquiry), and we will confirm the material and what test documentation we can supply for it. For the full picture of the material, see the [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide).',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How long does nonwoven geotextile last?',
+        a: 'There is no single number. Covered and buried in ordinary soil, within the conditions its polymer suits, a geotextile is expected to last the design life the project sets. Long exposure to sunlight, aggressive chemistry, high temperature or damage when laid can shorten it a great deal.',
+      },
+      {
+        q: 'How long can geotextile be left in the sun?',
+        a: 'Only as long as the specification and the product declaration allow, usually days to weeks, not months. The allowed time follows from an accelerated weathering test. Unroll only what you can cover soon.',
+      },
+      {
+        q: 'Does geotextile rot in the ground?',
+        a: 'No. Polypropylene and polyester do not rot in normal soil. Their slow ageing underground is chemical, oxidation for PP and hydrolysis for polyester, and it is slow in ordinary soil temperatures and pH.',
+      },
+      {
+        q: 'Is polyester or polypropylene geotextile more durable?',
+        a: 'It depends on the site. Polypropylene suits a wide pH range, including alkaline conditions, but is more sensitive to sunlight. Polyester handles sunlight better but should not be used in strongly alkaline conditions such as next to fresh concrete.',
+      },
+      {
+        q: 'What do the 25, 50 or 100 year figures mean?',
+        a: 'They are design service lives that a product can be declared for after the durability tests for that life, under stated conditions, typically natural soil with pH 4 to 9 and up to 25 °C. They are not a guarantee for any site outside those conditions.',
+      },
+      {
+        q: 'Can you guarantee a number of years?',
+        a: 'No. The life follows from the design, the site conditions and the way the fabric is laid. We confirm the material against your specification and supply the test documentation we can for it.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+      'geotextile/pipeline-cable-protection-geotextile',
+    ],
+    relatedGuides: [
+      'polyester-vs-polypropylene-nonwoven',
+      'how-to-install-nonwoven-geotextile',
+      'geotextile-test-methods-explained',
+      'nonwoven-geotextile-guide',
     ],
   },
 ];
