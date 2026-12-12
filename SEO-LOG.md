@@ -38,6 +38,18 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
+## 12 Dec 2026 (Saturday: geotextile life guide)
+
+- Thickness vs GSM guide merged and deployed 10 Dec (PR #87); indexing requested by the owner.
+- New guide /guides/how-long-does-geotextile-last (queue item; informational, high interest).
+  Covers UV before cover (EN 12224, ASTM D4355; >80% retained = up to 1 month, cited as one
+  example), oxidation of PP (EN ISO 13438), hydrolysis of PET (EN 12447) and the pH 4-9 /
+  25 °C conditions durability is declared for, laying damage, the 25/50/100 year design-life
+  groups, ISO/TR 13434, what to specify, 6 FAQs. No years promised for any fabric.
+- Links in: drainage guide (durability section), installation guide (sunlight section).
+- Checks: build, smoke passed, content test passed.
+- After deploy: request indexing for the guide URL.
+
 ## 10 Dec 2026 (Thursday: thickness vs GSM guide + density calculator)
 
 - Container calculator merged and deployed on 9 Dec (PR #86, deploy success). Live check: new
