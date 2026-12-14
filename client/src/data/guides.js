@@ -1373,7 +1373,7 @@ export const guides = [
       'Which GSM nonwoven geotextile for road work in India: indicative ranges, why heavier is not always better, and what else goes in the specification.',
     readMins: 6,
     published: '2026-10-16',
-    updated: '2026-11-02',
+    updated: '2026-12-14',
     intro:
       'Buyers often ask for “150 GSM geotextile” as if the number settles the choice. GSM is the weight of the fabric per square metre, and it is a useful starting point, but the right grade for a road depends on the subgrade, the aggregate, the traffic and the specification your engineer works to. This guide explains what GSM does and does not tell you.',
     keyPoints: [
@@ -1443,6 +1443,20 @@ export const guides = [
         ],
       },
       {
+        h: 'Indian documents a road specification may cite',
+        table: {
+          head: ['Document', 'What it covers', 'What to check'],
+          rows: [
+            ['IRC:SP:59-2019', 'Indian Roads Congress guidelines for using geosynthetics in road pavements and associated works', 'Which function and grade the design takes from it'],
+            ['IS 16362', 'BIS specification for geotextiles in road work. The 2020 edition covers subgrade stabilisation in pavements; the 2024 revision also covers subsurface drainage, separation, filtration and erosion control', 'Which edition the contract names; the requirement tables are by function'],
+            ['MoRTH Specifications for Road and Bridge Works', 'The national road specification; geosynthetics have their own section', 'Which clauses and test values the tender applies'],
+          ],
+        },
+        p: [
+          'These documents set requirements by function and by property, such as strength, puncture resistance, opening size and permeability, not by GSM alone. Read the clause your tender cites and send us the property values; the GSM follows from them. Our [test methods guide](/guides/geotextile-test-methods-explained) explains what each property means.',
+        ],
+      },
+      {
         h: 'Higher GSM is not always better',
         p: [
           'A heavier fabric costs more per square metre and can be harder to handle. On a firm subgrade with fine aggregate, a very heavy fabric adds cost without adding performance. Match the grade to the job instead of defaulting to the heaviest.',
@@ -1453,6 +1467,7 @@ export const guides = [
         p: [
           'Needle punched nonwoven geotextile is made to order across a 100–1200 GSM range in roll widths of 5.0–5.2 m, in PP (virgin or recycled) or polyester. See our [PP geotextile for civil works](/products/geotextile/pp-geotextile-fabric-for-civil-works), and the wider guide to [geotextile for road construction in India](/guides/geotextile-for-road-construction).',
           'Send the GSM and the test values your specification requires through the [enquiry form](/contact#enquiry), or read the [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote) first. Samples are available on request.',
+          'To turn the road area into rolls and tonnes, use the [geotextile roll calculator](/guides/geotextile-roll-weight-and-coverage).',
         ],
       },
     ],
@@ -1468,6 +1483,10 @@ export const guides = [
       {
         q: 'Does a government road scheme or MoRTH fix the GSM?',
         a: 'Public-works specifications can name the grade and the test values. Read the tender and ask your project engineer which clauses apply, and confirm the current edition. We cannot say what a particular scheme requires; send us the values it names and we will quote against them.',
+      },
+      {
+        q: 'Which Indian standard covers geotextile for roads?',
+        a: 'Road work in India commonly refers to IRC:SP:59-2019 (guidelines on geosynthetics in road pavements), IS 16362 (the BIS specification; check whether the contract names the 2020 edition or the 2024 revision) and the geosynthetics section of the MoRTH specifications. The tender says which applies.',
       },
       {
         q: 'Is a higher GSM geotextile always better?',
@@ -5643,7 +5662,7 @@ export const guides = [
         h: 'Sunlight: the risk before it is buried',
         p: [
           'Most of the strength a geotextile loses in its life can be lost on site, before it is covered. Ultraviolet light breaks down the polymer at the surface of the fibres, and a thin nonwoven has a lot of surface. Polypropylene is the more sensitive of the two common polymers.',
-          'So specifications set a maximum exposure time between unrolling and covering, and the product declaration states the time the fabric is suited to, based on an accelerated weathering test (EN 12224 in Europe; ASTM D4355 is the common US test). As one example from that system, a fabric that keeps more than 80% of its strength in the weathering test is declared for up to a month of exposure; lower results mean shorter times. On site: keep rolls wrapped and off the ground, unroll only what can be covered the same day or soon after, and cover within the time your specification allows. The [installation guide](/guides/how-to-install-nonwoven-geotextile) covers handling and cover.',
+          'So specifications set a maximum exposure time between unrolling and covering, and the product declaration states the time the fabric is suited to, based on an accelerated weathering test (EN 12224 in Europe; ASTM D4355 is the common US test). As one example from that system, a fabric that keeps more than 80% of its strength in the weathering test is declared for up to a month of exposure; lower results mean shorter times. Where there is no site-specific data, some manufacturers recommend no more than about 14 days between laying and cover. On site: keep rolls wrapped and off the ground, unroll only what can be covered the same day or soon after, and cover within the time your specification allows. The [installation guide](/guides/how-to-install-nonwoven-geotextile) covers handling and cover.',
         ],
       },
       {

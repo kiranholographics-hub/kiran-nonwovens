@@ -38,6 +38,28 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
+## 14 Dec 2026 (Monday: rank check + road GSM page upgrade)
+
+- /guides calculators strip merged and deployed 13 Dec (PR #89); indexing requested.
+- Rank check (the US-only search engine available here; Google India will differ): for
+  "geotextile roll weight calculator", "felt rolls in 40 ft container calculator", "felt
+  thickness vs GSM", "how long does nonwoven geotextile last", "geotextile GSM for road
+  construction India" and "needle punched felt manufacturer Jaipur" the domain did not show in
+  this engine. Notes:
+  - Container query: only generic box calculators and one tarpaulin page rank. No roll-specific
+    tool, so ours fits the gap once indexed.
+  - Road GSM query: results cite IRC:SP:59-2019 and IS 16362 by name. Our page (#1 in Google
+    on 16 Nov) named only "MoRTH and IRC".
+  - Jaipur query: B2B marketplace listings only (IndiaMART, TradeIndia, GlobalLinker). Listings
+    are still the gap; owner action.
+- Road GSM guide (updated 2026-12-14): new section "Indian documents a road specification may
+  cite" (IRC:SP:59-2019; IS 16362, 2020 edition and the 2024 revision with its wider scope;
+  MoRTH Specifications for Road and Bridge Works, geosynthetics section), a new FAQ, and a link
+  to the roll calculator. No requirement values quoted; the tender decides.
+- Geotextile life guide: added that some manufacturers recommend about 14 days maximum exposure
+  where there is no site data.
+- Checks: build, smoke and content test passed.
+
 ## 13 Dec 2026 (Sunday: calculators hub + internal links)
 
 - Geotextile life guide merged and deployed 12 Dec (PR #88); indexing requested.
