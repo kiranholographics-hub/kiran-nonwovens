@@ -13,6 +13,7 @@ const TOOL_LABELS = {
   'roll-calculator': 'Roll weight and coverage',
   'container-calculator': 'Rolls per container',
   'density-calculator': 'GSM, thickness and density',
+  'unit-converter': 'GSM to oz/yd² converter',
 };
 const tools = guides
   .map((g) => ({ g, tool: g.sections.find((s) => s.tool)?.tool }))

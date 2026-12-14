@@ -604,7 +604,7 @@ export const REGION_PAGES = [
       h: 'Specifications, units and domestic-content rules.',
       p: [
         '**Specifications are written in MARVs and ASTM methods.** US highway work commonly follows AASHTO M288 and state DOT specifications, which give minimum average roll values (MARVs) measured by ASTM methods such as grab tensile, CBR puncture, AOS and permittivity. Many state agencies also keep an approved-products list. A datasheet of typical values does not answer a MARV specification, so send the exact values and methods; our [geotextile test methods guide](/guides/geotextile-test-methods-explained) explains each one. Canadian work follows provincial and municipal specifications; send the one your contract names.',
-        '**Weights in ounces, widths in feet.** US buyers often state geotextile weight in ounces per square yard. 1 oz/yd² is about 33.9 g/m², so an 8 oz fabric is roughly 270 GSM. Our 5.0–5.2 m roll width is about 16.4–17.1 ft, and the standard 50 m roll is about 164 ft. Tell us which units your drawing uses and we quote in both.',
+        '**Weights in ounces, widths in feet.** US buyers often state geotextile weight in ounces per square yard. 1 oz/yd² is about 33.9 g/m², so an 8 oz fabric is roughly 271 GSM ([GSM to oz/yd² converter](/guides/gsm-to-oz-geotextile-conversion)). Our 5.0–5.2 m roll width is about 16.4–17.1 ft, and the standard 50 m roll is about 164 ft. Tell us which units your drawing uses and we quote in both.',
         '**Domestic-content rules on public projects.** Federally funded US infrastructure can carry Buy America requirements that limit imported construction materials, and some state and provincial projects have similar rules. Check with the contractor whether the project allows imported geotextile before you ask for a quote; private, commercial and industrial work is usually not affected.',
         '**Automotive and industrial buyers in Mexico and the US.** Component makers in the vehicle supply chain buy felt for carpets, trunk liners and insulation against a part drawing and an approved sample. See [automotive felt for OEM interiors](/guides/automotive-felt-oem-interiors-india) and [automotive NVH felt](/guides/automotive-nvh-felt-guide).',
       ],
@@ -612,7 +612,7 @@ export const REGION_PAGES = [
     faqs: [
       {
         q: 'What is 8 oz geotextile in GSM?',
-        a: 'About 270 GSM. One ounce per square yard is about 33.9 g/m², so 4 oz is about 135 GSM, 6 oz about 205 GSM and 10 oz about 340 GSM. Always check the strength and puncture values the specification asks for as well, because weight alone does not set performance.',
+        a: 'About 271 GSM. One ounce per square yard is about 33.9 g/m², so 4 oz is about 136 GSM, 6 oz about 203 GSM and 10 oz about 339 GSM. The [GSM to oz converter](/guides/gsm-to-oz-geotextile-conversion) does any value. Always check the strength and puncture values the specification asks for as well, because weight alone does not set performance.',
       },
       {
         q: 'Can imported geotextile be used on US government projects?',

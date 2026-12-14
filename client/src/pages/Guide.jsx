@@ -7,6 +7,7 @@ import RichText from '../components/RichText.jsx';
 import RollCalculator from '../components/RollCalculator.jsx';
 import ContainerCalculator from '../components/ContainerCalculator.jsx';
 import DensityCalculator from '../components/DensityCalculator.jsx';
+import UnitConverter from '../components/UnitConverter.jsx';
 import ProductCard, { ProductGrid } from '../components/ProductCard.jsx';
 import { useCatalogue } from '../CatalogueContext.jsx';
 import { guideBySlug, guides, GUIDES_PUBLISHED } from '../data/guides.js';
@@ -199,6 +200,7 @@ export default function Guide() {
                 {s.tool === 'roll-calculator' ? <RollCalculator /> : null}
                 {s.tool === 'container-calculator' ? <ContainerCalculator /> : null}
                 {s.tool === 'density-calculator' ? <DensityCalculator /> : null}
+                {s.tool === 'unit-converter' ? <UnitConverter /> : null}
               </section>
             ))}
 

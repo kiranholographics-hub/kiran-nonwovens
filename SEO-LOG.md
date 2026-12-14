@@ -38,6 +38,24 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
+## 15 Dec 2026 (Tuesday: GSM to oz/yd² converter)
+
+- Road GSM upgrade merged and deployed 14 Dec (PR #90); indexing requested for the road GSM and
+  geotextile life URLs.
+- New guide /guides/gsm-to-oz-geotextile-conversion with a fourth tool
+  `client/src/components/UnitConverter.jsx` (`tool: 'unit-converter'`): linked GSM and oz/yd²
+  boxes (1 oz/yd² = 33.906 g/m², from the exact oz and yd definitions), plus roll width, length,
+  area and weight in ft, yd, yd² and lb. Tables both ways (3-16 oz, 100-1200 GSM), roll sizes
+  in US units, traps (per linear yard; nominal vs MARV), AASHTO M288 sets properties not weight,
+  6 FAQs. Target: US and Canadian buyers who search "8 oz geotextile GSM", "oz to gsm".
+- North America region: corrected the rounding (8 oz = 271, 6 oz = 203 GSM) and linked the
+  converter. GSM guide links it too. /guides calculators strip now lists 4 tools (2 columns).
+- Fix: FAQPage JSON-LD carried raw markdown links on region pages (e.g. "[GSM to oz
+  converter](/guides/...)"). `faqLd` in `src/lib.js` now strips link markup and ** bold, so
+  every FAQ schema is plain text. Checked: no raw links left in any built page's JSON-LD.
+- Checks: build, smoke, lint, content test passed; browser check at 390 px (8 oz → 271.2 GSM).
+- After deploy: request indexing for the guide URL.
+
 ## 14 Dec 2026 (Monday: rank check + road GSM page upgrade)
 
 - /guides calculators strip merged and deployed 13 Dec (PR #89); indexing requested.
