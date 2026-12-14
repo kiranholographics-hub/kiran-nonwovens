@@ -38,7 +38,7 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
-## 15 Dec 2026 (Tuesday: GSM to oz/yd² converter)
+## 14 Dec 2026, second session (GSM to oz/yd² converter; published date corrected from 15 to 14 Dec)
 
 - Road GSM upgrade merged and deployed 14 Dec (PR #90); indexing requested for the road GSM and
   geotextile life URLs.
@@ -55,6 +55,17 @@ build uses the real domain (checked live 26 Oct).
   every FAQ schema is plain text. Checked: no raw links left in any built page's JSON-LD.
 - Checks: build, smoke, lint, content test passed; browser check at 390 px (8 oz → 271.2 GSM).
 - After deploy: request indexing for the guide URL.
+
+## 14 Dec 2026, later (check of the day's work)
+
+- Live check (cache-busted): the converter guide and the road GSM guide (with the Indian
+  documents table and standards FAQ) are both live and render fully.
+- Rank check (TinyFish search, India): the road GSM guide is at position 4 for "geotextile GSM for
+  road construction India" (it was #1 on 16 Nov; the snippet shows it was recrawled 3 hours ago,
+  so positions are still moving after today's update). Above it: favouritehub.com, the IRC coir
+  PDF and oceangeosynthetics.com.
+- Fix: the converter guide's `published` date was 2026-12-15 (a day ahead); set to 2026-12-14 so
+  the schema's datePublished is not in the future.
 
 ## 14 Dec 2026 (Monday: rank check + road GSM page upgrade)
 
