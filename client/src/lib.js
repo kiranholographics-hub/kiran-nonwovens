@@ -172,6 +172,12 @@ export function breadcrumbLd(trail) {
   };
 }
 
+// Structured data takes plain text: drop [label](/path) link markup and **bold**.
+const plainText = (t) =>
+  String(t)
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/\*\*/g, '');
+
 /** FAQPage from [{ q, a }]. Answers are plain text. */
 export function faqLd(items) {
   return {
@@ -179,8 +185,8 @@ export function faqLd(items) {
     '@type': 'FAQPage',
     mainEntity: items.map(({ q, a }) => ({
       '@type': 'Question',
-      name: q,
-      acceptedAnswer: { '@type': 'Answer', text: a },
+      name: plainText(q),
+      acceptedAnswer: { '@type': 'Answer', text: plainText(a) },
     })),
   };
 }

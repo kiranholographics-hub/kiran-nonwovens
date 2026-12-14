@@ -133,7 +133,7 @@ export const guides = [
       {
         h: 'What GSM means',
         p: [
-          'GSM stands for grams per square metre: the weight of one square metre of the fabric. A 200 GSM felt weighs 200 grams for every square metre of roll. It is a measure of weight, not of thickness.',
+          'GSM stands for grams per square metre: the weight of one square metre of the fabric. A 200 GSM felt weighs 200 grams for every square metre of roll. It is a measure of weight, not of thickness. In US units that is about 5.9 oz per square yard; see [GSM to oz/yd²](/guides/gsm-to-oz-geotextile-conversion).',
           'Kiran Nonwovens makes nonwovens across a 100–1200 GSM range, so the same production range covers light linings and padding as well as heavy felt and geotextile.',
         ],
       },
@@ -5742,6 +5742,149 @@ export const guides = [
       'how-to-install-nonwoven-geotextile',
       'geotextile-test-methods-explained',
       'nonwoven-geotextile-guide',
+    ],
+  },
+  {
+    slug: 'gsm-to-oz-geotextile-conversion',
+    title: 'GSM to oz per square yard: geotextile and felt weight conversion',
+    seoTitle: 'GSM to oz/yd² Converter for Geotextile and Felt',
+    description:
+      'Convert GSM to ounces per square yard and back for geotextile and felt, with a free converter, a conversion table, and roll sizes in feet, yards and pounds.',
+    readMins: 4,
+    published: '2026-12-15',
+    intro:
+      'Metric buyers write fabric weight in GSM, grams per square metre. American buyers and many US specifications and catalogues write it in ounces per square yard: "6 oz" or "8 oz" geotextile. The two describe the same thing in different units. This page converts them both ways, lists the common values, and converts a whole roll into feet, square yards and pounds.',
+    keyPoints: [
+      '1 oz/yd² = 33.906 g/m², so multiply ounces by 33.9 to get GSM.',
+      '1 GSM = 0.0295 oz/yd², so divide GSM by 33.9 to get ounces.',
+      '8 oz geotextile is about 271 GSM; 200 GSM is about 5.9 oz.',
+      'Weight is not the whole specification: US geotextile specifications set strength and other properties too.',
+    ],
+    sections: [
+      {
+        h: 'GSM and oz/yd² converter',
+        tool: 'unit-converter',
+        p: [
+          'Type in either weight box and the other updates. Add the roll width and length in metres to see the roll in feet, square yards and pounds.',
+        ],
+      },
+      {
+        h: 'The conversion',
+        p: [
+          'An ounce is 28.3495 g and a square yard is 0.8361 m². Dividing one by the other gives the factor: 1 oz/yd² = 33.906 g/m². The factor is exact to the precision shown, because both units are defined exactly in metric.',
+        ],
+        list: [
+          'GSM = oz/yd² × 33.906',
+          'oz/yd² = GSM ÷ 33.906',
+          'Example: 8 oz/yd² × 33.906 = 271.2 GSM',
+          'Example: 300 GSM ÷ 33.906 = 8.85 oz/yd²',
+        ],
+      },
+      {
+        h: 'Ounces to GSM: common geotextile weights',
+        table: {
+          head: ['oz/yd²', 'GSM (g/m²)'],
+          rows: [
+            ['3 oz', '101.7'],
+            ['4 oz', '135.6'],
+            ['5 oz', '169.5'],
+            ['6 oz', '203.4'],
+            ['8 oz', '271.2'],
+            ['10 oz', '339.1'],
+            ['12 oz', '406.9'],
+            ['16 oz', '542.5'],
+          ],
+        },
+      },
+      {
+        h: 'GSM to ounces',
+        table: {
+          head: ['GSM (g/m²)', 'oz/yd²'],
+          rows: [
+            ['100', '2.95'],
+            ['150', '4.42'],
+            ['200', '5.90'],
+            ['250', '7.37'],
+            ['300', '8.85'],
+            ['400', '11.80'],
+            ['500', '14.75'],
+            ['600', '17.70'],
+            ['800', '23.59'],
+            ['1000', '29.49'],
+            ['1200', '35.39'],
+          ],
+        },
+        p: [
+          'Our needle punched felt and geotextile run from 100 to 1200 GSM, which is about 3 to 35 oz/yd².',
+        ],
+      },
+      {
+        h: 'Roll sizes in feet and yards',
+        table: {
+          head: ['Metric', 'US units'],
+          rows: [
+            ['5.0 m wide', 'about 16.4 ft'],
+            ['5.2 m wide', 'about 17.1 ft'],
+            ['50 m long', 'about 164 ft (54.7 yd)'],
+            ['100 m long', 'about 328 ft (109.4 yd)'],
+            ['5.2 m × 50 m = 260 m²', 'about 311 yd²'],
+          ],
+        },
+        p: [
+          'Our standard roll is 5.0–5.2 m wide and 50 m long, with other lengths on request. For roll weight and coverage in metric, use the [geotextile roll calculator](/guides/geotextile-roll-weight-and-coverage); for shipping, the [rolls per container calculator](/guides/rolls-per-container-nonwoven-felt-india).',
+        ],
+      },
+      {
+        h: 'Two traps when comparing weights',
+        list: [
+          'Per square yard or per linear yard: some textiles are quoted in ounces per linear yard, the weight of one yard of the full width. That number changes with the width, so convert it to a per-area weight first',
+          'Nominal or minimum: a catalogue weight is usually nominal. Specifications that set minimum values, such as the minimum average roll values used in the US, are a different kind of number. Compare like with like',
+        ],
+      },
+      {
+        h: 'Weight is not the whole specification',
+        p: [
+          'In the US, highway work commonly follows AASHTO M288, which sets geotextile requirements by survivability class and function through strength, puncture, opening size and permeability values, not by weight alone. Two fabrics of the same ounce weight can perform differently. Send the property values your specification asks for along with the weight; our [geotextile test methods guide](/guides/geotextile-test-methods-explained) explains what they mean. For North American buying, see [North America](/exports/north-america-nonwoven-felt-supplier).',
+          'Tell us whether your drawing uses GSM or oz/yd², and we will quote in both through the [enquiry form](/contact#enquiry).',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How do I convert oz/yd² to GSM?',
+        a: 'Multiply by 33.906. For example, 6 oz/yd² × 33.906 = 203.4 GSM.',
+      },
+      {
+        q: 'How do I convert GSM to oz/yd²?',
+        a: 'Divide by 33.906. For example, 200 GSM ÷ 33.906 = 5.90 oz/yd².',
+      },
+      {
+        q: 'What is 8 oz geotextile in GSM?',
+        a: 'About 271 GSM (8 × 33.906 = 271.2).',
+      },
+      {
+        q: 'What is 4 oz geotextile in GSM?',
+        a: 'About 136 GSM (4 × 33.906 = 135.6).',
+      },
+      {
+        q: 'Is 300 GSM the same as 9 oz?',
+        a: 'Close. 300 GSM is 8.85 oz/yd²; 9 oz/yd² is 305.2 GSM.',
+      },
+      {
+        q: 'Can you supply geotextile specified in ounces?',
+        a: 'Yes. We make it to the weight in GSM that matches your ounce figure, and quote in both units. Send the property values your specification asks for as well.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+      'industrial/customised-nonwoven-solutions',
+    ],
+    relatedGuides: [
+      'gsm-in-nonwoven-fabric',
+      'geotextile-roll-weight-and-coverage',
+      'geotextile-test-methods-explained',
+      'felt-thickness-vs-gsm',
     ],
   },
 ];
