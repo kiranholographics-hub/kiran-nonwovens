@@ -137,6 +137,12 @@ Queue extension (16 Nov, keyword check). Every topic above that is still unticke
 - [x] geotextile for pipeline and cable protection India (18 Nov) -> /guides/geotextile-pipeline-cable-protection-india
 - [x] (12 Dec -> /guides/how-long-does-geotextile-last) how long nonwoven geotextile lasts: what decides its life (polymer, sunlight before cover, burial conditions, chemistry). No years promised. Informational, high search interest.
 - [ ] (ask) paving fabric under asphalt overlays, India (bitumen-absorbing nonwoven interlayer, reflective crack control). SERP is manufacturer product pages. Needs the owner to confirm we make a paving-grade nonwoven (bitumen retention, heat stability) before anything is written; skip until answered.
+Queue extension (16 Dec, Google autocomplete, see research/2026-12-16-keyword-map.md). Real searches with no page yet:
+- [ ] non woven geotextile price in India: what decides the rate per square metre (factors and arithmetic only, no rupee figures)
+- [ ] non woven geotextile by weight: what 100, 150, 200, 300 and 400 GSM are used for (people search each weight separately)
+- [ ] geotextile vs geogrid: which one a job needs (we make neither geogrid nor woven; say so)
+- [ ] felt ka GSM kaise nikale: Hinglish page on measuring GSM of felt with a scale (pairs with /guides/non-woven-geotextile-hindi)
+- [ ] (ask) geotextile for waterproofing (light polyester fabric embedded in terrace waterproofing coats): owner to confirm we supply a fabric light enough before anything is written
 Checked and NOT added: "needle punched felt supplier Jaipur" (crowded with local Jaipur makers and traders; /india and /needle-punched-felt-india already cover it) and "geotextile for river bank and flood embankments" (overlaps the gabion, geobag and hill slope guides).
 Rules: no MOQ, price, lead time, certification, capacity, client names, years or standards-compliance claims; MoRTH/IRC/RDSO/BIS only as "confirm the current edition with your engineer"; we make needle punched and thermal bonded only (not spunbond, spunlace, meltblown); keep the Miracle Nonwoven Industries wording; do not name or rank competitors.
 
