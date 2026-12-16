@@ -37,6 +37,7 @@ const GUIDES_FOR_AREA = {
     'geotextile-tunnel-waterproofing-protection-india',
     'geotextile-pipeline-cable-protection-india',
     'non-woven-geotextile-price-india',
+    'non-woven-geotextile-gsm-weights',
     'geotextile-hill-slope-protection-india',
     'geotextile-test-methods-explained',
     'geotextile-vs-geomembrane',

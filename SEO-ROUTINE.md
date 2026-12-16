@@ -139,7 +139,7 @@ Queue extension (16 Nov, keyword check). Every topic above that is still unticke
 - [ ] (ask) paving fabric under asphalt overlays, India (bitumen-absorbing nonwoven interlayer, reflective crack control). SERP is manufacturer product pages. Needs the owner to confirm we make a paving-grade nonwoven (bitumen retention, heat stability) before anything is written; skip until answered.
 Queue extension (16 Dec, Google autocomplete, see research/2026-12-16-keyword-map.md). Real searches with no page yet:
 - [x] non woven geotextile price in India: what decides the rate per square metre (16 Dec) -> /guides/non-woven-geotextile-price-india
-- [ ] non woven geotextile by weight: what 100, 150, 200, 300 and 400 GSM are used for (people search each weight separately)
+- [x] non woven geotextile by weight: 100, 120, 150, 200, 250, 300, 400 GSM (16 Dec) -> /guides/non-woven-geotextile-gsm-weights
 - [ ] geotextile vs geogrid: which one a job needs (we make neither geogrid nor woven; say so)
 - [ ] felt ka GSM kaise nikale: Hinglish page on measuring GSM of felt with a scale (pairs with /guides/non-woven-geotextile-hindi)
 - [ ] (ask) geotextile for waterproofing (light polyester fabric embedded in terrace waterproofing coats): owner to confirm we supply a fabric light enough before anything is written
