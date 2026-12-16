@@ -5751,7 +5751,7 @@ export const guides = [
     description:
       'Convert GSM to ounces per square yard and back for geotextile and felt, with a free converter, a conversion table, and roll sizes in feet, yards and pounds.',
     readMins: 4,
-    published: '2026-12-15',
+    published: '2026-12-14',
     intro:
       'Metric buyers write fabric weight in GSM, grams per square metre. American buyers and many US specifications and catalogues write it in ounces per square yard: "6 oz" or "8 oz" geotextile. The two describe the same thing in different units. This page converts them both ways, lists the common values, and converts a whole roll into feet, square yards and pounds.',
     keyPoints: [
