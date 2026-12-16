@@ -15,6 +15,20 @@ import { ORDERING, PLANT } from '../data/catalog.js';
 import Faq from '../components/Faq.jsx';
 import { productFaq, plain } from '../data/seo.js';
 import { productDetails } from '../data/productDetails.js';
+
+// Free calculators that fit each product area, linked under the buying notes.
+const TOOL_LINKS = {
+  roll: '[geotextile roll calculator](/guides/geotextile-roll-weight-and-coverage)',
+  container: '[rolls per container calculator](/guides/rolls-per-container-nonwoven-felt-india)',
+  density: '[GSM, thickness and density calculator](/guides/felt-thickness-vs-gsm)',
+  oz: '[GSM to oz/yd² converter](/guides/gsm-to-oz-geotextile-conversion)',
+};
+const toolsLine = (category) => {
+  const keys =
+    category === 'geotextile' ? ['roll', 'oz', 'container'] : ['density', 'oz', 'container'];
+  const links = keys.map((k) => TOOL_LINKS[k]);
+  return `Free tools for working out your order: the ${links[0]}, the ${links[1]} and the ${links[2]}.`;
+};
 import RichText from '../components/RichText.jsx';
 import { SITE, VIDEOS, breadcrumbLd, faqLd } from '../lib.js';
 import NotFound from './NotFound.jsx';
@@ -275,6 +289,9 @@ export default function Product() {
                   </li>
                 ))}
               </ul>
+              <p className="product__tools">
+                <RichText text={toolsLine(product.category)} />
+              </p>
             </div>
           </div>
         </section>
