@@ -4677,6 +4677,115 @@ export const guides = [
     ],
   },
   {
+    slug: 'geotextile-vs-geogrid',
+    title: 'Geotextile vs geogrid: two different jobs, and when a project uses both',
+    seoTitle: 'Geotextile vs Geogrid: Which One a Job Needs',
+    description:
+      'Geotextile vs geogrid explained: a nonwoven geotextile separates, filters and drains; a geogrid reinforces. When a job needs one, the other, or both together.',
+    readMins: 6,
+    published: '2026-12-16',
+    intro:
+      'Geotextile and geogrid are both called geosynthetics, are both laid under roads and walls, and are often named in the same tender. They do different jobs. A nonwoven geotextile is a fabric that separates layers, filters water and protects. A geogrid is an open grid that locks into stone and soil and reinforces them. Choosing one for the other’s job is a common and expensive mistake. This page sets out the difference and when a design uses both. We make nonwoven geotextile only, not geogrid, so we say plainly where our fabric fits and where it does not.',
+    sections: [
+      {
+        h: 'Side by side',
+        table: {
+          head: ['', 'Nonwoven geotextile', 'Geogrid'],
+          rows: [
+            ['What it looks like', 'A continuous felt-like fabric', 'An open grid of ribs with large openings'],
+            ['Main job', 'Separation, filtration, drainage, protection', 'Reinforcement: carrying tension and confining stone or soil'],
+            ['Water', 'Passes through the fabric and along it', 'Passes freely through the openings'],
+            ['Fine soil', 'Held back by the fabric', 'Passes through the openings'],
+            ['How it works', 'Keeps layers apart and filters the water between them', 'Stone locks into the openings and the ribs take the load'],
+            ['Typical places', 'Under road stone on fine soil, drains, behind walls, under stone protection, cushion over membranes', 'Weak subgrades under roads and platforms, reinforced soil walls, steep reinforced slopes'],
+          ],
+        },
+        p: [
+          'The key line is fine soil. A geogrid’s openings are made to let stone lock in, so they also let fine soil through. A geogrid on its own does not stop a clay subgrade pumping up into the stone; a separator does.',
+        ],
+      },
+      {
+        h: 'When a geotextile is the right choice',
+        list: [
+          'The job is to keep stone and soil apart on firm to moderate ground',
+          'Water has to leave the soil while the soil stays put, as around drains and behind walls',
+          'A membrane, pipe or lining needs a cushion against stone',
+          'Stone protection on a slope or bank needs a filter underneath',
+        ],
+        p: [
+          'The guides on [roads](/guides/geotextile-for-road-construction), [drainage](/guides/geotextile-for-drainage-and-erosion-control) and [retaining walls](/guides/geotextile-retaining-wall-drainage-india) go into each of these.',
+        ],
+      },
+      {
+        h: 'When a geogrid is the right choice',
+        list: [
+          'The subgrade is too weak to carry the traffic, and the design needs the stone layer stiffened',
+          'A wall or slope is built as reinforced soil, steeper than the soil could stand on its own',
+          'The design calls for tension to be carried in the ground',
+        ],
+        p: [
+          'A nonwoven geotextile does not do these jobs. It has little stiffness and stretches under load, which is why our other guides say plainly that it does not make soft ground strong.',
+        ],
+      },
+      {
+        h: 'When a project uses both',
+        p: [
+          'On a soft, fine-grained subgrade a design often uses both: a geotextile directly on the soil as a separator and filter, and a geogrid in or under the stone layer as reinforcement. Each does its own job, and neither replaces the other. Some products bond a geogrid to a nonwoven so they are laid in one pass. Whether a project needs one, the other or both is the engineer’s decision, and the drawing should say which goes where.',
+        ],
+      },
+      {
+        h: 'Common mistakes',
+        list: [
+          'Asking for a heavier geotextile to strengthen a weak subgrade, when the design calls for reinforcement',
+          'Using a geogrid alone on clay, so fines pump up into the stone over time',
+          'Treating woven geotextile, geogrid and nonwoven geotextile as one product; see [woven vs nonwoven geotextile](/guides/woven-vs-nonwoven-geotextile)',
+          'Leaving the separator out of a design that has a geogrid, to save cost',
+        ],
+      },
+      {
+        h: 'What we supply, and what we do not',
+        p: [
+          'We make needle punched and thermal bonded nonwoven geotextile in PP and polyester, 100 to 1200 GSM. We do not make geogrid, geocell, woven geotextile or geomembrane. If your drawing needs a geogrid, you will buy it elsewhere; if it also needs a nonwoven separator or filter, that layer is what we supply. The [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide) lists the other geosynthetics and what each does. If your project follows a standard or agency specification, confirm the current edition with your engineer. Send the GSM, area and site through the [enquiry form](/contact#enquiry). Samples are free, to any location.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the difference between geotextile and geogrid?',
+        a: 'A nonwoven geotextile is a continuous fabric that separates, filters, drains and protects. A geogrid is an open grid that reinforces stone and soil by interlock. They do different jobs and often work together.',
+      },
+      {
+        q: 'Can geotextile be used instead of geogrid?',
+        a: 'Not for reinforcement. A nonwoven geotextile has little stiffness and does not strengthen weak ground. Where the design calls for reinforcement, a geogrid or another reinforcing product is needed.',
+      },
+      {
+        q: 'Can geogrid be used instead of geotextile?',
+        a: 'Not as a separator on fine soil. A geogrid’s openings let fine soil through, so it does not stop clay mixing into the stone. Where separation or filtration is needed, a geotextile does that job.',
+      },
+      {
+        q: 'Should geotextile go under or over the geogrid?',
+        a: 'Where both are used on soft soil, the geotextile usually goes directly on the subgrade as the separator, with the geogrid above it in or under the stone. The drawing sets the order.',
+      },
+      {
+        q: 'Do you supply geogrid?',
+        a: 'No. We make needle punched and thermal bonded nonwoven geotextile only. If your design needs both, the nonwoven layer is what we supply.',
+      },
+      {
+        q: 'Are samples free?',
+        a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: [
+      'woven-vs-nonwoven-geotextile',
+      'geotextile-vs-geomembrane',
+      'nonwoven-geotextile-guide',
+    ],
+  },
+  {
     slug: 'non-woven-geotextile-gsm-weights',
     title: 'Non woven geotextile 100, 150, 200, 300 and 400 GSM: what each weight is used for',
     seoTitle: 'Non Woven Geotextile 100 to 400 GSM Compared',

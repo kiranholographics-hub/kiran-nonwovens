@@ -38,6 +38,7 @@ const GUIDES_FOR_AREA = {
     'geotextile-pipeline-cable-protection-india',
     'non-woven-geotextile-price-india',
     'non-woven-geotextile-gsm-weights',
+    'geotextile-vs-geogrid',
     'geotextile-hill-slope-protection-india',
     'geotextile-test-methods-explained',
     'geotextile-vs-geomembrane',
