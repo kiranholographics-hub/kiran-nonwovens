@@ -140,7 +140,7 @@ Queue extension (16 Nov, keyword check). Every topic above that is still unticke
 Queue extension (16 Dec, Google autocomplete, see research/2026-12-16-keyword-map.md). Real searches with no page yet:
 - [x] non woven geotextile price in India: what decides the rate per square metre (16 Dec) -> /guides/non-woven-geotextile-price-india
 - [x] non woven geotextile by weight: 100, 120, 150, 200, 250, 300, 400 GSM (16 Dec) -> /guides/non-woven-geotextile-gsm-weights
-- [ ] geotextile vs geogrid: which one a job needs (we make neither geogrid nor woven; say so)
+- [x] geotextile vs geogrid: which one a job needs (16 Dec) -> /guides/geotextile-vs-geogrid
 - [ ] felt ka GSM kaise nikale: Hinglish page on measuring GSM of felt with a scale (pairs with /guides/non-woven-geotextile-hindi)
 - [ ] (ask) geotextile for waterproofing (light polyester fabric embedded in terrace waterproofing coats): owner to confirm we supply a fabric light enough before anything is written
 Checked and NOT added: "needle punched felt supplier Jaipur" (crowded with local Jaipur makers and traders; /india and /needle-punched-felt-india already cover it) and "geotextile for river bank and flood embankments" (overlaps the gabion, geobag and hill slope guides).
