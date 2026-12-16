@@ -141,7 +141,7 @@ Queue extension (16 Dec, Google autocomplete, see research/2026-12-16-keyword-ma
 - [x] non woven geotextile price in India: what decides the rate per square metre (16 Dec) -> /guides/non-woven-geotextile-price-india
 - [x] non woven geotextile by weight: 100, 120, 150, 200, 250, 300, 400 GSM (16 Dec) -> /guides/non-woven-geotextile-gsm-weights
 - [x] geotextile vs geogrid: which one a job needs (16 Dec) -> /guides/geotextile-vs-geogrid
-- [ ] felt ka GSM kaise nikale: Hinglish page on measuring GSM of felt with a scale (pairs with /guides/non-woven-geotextile-hindi)
+- [x] felt ka GSM kaise nikale: Hinglish page (16 Dec) -> /guides/felt-ka-gsm-kaise-nikale
 - [ ] (ask) geotextile for waterproofing (light polyester fabric embedded in terrace waterproofing coats): owner to confirm we supply a fabric light enough before anything is written
 Checked and NOT added: "needle punched felt supplier Jaipur" (crowded with local Jaipur makers and traders; /india and /needle-punched-felt-india already cover it) and "geotextile for river bank and flood embankments" (overlaps the gabion, geobag and hill slope guides).
 Rules: no MOQ, price, lead time, certification, capacity, client names, years or standards-compliance claims; MoRTH/IRC/RDSO/BIS only as "confirm the current edition with your engineer"; we make needle punched and thermal bonded only (not spunbond, spunlace, meltblown); keep the Miracle Nonwoven Industries wording; do not name or rank competitors.

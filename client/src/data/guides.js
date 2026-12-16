@@ -4677,6 +4677,111 @@ export const guides = [
     ],
   },
   {
+    slug: 'felt-ka-gsm-kaise-nikale',
+    lang: 'hi',
+    title: 'Felt ka GSM kaise nikale: scale aur ruler se do minute mein',
+    seoTitle: 'Felt Ka GSM Kaise Nikale? Aasan Tarika',
+    description:
+      'Felt ya non woven fabric ka GSM kaise nikale: 10 x 10 cm ka tukda kaato, tolo, 100 se guna karo. Roll ke weight se GSM aur aam galtiyan, aasan Hinglish mein.',
+    readMins: 5,
+    published: '2026-12-16',
+    intro:
+      'GSM ka matlab hai grams per square metre, yaani ek square metre kapde ka weight gram mein. Felt, non woven fabric aur geotextile ka sauda aksar GSM par hi hota hai, isliye sample aane par sabse pehle GSM khud check karna chahiye. Iske liye lab ki zaroorat nahi: ek ruler, kainchi aur 0.1 gram tak padhne wala chhota scale kaafi hai. Is page par tarika, hisaab aur aam galtiyan hain.',
+    sections: [
+      {
+        h: 'Seedha tarika: 10 x 10 cm ka tukda',
+        list: [
+          'Sample mein se 10 cm x 10 cm ka seedha, chaukor tukda kaato',
+          'Use scale par tolo, gram mein',
+          'Jitne gram aaye, use 100 se guna karo. Wahi GSM hai',
+        ],
+        p: [
+          'Kyun 100 se guna? 10 cm x 10 cm = 0.01 square metre hai, yaani ek square metre ka sauvaan hissa. Is tukde ka weight 100 guna karo to poore square metre ka weight mil jaata hai.',
+        ],
+      },
+      {
+        h: 'Hisaab, udaharan ke saath',
+        table: {
+          head: ['Tukde ka size', 'Area', 'Weight', 'GSM'],
+          rows: [
+            ['10 cm x 10 cm', '0.01 m²', '1.5 g', '150 GSM'],
+            ['10 cm x 10 cm', '0.01 m²', '2.0 g', '200 GSM'],
+            ['10 cm x 10 cm', '0.01 m²', '3.0 g', '300 GSM'],
+            ['20 cm x 20 cm', '0.04 m²', '12.0 g', '300 GSM'],
+          ],
+        },
+        p: [
+          'Formula: GSM = weight (gram) ÷ area (square metre). 20 cm x 20 cm ka tukda 0.04 m² hai, isliye uske weight ko 25 se guna karo. Bada tukda tolna aasaan hota hai aur galti kam hoti hai.',
+        ],
+      },
+      {
+        h: 'Sahi result ke liye',
+        list: [
+          'Scale aisa ho jo 0.1 gram tak padhe; kitchen scale aksar kaafi nahi hota',
+          'Ek tukde par bharosa mat karo. Roll ki chaudai mein alag-alag jagah se 3 se 5 tukde kaato aur average lo',
+          'Kinare se thoda andar se kaato, kyunki kinara baaki kapde jaisa nahi bhi ho sakta',
+          'Tukda seedha aur sahi naap ka ho; tedha kata tukda galat GSM dega',
+          'Sample sookha ho. Geela ya seela felt zyada tolega',
+        ],
+      },
+      {
+        h: 'Poore roll ke weight se GSM',
+        p: [
+          'Agar poora roll tola ja sakta hai: GSM = roll ka weight (kg) x 1000 ÷ (chaudai m x lambai m). Jaise 5.2 m chauda, 50 m lamba roll jiska kapda 52 kg ka hai: 52 x 1000 ÷ 260 = 200 GSM. Dhyan rahe, core aur packing ka weight pehle ghata do, warna GSM zyada aayega. Har GSM ke roll weight ke liye [roll size aur weight calculator](/guides/geotextile-roll-weight-and-coverage) dekho.',
+        ],
+      },
+      {
+        h: 'GSM aur motai (thickness) alag hain',
+        p: [
+          'Ek hi GSM ke do felt ki motai alag ho sakti hai, fibre aur needling ke hisaab se. Isliye order mein GSM aur thickness dono likhwao. Teeno ka rishta [felt thickness vs GSM](/guides/felt-thickness-vs-gsm) mein calculator ke saath samjhaya hai. English mein poora tarika [how to test a nonwoven felt sample](/guides/how-to-test-a-nonwoven-felt-sample) mein hai.',
+        ],
+      },
+      {
+        h: 'Tolerance pehle tay karo',
+        p: [
+          'Koi bhi felt har jagah ek jaisa nahi hota, isliye GSM thoda upar-neeche aana normal hai. Kitna upar-neeche chalega, yeh order se pehle likhit mein tay karo, aur approved sample ko sambhal kar rakho. Pehla roll aaye to usi tarike se tolo aur sample se milao.',
+        ],
+      },
+      {
+        h: 'Hum kya banate hain',
+        p: [
+          'Hum needle punched aur thermal bonded felt aur geotextile banate hain: polyester, PP aur viscose mein, 100 se 1200 GSM tak, 5.0 se 5.2 m chaude roll mein. Sample free hai, kisi bhi jagah. Apna GSM, fibre aur kaam [enquiry form](/contact#enquiry) se bhejo. Geotextile ke baare mein Hindi mein [geotextile kya hota hai](/guides/non-woven-geotextile-hindi) bhi padho.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Felt ka GSM kaise nikale?',
+        a: '10 cm x 10 cm ka tukda kaato, 0.1 gram wale scale par tolo, aur weight ko 100 se guna karo. 2.0 gram aaye to 200 GSM. Alag jagah se kai tukde tolkar average lo.',
+      },
+      {
+        q: 'GSM ka matlab kya hai?',
+        a: 'Grams per square metre, yaani ek square metre kapde ka weight gram mein. 300 GSM ka matlab hai ek square metre ka weight 300 gram.',
+      },
+      {
+        q: 'Roll ke weight se GSM kaise nikale?',
+        a: 'Kapde ka weight (kg) x 1000 ko chaudai x lambai (metre) se bhaag do. Core aur packing ka weight pehle ghatao.',
+      },
+      {
+        q: 'Kya zyada GSM matlab zyada mota felt?',
+        a: 'Zaroori nahi. Ek hi GSM ke felt ki motai fibre aur needling se badal sakti hai. Isliye GSM aur thickness dono alag se dekho.',
+      },
+      {
+        q: 'Kya sample free hai?',
+        a: 'Haan, sample free hai, kisi bhi jagah. Pahunchne ka samay aapki jagah par nirbhar hai.',
+      },
+    ],
+    relatedProducts: [
+      'industrial/multi-colour-needle-punched-felt',
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+    ],
+    relatedGuides: [
+      'gsm-in-nonwoven-fabric',
+      'how-to-test-a-nonwoven-felt-sample',
+      'non-woven-geotextile-hindi',
+    ],
+  },
+  {
     slug: 'geotextile-vs-geogrid',
     title: 'Geotextile vs geogrid: two different jobs, and when a project uses both',
     seoTitle: 'Geotextile vs Geogrid: Which One a Job Needs',
