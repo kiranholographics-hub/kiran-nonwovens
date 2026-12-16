@@ -122,3 +122,10 @@
 .product__choose-list li {
   margin-top: 8px;
 }
+
+.product__tools {
+  margin-top: 22px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--rust);
+  background: var(--sand, #f3efe6);
+}

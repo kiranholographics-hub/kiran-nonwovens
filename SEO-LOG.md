@@ -38,6 +38,18 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
+## 16 Dec 2026 (Wednesday: product pages link the calculators)
+
+- GSM to oz converter merged and deployed 15 Dec (PR #91); indexing requested for the guide and
+  the North America page.
+- All 16 product pages: a "Free tools" line under "What to tell us when you ask for a quote".
+  Geotextile products link the roll calculator, the GSM to oz converter and the container
+  calculator; felt products (automotive, apparel and footwear, industrial) link the
+  GSM/thickness/density calculator, the oz converter and the container calculator. Product
+  pages are the commercial pages with the most internal links, so the four tools now get links
+  from them, and buyers on a product page get a next step.
+- Checks: build, smoke, lint passed; 16 product pages carry the line.
+
 ## 14 Dec 2026, second session (GSM to oz/yd² converter; published date corrected from 15 to 14 Dec)
 
 - Road GSM upgrade merged and deployed 14 Dec (PR #90); indexing requested for the road GSM and
