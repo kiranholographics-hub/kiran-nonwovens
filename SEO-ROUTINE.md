@@ -138,7 +138,7 @@ Queue extension (16 Nov, keyword check). Every topic above that is still unticke
 - [x] (12 Dec -> /guides/how-long-does-geotextile-last) how long nonwoven geotextile lasts: what decides its life (polymer, sunlight before cover, burial conditions, chemistry). No years promised. Informational, high search interest.
 - [ ] (ask) paving fabric under asphalt overlays, India (bitumen-absorbing nonwoven interlayer, reflective crack control). SERP is manufacturer product pages. Needs the owner to confirm we make a paving-grade nonwoven (bitumen retention, heat stability) before anything is written; skip until answered.
 Queue extension (16 Dec, Google autocomplete, see research/2026-12-16-keyword-map.md). Real searches with no page yet:
-- [ ] non woven geotextile price in India: what decides the rate per square metre (factors and arithmetic only, no rupee figures)
+- [x] non woven geotextile price in India: what decides the rate per square metre (16 Dec) -> /guides/non-woven-geotextile-price-india
 - [ ] non woven geotextile by weight: what 100, 150, 200, 300 and 400 GSM are used for (people search each weight separately)
 - [ ] geotextile vs geogrid: which one a job needs (we make neither geogrid nor woven; say so)
 - [ ] felt ka GSM kaise nikale: Hinglish page on measuring GSM of felt with a scale (pairs with /guides/non-woven-geotextile-hindi)
