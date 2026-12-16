@@ -36,6 +36,7 @@ const GUIDES_FOR_AREA = {
     'geotextile-landfill-mining-india',
     'geotextile-tunnel-waterproofing-protection-india',
     'geotextile-pipeline-cable-protection-india',
+    'non-woven-geotextile-price-india',
     'geotextile-hill-slope-protection-india',
     'geotextile-test-methods-explained',
     'geotextile-vs-geomembrane',

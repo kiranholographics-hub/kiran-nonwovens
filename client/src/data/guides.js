@@ -4677,6 +4677,121 @@ export const guides = [
     ],
   },
   {
+    slug: 'non-woven-geotextile-price-india',
+    title: 'Non woven geotextile price in India: what decides the rate per square metre',
+    seoTitle: 'Non Woven Geotextile Price in India',
+    description:
+      'What decides the price of non woven geotextile in India: GSM, PP or polyester, roll size, tests, freight and quantity. How to compare rates per square metre.',
+    readMins: 6,
+    published: '2026-12-16',
+    intro:
+      'Search for non woven geotextile price and you will find rates per square metre, per kilogram and per roll, and they rarely line up. Part of the gap is real: the weight, the fibre, the tests and the freight all cost something. Part of it is only how the rate is written. This page explains what decides a geotextile rate in India and how to compare two quotes on the same footing. It gives no rupee figures. Geotextile is made to order, so a rate follows a specification, and a number on a web page is for someone else’s fabric delivered somewhere else.',
+    sections: [
+      {
+        h: 'What moves a geotextile rate',
+        table: {
+          head: ['Factor', 'How it moves the rate', 'What to put in the enquiry'],
+          rows: [
+            ['GSM', 'More grams in every square metre means more fibre in every square metre', 'The GSM the drawing or specification sets'],
+            ['Fibre', 'PP and polyester cost different amounts, virgin and recycled fibre too, and fibre prices change over time', 'PP or polyester, and whether recycled fibre is acceptable'],
+            ['Test values', 'A project that names tensile, puncture or permeability values needs those values met and often tested by a laboratory', 'Every value the specification names, and who tests it'],
+            ['Roll width and length', 'Wider rolls mean fewer joints on site; length changes handling and freight', 'The roll size that suits your site'],
+            ['Quantity', 'Order size changes how a run is planned, packed and shipped', 'The total square metres, and any later phases'],
+            ['Freight', 'Geotextile is bulky for its weight, so delivery to a remote site can be a large share of the total', 'The site location and whether the rate is ex-works or delivered'],
+          ],
+        },
+        p: [
+          'Ordering terms such as minimum order and dispatch time are on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india). For the general picture of felt pricing see [what decides the price of needle punched felt](/guides/needle-punched-felt-price-factors-india).',
+        ],
+      },
+      {
+        h: 'Per square metre is the fair way to compare',
+        p: [
+          'Most geotextile on a project is bought by area, because the drawing gives an area to cover. Some quotes still come per kilogram. To turn one into the other: cost per square metre = rate per kilogram × GSM ÷ 1000. At the same rate per kilogram, a 400 GSM fabric costs twice as much per square metre as a 200 GSM fabric, because it carries twice the fibre. So a lower rate per kilogram is not a lower price if the GSM is higher. The [roll size and weight calculator](/guides/geotextile-roll-weight-and-coverage) works out square metres per tonne for any GSM.',
+        ],
+      },
+      {
+        h: 'Why two quotes for the same GSM can still differ',
+        list: [
+          'One GSM is nominal and the other is measured. A fabric sold as 200 GSM that weighs less contains less fibre',
+          'One is virgin fibre, the other recycled or a blend, which can look alike on site',
+          'One meets the test values in your specification and comes with a laboratory report, the other does not',
+          'One rate is ex-works and the other is delivered to site',
+          'The roll width differs, so the number of overlaps, and the fabric lost in them, differs',
+        ],
+        p: [
+          'Check the weight of a sample yourself before comparing; [how to test a nonwoven felt sample](/guides/how-to-test-a-nonwoven-felt-sample) shows how with a ruler and a small scale.',
+        ],
+      },
+      {
+        h: 'The cost of overlaps',
+        p: [
+          'You pay for the fabric in the overlaps too. Every joint between two rolls uses an overlap of the width your specification sets, and narrow rolls mean more joints across the same area. On a wide road or a large platform, a wider roll lowers the number of joints and the fabric lost in them. Count the overlaps when you work out the quantity, not only the plain area. The [installation guide](/guides/how-to-install-nonwoven-geotextile) covers how overlaps are laid.',
+        ],
+      },
+      {
+        h: 'Tax and paperwork',
+        p: [
+          'Geotextile and nonwoven felt are classified under chapter 56 of the HS code; see the [HS / HSN code guide](/guides/hs-code-nonwoven-felt-geotextile). GST applies at the rate set for the code at the time of sale. Ask for the HSN code and the tax to be shown on the quote, so two quotes are compared on the same basis. We do not state a tax rate on this page because rates can change.',
+        ],
+      },
+      {
+        h: 'How to ask for a rate you can compare',
+        list: [
+          'The area to cover, in square metres, and the overlap the specification sets',
+          'GSM and fibre, and any test values the specification names',
+          'Roll width and length that suit the site',
+          'Ex-works or delivered, and the site location',
+          'A sample of the specified fabric, weighed before you decide',
+        ],
+        p: [
+          'Send it through the [enquiry form](/contact#enquiry), or use the [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote). Samples are free, to any location.',
+        ],
+      },
+      {
+        h: 'Why we do not publish a rate list',
+        p: [
+          'Our geotextile is made to order in PP and polyester, so one list rate would not mean anything: it depends on the GSM, fibre, tests, roll size and where it is delivered. We quote after we read the specification. We make needle punched and thermal bonded nonwoven geotextile only, not woven geotextile, geogrid or geomembrane, so a rate from us covers the nonwoven layer and nothing else.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the price of non woven geotextile in India?',
+        a: 'It depends on the GSM, fibre, test values, roll size, quantity and delivery, so no single figure applies. Compare quotes per square metre on the same specification. We quote after reading the specification.',
+      },
+      {
+        q: 'How do I convert a geotextile price per kg to per square metre?',
+        a: 'Multiply the rate per kilogram by the GSM and divide by 1000. A 200 GSM fabric weighs 0.2 kg per square metre, so at the same rate per kilogram a 400 GSM fabric costs twice as much per square metre.',
+      },
+      {
+        q: 'Why is one geotextile quote much cheaper than another for the same GSM?',
+        a: 'Often because the GSM is nominal in one and measured in the other, the fibre is recycled in one, the test values are not met, or one rate is ex-works and the other delivered. Weigh a sample and compare on the same basis.',
+      },
+      {
+        q: 'Is geotextile cheaper in wider rolls?',
+        a: 'Wider rolls mean fewer joints on site, so less fabric is lost in overlaps. The rate per square metre may be the same, but the quantity you buy can be lower.',
+      },
+      {
+        q: 'Do you publish a geotextile rate list?',
+        a: 'No. The fabric is made to order, so the rate depends on the specification. Send the area, GSM, fibre, test values and site location through the enquiry form.',
+      },
+      {
+        q: 'Are samples free?',
+        a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: [
+      'geotextile-roll-weight-and-coverage',
+      'needle-punched-felt-price-factors-india',
+      'geotextile-gsm-for-road-construction-india',
+    ],
+  },
+  {
     slug: 'rolls-per-container-nonwoven-felt-india',
     updated: '2026-12-08',
     title: 'Rolls per container calculator: how many felt or geotextile rolls fit in a 20 ft or 40 ft',

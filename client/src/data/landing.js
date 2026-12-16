@@ -73,6 +73,7 @@ export const LANDING = {
       '[Woven vs nonwoven geotextile](/guides/woven-vs-nonwoven-geotextile) — which one a job needs',
       '[Polyester vs polypropylene](/guides/polyester-vs-polypropylene-nonwoven) — choosing a fibre',
       '[Roll weight and coverage](/guides/geotextile-roll-weight-and-coverage) — how much to order',
+      '[Non woven geotextile price](/guides/non-woven-geotextile-price-india) — what decides the rate per square metre',
       '[How to install nonwoven geotextile](/guides/how-to-install-nonwoven-geotextile) — site steps',
       '[Geotextile test methods explained](/guides/geotextile-test-methods-explained) — tensile, CBR puncture, AOS, permeability',
       '[How to test a sample](/guides/how-to-test-a-nonwoven-felt-sample) — before you order in bulk',
