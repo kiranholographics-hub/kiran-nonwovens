@@ -4677,6 +4677,111 @@ export const guides = [
     ],
   },
   {
+    slug: 'non-woven-geotextile-gsm-weights',
+    title: 'Non woven geotextile 100, 150, 200, 300 and 400 GSM: what each weight is used for',
+    seoTitle: 'Non Woven Geotextile 100 to 400 GSM Compared',
+    description:
+      'Non woven geotextile 100, 120, 150, 200, 250, 300 and 400 GSM compared: where each weight is used, roll weight, square metres per tonne, and what decides the grade.',
+    readMins: 6,
+    published: '2026-12-16',
+    intro:
+      'People search for non woven geotextile by its weight: 150 GSM, 200 GSM, 300 GSM, 400 GSM. The weight is the first number on most enquiries, so this page sets the common weights side by side: what each one weighs per square metre and per roll, how much ground a tonne covers, and where each band is usually considered. The ranges are indicative. The project specification and the engineer set the grade, and a sample should be checked against it before bulk.',
+    sections: [
+      {
+        h: 'The weights in numbers',
+        table: {
+          head: ['GSM', 'Weight of 1 m²', 'Area per tonne', '50 m roll, 5.0 m wide', '50 m roll, 5.2 m wide'],
+          rows: [
+            ['100', '0.10 kg', '10,000 m²', '25 kg', '26 kg'],
+            ['120', '0.12 kg', 'about 8,333 m²', '30 kg', 'about 31 kg'],
+            ['150', '0.15 kg', 'about 6,667 m²', 'about 38 kg', '39 kg'],
+            ['200', '0.20 kg', '5,000 m²', '50 kg', '52 kg'],
+            ['250', '0.25 kg', '4,000 m²', 'about 63 kg', '65 kg'],
+            ['300', '0.30 kg', 'about 3,333 m²', '75 kg', '78 kg'],
+            ['400', '0.40 kg', '2,500 m²', '100 kg', '104 kg'],
+          ],
+        },
+        p: [
+          'These are nominal fabric weights from GSM × area, without the core or packing. Our standard roll is 50 m long and 5.0–5.2 m wide, with other lengths on request. For any other size, use the [roll size and weight calculator](/guides/geotextile-roll-weight-and-coverage).',
+        ],
+      },
+      {
+        h: 'Where each band is usually considered',
+        table: {
+          head: ['Weight band', 'Where it is often considered', 'What can push the grade up'],
+          rows: [
+            ['100–150 GSM', 'Light separation on firm, well-drained ground; light filter layers, such as under a garden or terrace planting layer', 'Angular stone, wet ground, heavier traffic'],
+            ['200 GSM', 'Often the starting point for village and access roads on firm ground; it sits at the edge of the light and mid bands', 'Soft patches, wet-season traffic, coarse stone'],
+            ['250–300 GSM', 'Roads and embankments over softer or wetter ground, and filter layers behind walls and stone, depending on the soil', 'A very weak subgrade, heavy axle loads'],
+            ['400 GSM and above', 'Haul roads, heavy traffic, angular stone, and protection layers where the fabric cushions a membrane, a pipe or a tunnel lining', 'Sharp rock, high placement loads'],
+          ],
+        },
+        p: [
+          'This follows the indicative ranges in [which GSM geotextile for roads](/guides/geotextile-gsm-for-road-construction-india). A filter is chosen for the soil it holds back, not only for its weight, so two filter jobs can need very different grades.',
+        ],
+      },
+      {
+        h: 'Heavier is not automatically better',
+        p: [
+          'A heavier fabric costs more per square metre and is heavier to handle. On firm ground under fine stone, a very heavy grade can add cost without adding much. Where the job is filtration, the opening size and permeability matter as much as the weight. Choose the grade the design needs, and if the specification names test values such as puncture or permeability, those decide, not the GSM alone. See [geotextile test methods explained](/guides/geotextile-test-methods-explained).',
+        ],
+      },
+      {
+        h: 'GSM is not thickness',
+        p: [
+          'Two geotextiles of the same GSM can differ in thickness, depending on the fibre and the needling. A specification that names only thickness, or only GSM, leaves room for very different fabrics. [Felt thickness vs GSM](/guides/felt-thickness-vs-gsm) explains how weight, thickness and density relate, with a calculator.',
+        ],
+      },
+      {
+        h: 'Check the weight you receive',
+        p: [
+          'Weight is the easiest thing to check yourself. Cut a 10 cm × 10 cm square, weigh it on a scale that reads to 0.1 g, and multiply by 100: 2.0 g means 200 GSM, 3.0 g means 300 GSM. Cut several pieces from across the width and average them. [How to test a nonwoven felt sample](/guides/how-to-test-a-nonwoven-felt-sample) goes through it step by step.',
+        ],
+      },
+      {
+        h: 'What we make',
+        p: [
+          'We make needle punched and thermal bonded nonwoven geotextile in PP and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, so every weight on this page is inside our range. We do not make woven geotextile, geogrid or geomembrane. For what decides the rate at each weight, see [non woven geotextile price in India](/guides/non-woven-geotextile-price-india). Send the GSM, fibre, area and site through the [enquiry form](/contact#enquiry). Samples are free, to any location.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is 200 GSM non woven geotextile used for?',
+        a: 'It is often the starting point for village and access roads on firm ground. It sits at the edge of the light and mid bands, so wet or soft ground and heavy traffic may call for a heavier grade. The specification decides.',
+      },
+      {
+        q: 'Which GSM geotextile is used under a road?',
+        a: 'Indicatively about 100–200 GSM on firm, well-drained ground, about 200–400 GSM over soft or wet ground, and 400 GSM and above for haul roads and angular stone. The project specification sets the grade.',
+      },
+      {
+        q: 'How much does a 50 m roll of 300 GSM geotextile weigh?',
+        a: 'About 75 kg of fabric at 5.0 m wide and about 78 kg at 5.2 m wide, before the core and packing. The weight is GSM × width × length ÷ 1000.',
+      },
+      {
+        q: 'How many square metres does one tonne of 200 GSM geotextile cover?',
+        a: 'About 5,000 m². Divide 1,000,000 by the GSM to get square metres per tonne.',
+      },
+      {
+        q: 'Is 400 GSM geotextile better than 200 GSM?',
+        a: 'Not automatically. It is heavier, costs more and resists puncture better, but on firm ground under fine stone it may add nothing. Choose the grade the design needs.',
+      },
+      {
+        q: 'Which weights do you make?',
+        a: 'Needle punched and thermal bonded nonwoven geotextile from 100 to 1200 GSM, in PP and polyester, in rolls 5.0–5.2 m wide.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: [
+      'geotextile-gsm-for-road-construction-india',
+      'geotextile-roll-weight-and-coverage',
+      'non-woven-geotextile-price-india',
+    ],
+  },
+  {
     slug: 'non-woven-geotextile-price-india',
     title: 'Non woven geotextile price in India: what decides the rate per square metre',
     seoTitle: 'Non Woven Geotextile Price in India',
