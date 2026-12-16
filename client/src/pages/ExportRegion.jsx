@@ -61,6 +61,7 @@ const GUIDES_FOR_AREA = {
     'luggage-bag-support-felt-india',
     'packaging-protective-felt-india',
     'needle-punched-felt-price-factors-india',
+    'felt-ka-gsm-kaise-nikale',
     'felt-thickness-vs-gsm',
   ],
 };
