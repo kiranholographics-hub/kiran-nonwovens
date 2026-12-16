@@ -46,7 +46,7 @@ export const PAGE_SEO = {
   needleFelt: {
     title: 'Needle Punched Felt Manufacturer, India',
     description:
-      'Needle punched felt from Jaipur, India: polyester, PP and viscose, 100–1200 GSM, 5.0–5.2 m rolls, made to order. Free samples, export packing.',
+      'Needle punched non woven felt rolls from Jaipur, India: polyester, PP and viscose, 100–1200 GSM, 5.0–5.2 m wide, made to order. Free samples, export packing.',
   },
   india: {
     title: 'Nonwoven Felt & Geotextile in Jaipur, India',

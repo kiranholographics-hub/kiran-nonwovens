@@ -741,9 +741,9 @@ export const guides = [
   {
     slug: 'hs-code-nonwoven-felt-geotextile',
     title: 'HS code for nonwoven felt and geotextile: a guide for importers',
-    seoTitle: 'HS Code for Nonwoven Felt and Geotextile',
+    seoTitle: 'HS / HSN Code for Nonwoven Felt and Geotextile',
     description:
-      'How nonwoven fabric, needle punched felt and geotextile are classified under HS chapter 56, and what to tell your supplier and customs broker before you order.',
+      'How nonwoven fabric, needle punched felt and geotextile are classified under HS (HSN) chapter 56, and what to tell your supplier and customs broker before you order.',
     readMins: 4,
     intro:
       'Importers often start by searching for an HS code. Nonwovens and felt sit in chapter 56 of the Harmonized System, and the right code depends on how the fabric is made and how it is finished. This guide explains the logic so you can brief your supplier and your customs broker correctly.',
@@ -2592,9 +2592,9 @@ export const guides = [
     slug: 'geotextile-roll-weight-and-coverage',
     updated: '2026-11-16',
     title: 'Geotextile roll weight calculator: coverage from GSM, width and length',
-    seoTitle: 'Geotextile Roll Weight Calculator',
+    seoTitle: 'Geotextile Roll Size and Weight Calculator',
     description:
-      'Free geotextile roll calculator: enter GSM, width and length for roll weight and area, square metres per tonne, rolls needed, and container loading notes.',
+      'Free geotextile roll calculator: roll size (width and length) and GSM to roll weight and area, square metres per tonne, rolls needed, and container loading notes.',
     readMins: 5,
     published: '2026-10-25',
     intro:
@@ -3199,9 +3199,9 @@ export const guides = [
     slug: 'non-woven-geotextile-hindi',
     lang: 'hi',
     title: 'नॉन वोवन जियोटेक्सटाइल: क्या है, कहाँ लगता है और कैसे चुनें',
-    seoTitle: 'नॉन वोवन जियोटेक्सटाइल क्या है – हिंदी गाइड',
+    seoTitle: 'Geotextile Kya Hota Hai? जियोटेक्सटाइल गाइड',
     description:
-      'नॉन वोवन जियोटेक्सटाइल क्या है, सड़क, रेलवे, नाली और नहर में इसका काम क्या है, PP या पॉलिएस्टर कैसे चुनें और ऑर्डर के लिए क्या बताएं। आसान हिंदी में।',
+      'Geotextile kya hota hai? नॉन वोवन जियोटेक्सटाइल (geotextile kapda) सड़क, रेलवे, नाली और नहर में क्या काम करता है, PP या पॉलिएस्टर कैसे चुनें। आसान हिंदी में।',
     readMins: 6,
     published: '2026-10-25',
     intro:
@@ -3514,7 +3514,7 @@ export const guides = [
   {
     slug: 'how-to-install-nonwoven-geotextile',
     title: 'How to install nonwoven geotextile on site: laying, overlaps and cover',
-    seoTitle: 'How to Install Nonwoven Geotextile on Site',
+    seoTitle: 'How to Install Geotextile: Laying and Overlap',
     description:
       'Site steps for laying nonwoven geotextile: preparing the ground, rolling out, overlaps, pinning, placing fill and avoiding damage. General practice, not a spec.',
     readMins: 6,
