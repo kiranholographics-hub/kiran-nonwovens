@@ -36,6 +36,9 @@ const GUIDES_FOR_AREA = {
     'geotextile-landfill-mining-india',
     'geotextile-tunnel-waterproofing-protection-india',
     'geotextile-pipeline-cable-protection-india',
+    'non-woven-geotextile-price-india',
+    'non-woven-geotextile-gsm-weights',
+    'geotextile-vs-geogrid',
     'geotextile-hill-slope-protection-india',
     'geotextile-test-methods-explained',
     'geotextile-vs-geomembrane',
@@ -58,6 +61,7 @@ const GUIDES_FOR_AREA = {
     'luggage-bag-support-felt-india',
     'packaging-protective-felt-india',
     'needle-punched-felt-price-factors-india',
+    'felt-ka-gsm-kaise-nikale',
     'felt-thickness-vs-gsm',
   ],
 };

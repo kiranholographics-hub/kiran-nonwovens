@@ -741,9 +741,9 @@ export const guides = [
   {
     slug: 'hs-code-nonwoven-felt-geotextile',
     title: 'HS code for nonwoven felt and geotextile: a guide for importers',
-    seoTitle: 'HS Code for Nonwoven Felt and Geotextile',
+    seoTitle: 'HS / HSN Code for Nonwoven Felt and Geotextile',
     description:
-      'How nonwoven fabric, needle punched felt and geotextile are classified under HS chapter 56, and what to tell your supplier and customs broker before you order.',
+      'How nonwoven fabric, needle punched felt and geotextile are classified under HS (HSN) chapter 56, and what to tell your supplier and customs broker before you order.',
     readMins: 4,
     intro:
       'Importers often start by searching for an HS code. Nonwovens and felt sit in chapter 56 of the Harmonized System, and the right code depends on how the fabric is made and how it is finished. This guide explains the logic so you can brief your supplier and your customs broker correctly.',
@@ -2592,9 +2592,9 @@ export const guides = [
     slug: 'geotextile-roll-weight-and-coverage',
     updated: '2026-11-16',
     title: 'Geotextile roll weight calculator: coverage from GSM, width and length',
-    seoTitle: 'Geotextile Roll Weight Calculator',
+    seoTitle: 'Geotextile Roll Size and Weight Calculator',
     description:
-      'Free geotextile roll calculator: enter GSM, width and length for roll weight and area, square metres per tonne, rolls needed, and container loading notes.',
+      'Free geotextile roll calculator: roll size (width and length) and GSM to roll weight and area, square metres per tonne, rolls needed, and container loading notes.',
     readMins: 5,
     published: '2026-10-25',
     intro:
@@ -3199,9 +3199,9 @@ export const guides = [
     slug: 'non-woven-geotextile-hindi',
     lang: 'hi',
     title: 'नॉन वोवन जियोटेक्सटाइल: क्या है, कहाँ लगता है और कैसे चुनें',
-    seoTitle: 'नॉन वोवन जियोटेक्सटाइल क्या है – हिंदी गाइड',
+    seoTitle: 'Geotextile Kya Hota Hai? जियोटेक्सटाइल गाइड',
     description:
-      'नॉन वोवन जियोटेक्सटाइल क्या है, सड़क, रेलवे, नाली और नहर में इसका काम क्या है, PP या पॉलिएस्टर कैसे चुनें और ऑर्डर के लिए क्या बताएं। आसान हिंदी में।',
+      'Geotextile kya hota hai? नॉन वोवन जियोटेक्सटाइल (geotextile kapda) सड़क, रेलवे, नाली और नहर में क्या काम करता है, PP या पॉलिएस्टर कैसे चुनें। आसान हिंदी में।',
     readMins: 6,
     published: '2026-10-25',
     intro:
@@ -3514,7 +3514,7 @@ export const guides = [
   {
     slug: 'how-to-install-nonwoven-geotextile',
     title: 'How to install nonwoven geotextile on site: laying, overlaps and cover',
-    seoTitle: 'How to Install Nonwoven Geotextile on Site',
+    seoTitle: 'How to Install Geotextile: Laying and Overlap',
     description:
       'Site steps for laying nonwoven geotextile: preparing the ground, rolling out, overlaps, pinning, placing fill and avoiding damage. General practice, not a spec.',
     readMins: 6,
@@ -4674,6 +4674,440 @@ export const guides = [
       'geotextile-for-drainage-and-erosion-control',
       'how-to-install-nonwoven-geotextile',
       'geotextile-roll-weight-and-coverage',
+    ],
+  },
+  {
+    slug: 'felt-ka-gsm-kaise-nikale',
+    lang: 'hi',
+    title: 'Felt ka GSM kaise nikale: scale aur ruler se do minute mein',
+    seoTitle: 'Felt Ka GSM Kaise Nikale? Aasan Tarika',
+    description:
+      'Felt ya non woven fabric ka GSM kaise nikale: 10 x 10 cm ka tukda kaato, tolo, 100 se guna karo. Roll ke weight se GSM aur aam galtiyan, aasan Hinglish mein.',
+    readMins: 5,
+    published: '2026-12-16',
+    intro:
+      'GSM ka matlab hai grams per square metre, yaani ek square metre kapde ka weight gram mein. Felt, non woven fabric aur geotextile ka sauda aksar GSM par hi hota hai, isliye sample aane par sabse pehle GSM khud check karna chahiye. Iske liye lab ki zaroorat nahi: ek ruler, kainchi aur 0.1 gram tak padhne wala chhota scale kaafi hai. Is page par tarika, hisaab aur aam galtiyan hain.',
+    sections: [
+      {
+        h: 'Seedha tarika: 10 x 10 cm ka tukda',
+        list: [
+          'Sample mein se 10 cm x 10 cm ka seedha, chaukor tukda kaato',
+          'Use scale par tolo, gram mein',
+          'Jitne gram aaye, use 100 se guna karo. Wahi GSM hai',
+        ],
+        p: [
+          'Kyun 100 se guna? 10 cm x 10 cm = 0.01 square metre hai, yaani ek square metre ka sauvaan hissa. Is tukde ka weight 100 guna karo to poore square metre ka weight mil jaata hai.',
+        ],
+      },
+      {
+        h: 'Hisaab, udaharan ke saath',
+        table: {
+          head: ['Tukde ka size', 'Area', 'Weight', 'GSM'],
+          rows: [
+            ['10 cm x 10 cm', '0.01 m²', '1.5 g', '150 GSM'],
+            ['10 cm x 10 cm', '0.01 m²', '2.0 g', '200 GSM'],
+            ['10 cm x 10 cm', '0.01 m²', '3.0 g', '300 GSM'],
+            ['20 cm x 20 cm', '0.04 m²', '12.0 g', '300 GSM'],
+          ],
+        },
+        p: [
+          'Formula: GSM = weight (gram) ÷ area (square metre). 20 cm x 20 cm ka tukda 0.04 m² hai, isliye uske weight ko 25 se guna karo. Bada tukda tolna aasaan hota hai aur galti kam hoti hai.',
+        ],
+      },
+      {
+        h: 'Sahi result ke liye',
+        list: [
+          'Scale aisa ho jo 0.1 gram tak padhe; kitchen scale aksar kaafi nahi hota',
+          'Ek tukde par bharosa mat karo. Roll ki chaudai mein alag-alag jagah se 3 se 5 tukde kaato aur average lo',
+          'Kinare se thoda andar se kaato, kyunki kinara baaki kapde jaisa nahi bhi ho sakta',
+          'Tukda seedha aur sahi naap ka ho; tedha kata tukda galat GSM dega',
+          'Sample sookha ho. Geela ya seela felt zyada tolega',
+        ],
+      },
+      {
+        h: 'Poore roll ke weight se GSM',
+        p: [
+          'Agar poora roll tola ja sakta hai: GSM = roll ka weight (kg) x 1000 ÷ (chaudai m x lambai m). Jaise 5.2 m chauda, 50 m lamba roll jiska kapda 52 kg ka hai: 52 x 1000 ÷ 260 = 200 GSM. Dhyan rahe, core aur packing ka weight pehle ghata do, warna GSM zyada aayega. Har GSM ke roll weight ke liye [roll size aur weight calculator](/guides/geotextile-roll-weight-and-coverage) dekho.',
+        ],
+      },
+      {
+        h: 'GSM aur motai (thickness) alag hain',
+        p: [
+          'Ek hi GSM ke do felt ki motai alag ho sakti hai, fibre aur needling ke hisaab se. Isliye order mein GSM aur thickness dono likhwao. Teeno ka rishta [felt thickness vs GSM](/guides/felt-thickness-vs-gsm) mein calculator ke saath samjhaya hai. English mein poora tarika [how to test a nonwoven felt sample](/guides/how-to-test-a-nonwoven-felt-sample) mein hai.',
+        ],
+      },
+      {
+        h: 'Tolerance pehle tay karo',
+        p: [
+          'Koi bhi felt har jagah ek jaisa nahi hota, isliye GSM thoda upar-neeche aana normal hai. Kitna upar-neeche chalega, yeh order se pehle likhit mein tay karo, aur approved sample ko sambhal kar rakho. Pehla roll aaye to usi tarike se tolo aur sample se milao.',
+        ],
+      },
+      {
+        h: 'Hum kya banate hain',
+        p: [
+          'Hum needle punched aur thermal bonded felt aur geotextile banate hain: polyester, PP aur viscose mein, 100 se 1200 GSM tak, 5.0 se 5.2 m chaude roll mein. Sample free hai, kisi bhi jagah. Apna GSM, fibre aur kaam [enquiry form](/contact#enquiry) se bhejo. Geotextile ke baare mein Hindi mein [geotextile kya hota hai](/guides/non-woven-geotextile-hindi) bhi padho.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Felt ka GSM kaise nikale?',
+        a: '10 cm x 10 cm ka tukda kaato, 0.1 gram wale scale par tolo, aur weight ko 100 se guna karo. 2.0 gram aaye to 200 GSM. Alag jagah se kai tukde tolkar average lo.',
+      },
+      {
+        q: 'GSM ka matlab kya hai?',
+        a: 'Grams per square metre, yaani ek square metre kapde ka weight gram mein. 300 GSM ka matlab hai ek square metre ka weight 300 gram.',
+      },
+      {
+        q: 'Roll ke weight se GSM kaise nikale?',
+        a: 'Kapde ka weight (kg) x 1000 ko chaudai x lambai (metre) se bhaag do. Core aur packing ka weight pehle ghatao.',
+      },
+      {
+        q: 'Kya zyada GSM matlab zyada mota felt?',
+        a: 'Zaroori nahi. Ek hi GSM ke felt ki motai fibre aur needling se badal sakti hai. Isliye GSM aur thickness dono alag se dekho.',
+      },
+      {
+        q: 'Kya sample free hai?',
+        a: 'Haan, sample free hai, kisi bhi jagah. Pahunchne ka samay aapki jagah par nirbhar hai.',
+      },
+    ],
+    relatedProducts: [
+      'industrial/multi-colour-needle-punched-felt',
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+    ],
+    relatedGuides: [
+      'gsm-in-nonwoven-fabric',
+      'how-to-test-a-nonwoven-felt-sample',
+      'non-woven-geotextile-hindi',
+    ],
+  },
+  {
+    slug: 'geotextile-vs-geogrid',
+    title: 'Geotextile vs geogrid: two different jobs, and when a project uses both',
+    seoTitle: 'Geotextile vs Geogrid: Which One a Job Needs',
+    description:
+      'Geotextile vs geogrid explained: a nonwoven geotextile separates, filters and drains; a geogrid reinforces. When a job needs one, the other, or both together.',
+    readMins: 6,
+    published: '2026-12-16',
+    intro:
+      'Geotextile and geogrid are both called geosynthetics, are both laid under roads and walls, and are often named in the same tender. They do different jobs. A nonwoven geotextile is a fabric that separates layers, filters water and protects. A geogrid is an open grid that locks into stone and soil and reinforces them. Choosing one for the other’s job is a common and expensive mistake. This page sets out the difference and when a design uses both. We make nonwoven geotextile only, not geogrid, so we say plainly where our fabric fits and where it does not.',
+    sections: [
+      {
+        h: 'Side by side',
+        table: {
+          head: ['', 'Nonwoven geotextile', 'Geogrid'],
+          rows: [
+            ['What it looks like', 'A continuous felt-like fabric', 'An open grid of ribs with large openings'],
+            ['Main job', 'Separation, filtration, drainage, protection', 'Reinforcement: carrying tension and confining stone or soil'],
+            ['Water', 'Passes through the fabric and along it', 'Passes freely through the openings'],
+            ['Fine soil', 'Held back by the fabric', 'Passes through the openings'],
+            ['How it works', 'Keeps layers apart and filters the water between them', 'Stone locks into the openings and the ribs take the load'],
+            ['Typical places', 'Under road stone on fine soil, drains, behind walls, under stone protection, cushion over membranes', 'Weak subgrades under roads and platforms, reinforced soil walls, steep reinforced slopes'],
+          ],
+        },
+        p: [
+          'The key line is fine soil. A geogrid’s openings are made to let stone lock in, so they also let fine soil through. A geogrid on its own does not stop a clay subgrade pumping up into the stone; a separator does.',
+        ],
+      },
+      {
+        h: 'When a geotextile is the right choice',
+        list: [
+          'The job is to keep stone and soil apart on firm to moderate ground',
+          'Water has to leave the soil while the soil stays put, as around drains and behind walls',
+          'A membrane, pipe or lining needs a cushion against stone',
+          'Stone protection on a slope or bank needs a filter underneath',
+        ],
+        p: [
+          'The guides on [roads](/guides/geotextile-for-road-construction), [drainage](/guides/geotextile-for-drainage-and-erosion-control) and [retaining walls](/guides/geotextile-retaining-wall-drainage-india) go into each of these.',
+        ],
+      },
+      {
+        h: 'When a geogrid is the right choice',
+        list: [
+          'The subgrade is too weak to carry the traffic, and the design needs the stone layer stiffened',
+          'A wall or slope is built as reinforced soil, steeper than the soil could stand on its own',
+          'The design calls for tension to be carried in the ground',
+        ],
+        p: [
+          'A nonwoven geotextile does not do these jobs. It has little stiffness and stretches under load, which is why our other guides say plainly that it does not make soft ground strong.',
+        ],
+      },
+      {
+        h: 'When a project uses both',
+        p: [
+          'On a soft, fine-grained subgrade a design often uses both: a geotextile directly on the soil as a separator and filter, and a geogrid in or under the stone layer as reinforcement. Each does its own job, and neither replaces the other. Some products bond a geogrid to a nonwoven so they are laid in one pass. Whether a project needs one, the other or both is the engineer’s decision, and the drawing should say which goes where.',
+        ],
+      },
+      {
+        h: 'Common mistakes',
+        list: [
+          'Asking for a heavier geotextile to strengthen a weak subgrade, when the design calls for reinforcement',
+          'Using a geogrid alone on clay, so fines pump up into the stone over time',
+          'Treating woven geotextile, geogrid and nonwoven geotextile as one product; see [woven vs nonwoven geotextile](/guides/woven-vs-nonwoven-geotextile)',
+          'Leaving the separator out of a design that has a geogrid, to save cost',
+        ],
+      },
+      {
+        h: 'What we supply, and what we do not',
+        p: [
+          'We make needle punched and thermal bonded nonwoven geotextile in PP and polyester, 100 to 1200 GSM. We do not make geogrid, geocell, woven geotextile or geomembrane. If your drawing needs a geogrid, you will buy it elsewhere; if it also needs a nonwoven separator or filter, that layer is what we supply. The [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide) lists the other geosynthetics and what each does. If your project follows a standard or agency specification, confirm the current edition with your engineer. Send the GSM, area and site through the [enquiry form](/contact#enquiry). Samples are free, to any location.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the difference between geotextile and geogrid?',
+        a: 'A nonwoven geotextile is a continuous fabric that separates, filters, drains and protects. A geogrid is an open grid that reinforces stone and soil by interlock. They do different jobs and often work together.',
+      },
+      {
+        q: 'Can geotextile be used instead of geogrid?',
+        a: 'Not for reinforcement. A nonwoven geotextile has little stiffness and does not strengthen weak ground. Where the design calls for reinforcement, a geogrid or another reinforcing product is needed.',
+      },
+      {
+        q: 'Can geogrid be used instead of geotextile?',
+        a: 'Not as a separator on fine soil. A geogrid’s openings let fine soil through, so it does not stop clay mixing into the stone. Where separation or filtration is needed, a geotextile does that job.',
+      },
+      {
+        q: 'Should geotextile go under or over the geogrid?',
+        a: 'Where both are used on soft soil, the geotextile usually goes directly on the subgrade as the separator, with the geogrid above it in or under the stone. The drawing sets the order.',
+      },
+      {
+        q: 'Do you supply geogrid?',
+        a: 'No. We make needle punched and thermal bonded nonwoven geotextile only. If your design needs both, the nonwoven layer is what we supply.',
+      },
+      {
+        q: 'Are samples free?',
+        a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: [
+      'woven-vs-nonwoven-geotextile',
+      'geotextile-vs-geomembrane',
+      'nonwoven-geotextile-guide',
+    ],
+  },
+  {
+    slug: 'non-woven-geotextile-gsm-weights',
+    title: 'Non woven geotextile 100, 150, 200, 300 and 400 GSM: what each weight is used for',
+    seoTitle: 'Non Woven Geotextile 100 to 400 GSM Compared',
+    description:
+      'Non woven geotextile 100, 120, 150, 200, 250, 300 and 400 GSM compared: where each weight is used, roll weight, square metres per tonne, and what decides the grade.',
+    readMins: 6,
+    published: '2026-12-16',
+    intro:
+      'People search for non woven geotextile by its weight: 150 GSM, 200 GSM, 300 GSM, 400 GSM. The weight is the first number on most enquiries, so this page sets the common weights side by side: what each one weighs per square metre and per roll, how much ground a tonne covers, and where each band is usually considered. The ranges are indicative. The project specification and the engineer set the grade, and a sample should be checked against it before bulk.',
+    sections: [
+      {
+        h: 'The weights in numbers',
+        table: {
+          head: ['GSM', 'Weight of 1 m²', 'Area per tonne', '50 m roll, 5.0 m wide', '50 m roll, 5.2 m wide'],
+          rows: [
+            ['100', '0.10 kg', '10,000 m²', '25 kg', '26 kg'],
+            ['120', '0.12 kg', 'about 8,333 m²', '30 kg', 'about 31 kg'],
+            ['150', '0.15 kg', 'about 6,667 m²', 'about 38 kg', '39 kg'],
+            ['200', '0.20 kg', '5,000 m²', '50 kg', '52 kg'],
+            ['250', '0.25 kg', '4,000 m²', 'about 63 kg', '65 kg'],
+            ['300', '0.30 kg', 'about 3,333 m²', '75 kg', '78 kg'],
+            ['400', '0.40 kg', '2,500 m²', '100 kg', '104 kg'],
+          ],
+        },
+        p: [
+          'These are nominal fabric weights from GSM × area, without the core or packing. Our standard roll is 50 m long and 5.0–5.2 m wide, with other lengths on request. For any other size, use the [roll size and weight calculator](/guides/geotextile-roll-weight-and-coverage).',
+        ],
+      },
+      {
+        h: 'Where each band is usually considered',
+        table: {
+          head: ['Weight band', 'Where it is often considered', 'What can push the grade up'],
+          rows: [
+            ['100–150 GSM', 'Light separation on firm, well-drained ground; light filter layers, such as under a garden or terrace planting layer', 'Angular stone, wet ground, heavier traffic'],
+            ['200 GSM', 'Often the starting point for village and access roads on firm ground; it sits at the edge of the light and mid bands', 'Soft patches, wet-season traffic, coarse stone'],
+            ['250–300 GSM', 'Roads and embankments over softer or wetter ground, and filter layers behind walls and stone, depending on the soil', 'A very weak subgrade, heavy axle loads'],
+            ['400 GSM and above', 'Haul roads, heavy traffic, angular stone, and protection layers where the fabric cushions a membrane, a pipe or a tunnel lining', 'Sharp rock, high placement loads'],
+          ],
+        },
+        p: [
+          'This follows the indicative ranges in [which GSM geotextile for roads](/guides/geotextile-gsm-for-road-construction-india). A filter is chosen for the soil it holds back, not only for its weight, so two filter jobs can need very different grades.',
+        ],
+      },
+      {
+        h: 'Heavier is not automatically better',
+        p: [
+          'A heavier fabric costs more per square metre and is heavier to handle. On firm ground under fine stone, a very heavy grade can add cost without adding much. Where the job is filtration, the opening size and permeability matter as much as the weight. Choose the grade the design needs, and if the specification names test values such as puncture or permeability, those decide, not the GSM alone. See [geotextile test methods explained](/guides/geotextile-test-methods-explained).',
+        ],
+      },
+      {
+        h: 'GSM is not thickness',
+        p: [
+          'Two geotextiles of the same GSM can differ in thickness, depending on the fibre and the needling. A specification that names only thickness, or only GSM, leaves room for very different fabrics. [Felt thickness vs GSM](/guides/felt-thickness-vs-gsm) explains how weight, thickness and density relate, with a calculator.',
+        ],
+      },
+      {
+        h: 'Check the weight you receive',
+        p: [
+          'Weight is the easiest thing to check yourself. Cut a 10 cm × 10 cm square, weigh it on a scale that reads to 0.1 g, and multiply by 100: 2.0 g means 200 GSM, 3.0 g means 300 GSM. Cut several pieces from across the width and average them. [How to test a nonwoven felt sample](/guides/how-to-test-a-nonwoven-felt-sample) goes through it step by step.',
+        ],
+      },
+      {
+        h: 'What we make',
+        p: [
+          'We make needle punched and thermal bonded nonwoven geotextile in PP and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, so every weight on this page is inside our range. We do not make woven geotextile, geogrid or geomembrane. For what decides the rate at each weight, see [non woven geotextile price in India](/guides/non-woven-geotextile-price-india). Send the GSM, fibre, area and site through the [enquiry form](/contact#enquiry). Samples are free, to any location.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is 200 GSM non woven geotextile used for?',
+        a: 'It is often the starting point for village and access roads on firm ground. It sits at the edge of the light and mid bands, so wet or soft ground and heavy traffic may call for a heavier grade. The specification decides.',
+      },
+      {
+        q: 'Which GSM geotextile is used under a road?',
+        a: 'Indicatively about 100–200 GSM on firm, well-drained ground, about 200–400 GSM over soft or wet ground, and 400 GSM and above for haul roads and angular stone. The project specification sets the grade.',
+      },
+      {
+        q: 'How much does a 50 m roll of 300 GSM geotextile weigh?',
+        a: 'About 75 kg of fabric at 5.0 m wide and about 78 kg at 5.2 m wide, before the core and packing. The weight is GSM × width × length ÷ 1000.',
+      },
+      {
+        q: 'How many square metres does one tonne of 200 GSM geotextile cover?',
+        a: 'About 5,000 m². Divide 1,000,000 by the GSM to get square metres per tonne.',
+      },
+      {
+        q: 'Is 400 GSM geotextile better than 200 GSM?',
+        a: 'Not automatically. It is heavier, costs more and resists puncture better, but on firm ground under fine stone it may add nothing. Choose the grade the design needs.',
+      },
+      {
+        q: 'Which weights do you make?',
+        a: 'Needle punched and thermal bonded nonwoven geotextile from 100 to 1200 GSM, in PP and polyester, in rolls 5.0–5.2 m wide.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: [
+      'geotextile-gsm-for-road-construction-india',
+      'geotextile-roll-weight-and-coverage',
+      'non-woven-geotextile-price-india',
+    ],
+  },
+  {
+    slug: 'non-woven-geotextile-price-india',
+    title: 'Non woven geotextile price in India: what decides the rate per square metre',
+    seoTitle: 'Non Woven Geotextile Price in India',
+    description:
+      'What decides the price of non woven geotextile in India: GSM, PP or polyester, roll size, tests, freight and quantity. How to compare rates per square metre.',
+    readMins: 6,
+    published: '2026-12-16',
+    intro:
+      'Search for non woven geotextile price and you will find rates per square metre, per kilogram and per roll, and they rarely line up. Part of the gap is real: the weight, the fibre, the tests and the freight all cost something. Part of it is only how the rate is written. This page explains what decides a geotextile rate in India and how to compare two quotes on the same footing. It gives no rupee figures. Geotextile is made to order, so a rate follows a specification, and a number on a web page is for someone else’s fabric delivered somewhere else.',
+    sections: [
+      {
+        h: 'What moves a geotextile rate',
+        table: {
+          head: ['Factor', 'How it moves the rate', 'What to put in the enquiry'],
+          rows: [
+            ['GSM', 'More grams in every square metre means more fibre in every square metre', 'The GSM the drawing or specification sets'],
+            ['Fibre', 'PP and polyester cost different amounts, virgin and recycled fibre too, and fibre prices change over time', 'PP or polyester, and whether recycled fibre is acceptable'],
+            ['Test values', 'A project that names tensile, puncture or permeability values needs those values met and often tested by a laboratory', 'Every value the specification names, and who tests it'],
+            ['Roll width and length', 'Wider rolls mean fewer joints on site; length changes handling and freight', 'The roll size that suits your site'],
+            ['Quantity', 'Order size changes how a run is planned, packed and shipped', 'The total square metres, and any later phases'],
+            ['Freight', 'Geotextile is bulky for its weight, so delivery to a remote site can be a large share of the total', 'The site location and whether the rate is ex-works or delivered'],
+          ],
+        },
+        p: [
+          'Ordering terms such as minimum order and dispatch time are on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india). For the general picture of felt pricing see [what decides the price of needle punched felt](/guides/needle-punched-felt-price-factors-india).',
+        ],
+      },
+      {
+        h: 'Per square metre is the fair way to compare',
+        p: [
+          'Most geotextile on a project is bought by area, because the drawing gives an area to cover. Some quotes still come per kilogram. To turn one into the other: cost per square metre = rate per kilogram × GSM ÷ 1000. At the same rate per kilogram, a 400 GSM fabric costs twice as much per square metre as a 200 GSM fabric, because it carries twice the fibre. So a lower rate per kilogram is not a lower price if the GSM is higher. The [roll size and weight calculator](/guides/geotextile-roll-weight-and-coverage) works out square metres per tonne for any GSM.',
+        ],
+      },
+      {
+        h: 'Why two quotes for the same GSM can still differ',
+        list: [
+          'One GSM is nominal and the other is measured. A fabric sold as 200 GSM that weighs less contains less fibre',
+          'One is virgin fibre, the other recycled or a blend, which can look alike on site',
+          'One meets the test values in your specification and comes with a laboratory report, the other does not',
+          'One rate is ex-works and the other is delivered to site',
+          'The roll width differs, so the number of overlaps, and the fabric lost in them, differs',
+        ],
+        p: [
+          'Check the weight of a sample yourself before comparing; [how to test a nonwoven felt sample](/guides/how-to-test-a-nonwoven-felt-sample) shows how with a ruler and a small scale.',
+        ],
+      },
+      {
+        h: 'The cost of overlaps',
+        p: [
+          'You pay for the fabric in the overlaps too. Every joint between two rolls uses an overlap of the width your specification sets, and narrow rolls mean more joints across the same area. On a wide road or a large platform, a wider roll lowers the number of joints and the fabric lost in them. Count the overlaps when you work out the quantity, not only the plain area. The [installation guide](/guides/how-to-install-nonwoven-geotextile) covers how overlaps are laid.',
+        ],
+      },
+      {
+        h: 'Tax and paperwork',
+        p: [
+          'Geotextile and nonwoven felt are classified under chapter 56 of the HS code; see the [HS / HSN code guide](/guides/hs-code-nonwoven-felt-geotextile). GST applies at the rate set for the code at the time of sale. Ask for the HSN code and the tax to be shown on the quote, so two quotes are compared on the same basis. We do not state a tax rate on this page because rates can change.',
+        ],
+      },
+      {
+        h: 'How to ask for a rate you can compare',
+        list: [
+          'The area to cover, in square metres, and the overlap the specification sets',
+          'GSM and fibre, and any test values the specification names',
+          'Roll width and length that suit the site',
+          'Ex-works or delivered, and the site location',
+          'A sample of the specified fabric, weighed before you decide',
+        ],
+        p: [
+          'Send it through the [enquiry form](/contact#enquiry), or use the [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote). Samples are free, to any location.',
+        ],
+      },
+      {
+        h: 'Why we do not publish a rate list',
+        p: [
+          'Our geotextile is made to order in PP and polyester, so one list rate would not mean anything: it depends on the GSM, fibre, tests, roll size and where it is delivered. We quote after we read the specification. We make needle punched and thermal bonded nonwoven geotextile only, not woven geotextile, geogrid or geomembrane, so a rate from us covers the nonwoven layer and nothing else.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the price of non woven geotextile in India?',
+        a: 'It depends on the GSM, fibre, test values, roll size, quantity and delivery, so no single figure applies. Compare quotes per square metre on the same specification. We quote after reading the specification.',
+      },
+      {
+        q: 'How do I convert a geotextile price per kg to per square metre?',
+        a: 'Multiply the rate per kilogram by the GSM and divide by 1000. A 200 GSM fabric weighs 0.2 kg per square metre, so at the same rate per kilogram a 400 GSM fabric costs twice as much per square metre.',
+      },
+      {
+        q: 'Why is one geotextile quote much cheaper than another for the same GSM?',
+        a: 'Often because the GSM is nominal in one and measured in the other, the fibre is recycled in one, the test values are not met, or one rate is ex-works and the other delivered. Weigh a sample and compare on the same basis.',
+      },
+      {
+        q: 'Is geotextile cheaper in wider rolls?',
+        a: 'Wider rolls mean fewer joints on site, so less fabric is lost in overlaps. The rate per square metre may be the same, but the quantity you buy can be lower.',
+      },
+      {
+        q: 'Do you publish a geotextile rate list?',
+        a: 'No. The fabric is made to order, so the rate depends on the specification. Send the area, GSM, fibre, test values and site location through the enquiry form.',
+      },
+      {
+        q: 'Are samples free?',
+        a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: [
+      'geotextile-roll-weight-and-coverage',
+      'needle-punched-felt-price-factors-india',
+      'geotextile-gsm-for-road-construction-india',
     ],
   },
   {

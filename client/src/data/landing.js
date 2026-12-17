@@ -15,7 +15,7 @@ export const LANDING = {
     seo: {
       title: 'Non Woven Geotextile Manufacturer, India',
       description:
-        'Needle punched nonwoven geotextile from Jaipur, India: polyester and PP, 100–1200 GSM, 5.0–5.2 m rolls, made to order. Free samples, export packing.',
+        'Needle punched non woven geotextile from Jaipur, India: PP and polyester, 100–1200 GSM including 150, 200, 300 and 400 GSM, 5.0–5.2 m rolls. Free samples.',
     },
     kicker: 'Nonwoven geotextile · Jaipur, India',
     h1: 'Non woven geotextile manufacturer in India',
@@ -74,7 +74,8 @@ export const LANDING = {
       '[Woven vs nonwoven geotextile](/guides/woven-vs-nonwoven-geotextile) — which one a job needs',
       '[Polyester vs polypropylene](/guides/polyester-vs-polypropylene-nonwoven) — choosing a fibre',
       '[Roll weight and coverage](/guides/geotextile-roll-weight-and-coverage) — how much to order',
-      '[Geotextile price per m²](/guides/geotextile-price-per-square-metre-india) — what decides it, and comparing quotes',
+      '[Non woven geotextile price](/guides/non-woven-geotextile-price-india) — what decides the rate per square metre',
+      '[100 to 400 GSM compared](/guides/non-woven-geotextile-gsm-weights) — which weight for which job',
       '[How to install nonwoven geotextile](/guides/how-to-install-nonwoven-geotextile) — site steps',
       '[Geotextile test methods explained](/guides/geotextile-test-methods-explained) — tensile, CBR puncture, AOS, permeability',
       '[How to test a sample](/guides/how-to-test-a-nonwoven-felt-sample) — before you order in bulk',
@@ -116,7 +117,7 @@ export const LANDING = {
     seo: {
       title: 'Filter Felt Manufacturer, India',
       description:
-        'Needle punched polyester and PP filter felt from Jaipur, India, as roll stock for cool and moderate-temperature dust collection. Made to order, free samples.',
+        'Needle punched polyester and PP (polypropylene) filter felt from Jaipur, India, as roll stock for dust collector filter bags at cool and moderate temperatures.',
     },
     kicker: 'Needle punched filter felt · Jaipur, India',
     h1: 'Filter felt manufacturer in India',

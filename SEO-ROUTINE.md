@@ -137,6 +137,12 @@ Queue extension (16 Nov, keyword check). Every topic above that is still unticke
 - [x] geotextile for pipeline and cable protection India (18 Nov) -> /guides/geotextile-pipeline-cable-protection-india
 - [x] (12 Dec -> /guides/how-long-does-geotextile-last) how long nonwoven geotextile lasts: what decides its life (polymer, sunlight before cover, burial conditions, chemistry). No years promised. Informational, high search interest.
 - [ ] (ask) paving fabric under asphalt overlays, India (bitumen-absorbing nonwoven interlayer, reflective crack control). SERP is manufacturer product pages. Needs the owner to confirm we make a paving-grade nonwoven (bitumen retention, heat stability) before anything is written; skip until answered.
+Queue extension (16 Dec, Google autocomplete, see research/2026-12-16-keyword-map.md). Real searches with no page yet:
+- [x] non woven geotextile price in India: what decides the rate per square metre (16 Dec) -> /guides/non-woven-geotextile-price-india
+- [x] non woven geotextile by weight: 100, 120, 150, 200, 250, 300, 400 GSM (16 Dec) -> /guides/non-woven-geotextile-gsm-weights
+- [x] geotextile vs geogrid: which one a job needs (16 Dec) -> /guides/geotextile-vs-geogrid
+- [x] felt ka GSM kaise nikale: Hinglish page (16 Dec) -> /guides/felt-ka-gsm-kaise-nikale
+- [x] geotextile for waterproofing: SKIPPED (16 Dec), owner said we do not make a light waterproofing reinforcement fabric. Do not write it.
 Checked and NOT added: "needle punched felt supplier Jaipur" (crowded with local Jaipur makers and traders; /india and /needle-punched-felt-india already cover it) and "geotextile for river bank and flood embankments" (overlaps the gabion, geobag and hill slope guides).
 Rules: no MOQ, price, lead time, certification, capacity, client names, years or standards-compliance claims; MoRTH/IRC/RDSO/BIS only as "confirm the current edition with your engineer"; we make needle punched and thermal bonded only (not spunbond, spunlace, meltblown); keep the Miracle Nonwoven Industries wording; do not name or rank competitors.
 

@@ -46,7 +46,7 @@ export const PAGE_SEO = {
   needleFelt: {
     title: 'Needle Punched Felt Manufacturer, India',
     description:
-      'Needle punched felt from Jaipur, India: polyester, PP and viscose, 100–1200 GSM, 5.0–5.2 m rolls, made to order. Free samples, export packing.',
+      'Needle punched non woven felt rolls from Jaipur, India: polyester, PP and viscose, 100–1200 GSM, 5.0–5.2 m wide, made to order. Free samples, export packing.',
   },
   india: {
     title: 'Nonwoven Felt & Geotextile in Jaipur, India',
@@ -317,6 +317,7 @@ export function productFaq(product) {
       '[solar plant access roads guide](/guides/geotextile-solar-plant-access-roads-india)',
       '[nonwoven geotextile guide](/guides/nonwoven-geotextile-guide)',
       '[woven vs nonwoven geotextile guide](/guides/woven-vs-nonwoven-geotextile)',
+      '[geotextile vs geogrid guide](/guides/geotextile-vs-geogrid)',
       '[geobag fabric guide](/guides/geobag-fabric-nonwoven-geotextile-india)',
       '[canal and pond lining guide](/guides/geotextile-canal-pond-lining-india)',
       '[green roof and terrace garden guide](/guides/geotextile-green-roof-terrace-garden-india)',
@@ -327,6 +328,8 @@ export function productFaq(product) {
       '[pipeline and cable protection guide](/guides/geotextile-pipeline-cable-protection-india)',
       '[roll weight and coverage guide](/guides/geotextile-roll-weight-and-coverage)',
       '[felt rolls per container guide](/guides/rolls-per-container-nonwoven-felt-india)',
+      '[non woven geotextile price guide](/guides/non-woven-geotextile-price-india)',
+      '[geotextile GSM weights guide](/guides/non-woven-geotextile-gsm-weights)',
       '[embankments on soft soil guide](/guides/geotextile-embankment-soft-soil-india)',
       '[hill slope protection guide](/guides/geotextile-hill-slope-protection-india)',
       '[geotextile test methods guide](/guides/geotextile-test-methods-explained)',
@@ -347,6 +350,7 @@ export function productFaq(product) {
       '[felt grow bag fabric](/guides/felt-grow-bag-fabric-nonwoven-india)',
       '[needle punched exhibition carpet rolls](/guides/exhibition-carpet-needle-punched-nonwoven-india)',
       '[what decides the price of needle punched felt](/guides/needle-punched-felt-price-factors-india)',
+      '[felt ka GSM kaise nikale (Hinglish)](/guides/felt-ka-gsm-kaise-nikale)',
     ])}.`,
     carpet:
       'Read our guide to [needle punched exhibition carpet rolls](/guides/exhibition-carpet-needle-punched-nonwoven-india) and the [carpet backing and flooring underlay felt guide](/guides/carpet-backing-and-underlay-felt).',

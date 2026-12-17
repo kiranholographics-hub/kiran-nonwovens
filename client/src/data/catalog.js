@@ -269,7 +269,7 @@ export const products = [
     seo: {
       title: 'PP Non Woven Geotextile, 100–1200 GSM | Kiran Nonwovens',
       metaDescription:
-        'Needle punched PP non woven geotextile, 100–1200 GSM in 5.0–5.2 m rolls, for roads, embankments and subgrades: separation, filtration and drainage.',
+        'Needle punched PP geotextile fabric (geotextile cloth, sheet or membrane) for roads, embankments and subgrades: separation, filtration and drainage. Custom GSM.',
     },
   }),
   product({
