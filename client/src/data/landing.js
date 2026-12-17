@@ -40,6 +40,7 @@ export const LANDING = {
       '[Drainage and erosion control](/guides/geotextile-for-drainage-and-erosion-control), [retaining walls](/guides/geotextile-retaining-wall-drainage-india) and [hill slopes](/guides/geotextile-hill-slope-protection-india)',
       '[Gabions and stone pitching](/guides/geotextile-gabion-stone-pitching-india), [paver block bases](/guides/geotextile-under-paver-blocks-india), [green roofs](/guides/geotextile-green-roof-terrace-garden-india) and [sports fields](/guides/geotextile-sports-field-turf-drainage-india)',
       '[Canal and pond lining](/guides/geotextile-canal-pond-lining-india), [landfill and mining](/guides/geotextile-landfill-mining-india) and [geobags](/guides/geobag-fabric-nonwoven-geotextile-india)',
+      '[Waterproofing on terraces, basements and tanks](/guides/geotextile-for-waterproofing-india): protection over the membrane, not a waterproof layer itself',
     ],
     notTitle: 'What we do not supply',
     notText: [
@@ -73,6 +74,7 @@ export const LANDING = {
       '[Woven vs nonwoven geotextile](/guides/woven-vs-nonwoven-geotextile) — which one a job needs',
       '[Polyester vs polypropylene](/guides/polyester-vs-polypropylene-nonwoven) — choosing a fibre',
       '[Roll weight and coverage](/guides/geotextile-roll-weight-and-coverage) — how much to order',
+      '[Geotextile price per m²](/guides/geotextile-price-per-square-metre-india) — what decides it, and comparing quotes',
       '[How to install nonwoven geotextile](/guides/how-to-install-nonwoven-geotextile) — site steps',
       '[Geotextile test methods explained](/guides/geotextile-test-methods-explained) — tensile, CBR puncture, AOS, permeability',
       '[How to test a sample](/guides/how-to-test-a-nonwoven-felt-sample) — before you order in bulk',

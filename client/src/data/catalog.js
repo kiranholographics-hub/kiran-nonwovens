@@ -267,9 +267,9 @@ export const products = [
     ],
     specs: { fibre: ['PP (virgin)', 'PP (recycled)'] },
     seo: {
-      title: 'PP Geotextile Fabric for Civil Works | Kiran Nonwovens',
+      title: 'PP Non Woven Geotextile, 100–1200 GSM | Kiran Nonwovens',
       metaDescription:
-        'Needle punched PP geotextile for roads, embankments and subgrades: separation, filtration and reinforcement. Custom GSM, width and roll length.',
+        'Needle punched PP non woven geotextile, 100–1200 GSM in 5.0–5.2 m rolls, for roads, embankments and subgrades: separation, filtration and drainage.',
     },
   }),
   product({
