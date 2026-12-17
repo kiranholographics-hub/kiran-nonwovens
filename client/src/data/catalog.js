@@ -269,7 +269,7 @@ export const products = [
     seo: {
       title: 'PP Geotextile Fabric for Civil Works | Kiran Nonwovens',
       metaDescription:
-        'Needle punched PP geotextile for roads, embankments and subgrades: separation, filtration and reinforcement. Custom GSM, width and roll length.',
+        'Needle punched PP geotextile fabric (geotextile cloth, sheet or membrane) for roads, embankments and subgrades: separation, filtration and drainage. Custom GSM.',
     },
   }),
   product({
