@@ -4782,6 +4782,114 @@ export const guides = [
     ],
   },
   {
+    slug: 'geotextile-vs-weed-barrier-fabric',
+    title: 'Geotextile vs weed barrier fabric: what each one is made for, and which a garden or path needs',
+    seoTitle: 'Geotextile vs Weed Barrier Fabric',
+    description:
+      'Non woven geotextile vs weed barrier (landscape fabric): one separates and drains under stone, the other blocks light in planting beds. Which one a job needs.',
+    readMins: 5,
+    published: '2026-12-18',
+    intro:
+      'Geotextile, weed mat, weed barrier, landscape fabric and weed membrane are often sold side by side and used as if they were the same thing. They overlap, but they are made for different jobs. A weed barrier is made to keep light off the soil so seeds under it do not grow. A nonwoven geotextile is made to keep two layers apart, usually soil and stone, while water passes through. This guide sets out the difference and helps you pick the right one for a path, a driveway, a planting bed or a drain.',
+    sections: [
+      {
+        h: 'Side by side',
+        table: {
+          head: ['', 'Nonwoven geotextile', 'Weed barrier / landscape fabric'],
+          rows: [
+            ['Main job', 'Separation, filtration, drainage under soil or stone', 'Blocking light so weed seeds under it do not grow'],
+            ['Where it goes', 'Buried: under gravel, stone, pavers, drains, fill', 'On the soil surface, usually under mulch or bark, with plants through cut holes'],
+            ['Typical make', 'Needle punched felt of PP or polyester fibres', 'Often woven PP tape or a light spunbond sheet'],
+            ['Feel', 'Thick and soft, like felt', 'Usually thin and light'],
+            ['Water', 'Passes through and along the fabric', 'Passes through, so plants still get rain'],
+            ['Sunlight', 'Normally covered, so it is not made to sit in the sun', 'Often sold as UV stabilised for a surface layer; check the grade'],
+          ],
+        },
+        p: [
+          'The short version: if the fabric will be buried under stone or fill, its job is separation and a nonwoven geotextile fits. If it will lie on the surface of a planting bed to stop weeds, a weed barrier is the usual choice.',
+        ],
+      },
+      {
+        h: 'Where a nonwoven geotextile is the better choice',
+        list: [
+          'Gravel paths and driveways: it keeps the gravel from sinking into the soil and the soil from coming up into the gravel',
+          'Under the aggregate base of paver blocks, on fine or clay soil',
+          'Around garden drains, French drains and soakaways, where it lets water in and keeps fine soil out',
+          'Terrace gardens and green roofs, as the filter layer between the soil and the drainage layer',
+          'Behind small garden retaining walls, so water drains without washing soil out',
+        ],
+        p: [
+          'In each of these the fabric is under a layer that keeps the light off it anyway. Stopping weeds is a side effect at best; the reason to use it is that the layers stay apart and water keeps moving.',
+        ],
+      },
+      {
+        h: 'Where a weed barrier is the better choice',
+        list: [
+          'Planting beds and borders, under bark, mulch or decorative stone, with holes cut for each plant',
+          'Nursery and polyhouse floors, where pots stand on the fabric',
+          'Around young trees and hedges in the first years',
+        ],
+        p: [
+          'Here the fabric sits on or near the surface, the main job is to keep light off, and it is meant to be lifted or replaced in time. A thick buried-type fabric adds cost without doing the light-blocking job better.',
+        ],
+      },
+      {
+        h: 'Can a nonwoven geotextile stop weeds?',
+        p: [
+          'Partly, and only from below. Covered with gravel or stone, the soil under it gets little light, and the fabric makes it harder for roots and shoots from the soil to come up. It does not stop weeds from seeds that land on top. Wind, birds and leaf litter leave seeds and fine dust in the gravel, and in time those grow whatever fabric is underneath.',
+          'Two other limits apply to any fabric. Strong perennial weeds can find their way through overlaps, cut edges and holes, so overlaps need to be generous and pinned. And a fabric left open to the sun breaks down faster unless the grade is made for it, so keep a buried fabric covered and ask whether a surface fabric is UV stabilised.',
+        ],
+      },
+      {
+        h: 'Common mistakes',
+        list: [
+          'Laying weed mat under a driveway, where it is too light to keep the stone and soil apart under car loads',
+          'Expecting any fabric to keep gravel weed free for years without raking or spot weeding',
+          'Putting thick mulch on top of fabric: as it breaks down it becomes a seed bed above the fabric',
+          'Leaving a buried-type fabric exposed at the edges of a path, where sunlight weakens it',
+          'Small overlaps with no pins, which open up as the ground moves',
+        ],
+      },
+      {
+        h: 'What we make',
+        p: [
+          'We make needle punched nonwoven geotextile in PP and polyester, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not make woven or spunbond weed mats. For paths, driveways, drains and terrace gardens, the [GSM weights guide](/guides/non-woven-geotextile-gsm-weights) helps pick a weight, and samples are free to any location so you can check the fabric before you order.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is geotextile the same as landscape fabric?',
+        a: 'No. Both let water through, but landscape fabric is made to block light on the surface of a bed, while a nonwoven geotextile is made to be buried and keep soil and stone apart.',
+      },
+      {
+        q: 'Which fabric goes under a gravel driveway?',
+        a: 'A nonwoven geotextile, laid on the prepared soil under the stone. It keeps the stone from pressing into the soil. Ask your contractor for the weight; firm ground needs less than soft or wet ground.',
+      },
+      {
+        q: 'Will a geotextile under gravel stop all weeds?',
+        a: 'No. It reduces weeds coming up from the soil, but seeds that land in the gravel from above will still grow. Plan on light weeding or raking.',
+      },
+      {
+        q: 'Can I use a nonwoven geotextile in a planting bed?',
+        a: 'It can be used, but a lighter weed barrier usually does that job at lower cost. A nonwoven is worth it where the bed also needs drainage or separation, such as over a drainage layer on a terrace.',
+      },
+      {
+        q: 'Do you send samples?',
+        a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: [
+      'geotextile-under-paver-blocks-india',
+      'geotextile-green-roof-terrace-garden-india',
+      'non-woven-geotextile-gsm-weights',
+    ],
+  },
+  {
     slug: 'geotextile-vs-geogrid',
     title: 'Geotextile vs geogrid: two different jobs, and when a project uses both',
     seoTitle: 'Geotextile vs Geogrid: Which One a Job Needs',
