@@ -298,6 +298,7 @@ export const guides = [
         p: [
           'To turn the area into rolls and weight, use the [geotextile roll calculator](/guides/geotextile-roll-weight-and-coverage); for shipping, the [rolls per container calculator](/guides/rolls-per-container-nonwoven-felt-india).',
           'Follow the project engineer’s installation details for overlaps and cover. Polypropylene is sensitive to prolonged sunlight, so geotextiles are normally covered soon after they are laid; follow the exposure limit in your specification. The [installation guide](/guides/how-to-install-nonwoven-geotextile) covers overlaps, anchoring and cover.',
+          'Choosing a supplier? Our [non woven geotextile manufacturer in India](/non-woven-geotextile-manufacturer-india) page covers the range, testing and how project orders run.',
         ],
       },
     ],
@@ -525,6 +526,7 @@ export const guides = [
         ],
         p: [
           'The felts are easy to cut, mould, laminate, stitch and die-cut, so they move straight into component production.',
+          'OEMs and tier suppliers can see how we work on the [automotive felt manufacturer in India](/automotive-felt-manufacturer-india) page.',
         ],
       },
     ],
@@ -877,6 +879,7 @@ export const guides = [
         h: 'Ordering for a road project',
         p: [
           'Material is made to order across a 100–1200 GSM range and roll widths of 5.0–5.2 m. Share your application, GSM, quantity and destination port through the [enquiry form](/contact#enquiry), or read our [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote) first. Samples are available on request.',
+          'For roll sizes, grades and delivery to site, see our [non woven geotextile manufacturer in India](/non-woven-geotextile-manufacturer-india) page.',
         ],
       },
     ],
@@ -1004,6 +1007,7 @@ export const guides = [
         ],
         p: [
           'If some of that is unknown, describe the plant and the dust and send a swatch of the media you use today. Send it through the [enquiry form](/contact#enquiry) and our team will recommend a construction; samples of [filter geo bag felt](/products/geotextile/filter-geo-bag-felt) are available on request so you can trial it before a bulk order.',
+          'Plants buying filter media can see what we make on our [filter felt manufacturer in India](/filter-felt-manufacturer-india) page.',
         ],
       },
     ],
@@ -1332,6 +1336,7 @@ export const guides = [
         ],
         p: [
           'Material is made to order from 100 to 1200 GSM in roll widths of 5.0–5.2 m. Send the application, the design values and the quantity through the [enquiry form](/contact#enquiry); samples are available on request. If you are also laying fabric under a carriageway, read [geotextile for road construction](/guides/geotextile-for-road-construction).',
+          'Buying in volume? The [non woven geotextile manufacturer in India](/non-woven-geotextile-manufacturer-india) page explains our range and supply.',
         ],
       },
     ],
@@ -1468,6 +1473,7 @@ export const guides = [
           'Needle punched nonwoven geotextile is made to order across a 100–1200 GSM range in roll widths of 5.0–5.2 m, in PP (virgin or recycled) or polyester. See our [PP geotextile for civil works](/products/geotextile/pp-geotextile-fabric-for-civil-works), and the wider guide to [geotextile for road construction in India](/guides/geotextile-for-road-construction).',
           'Send the GSM and the test values your specification requires through the [enquiry form](/contact#enquiry), or read the [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote) first. Samples are available on request.',
           'To turn the road area into rolls and tonnes, use the [geotextile roll calculator](/guides/geotextile-roll-weight-and-coverage).',
+          'Tender buyers can find our range, test reports and dispatch details on the [non woven geotextile manufacturer in India](/non-woven-geotextile-manufacturer-india) page.',
         ],
       },
     ],
@@ -1997,6 +2003,7 @@ export const guides = [
         ],
         p: [
           'If the temperature at a point is unknown, say so — it is the one figure worth measuring before ordering. Send the details through the [enquiry form](/contact#enquiry); samples are available on request so you can trial the media before a bulk order. For sourcing background, see [nonwoven manufacturers in India](/guides/nonwoven-manufacturers-in-india).',
+          'Our [filter felt manufacturer in India](/filter-felt-manufacturer-india) page sets out the media we make and how supply runs.',
         ],
       },
     ],
@@ -2439,6 +2446,7 @@ export const guides = [
         ],
         p: [
           'Send it through the [enquiry form](/contact#enquiry); samples are available on request. For buying from an Indian supplier more generally, see [nonwoven manufacturers in India](/guides/nonwoven-manufacturers-in-india).',
+          'How sampling, approval and series supply run is set out on our [automotive felt manufacturer in India](/automotive-felt-manufacturer-india) page.',
         ],
       },
     ],
@@ -2687,6 +2695,7 @@ export const guides = [
         h: 'Ordering by weight or by area',
         p: [
           'Tell us the GSM, the width, the length per roll and the number of rolls, or the area in m². Our export team will confirm the roll count and the shipped weight with your quote. Read how GSM works in our [GSM guide](/guides/gsm-in-nonwoven-fabric), how to choose it for roads in the [road geotextile GSM guide](/guides/geotextile-gsm-for-road-construction-india), and what to include in an enquiry in the [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote). Samples are available on request.',
+          'Roll sizes, grades and supply are on our [non woven geotextile manufacturer in India](/non-woven-geotextile-manufacturer-india) page.',
         ],
       },
     ],
@@ -4956,6 +4965,7 @@ export const guides = [
         h: 'What we make',
         p: [
           'We make needle punched and thermal bonded nonwoven geotextile in PP and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, so every weight on this page is inside our range. We do not make woven geotextile, geogrid or geomembrane. For what decides the rate at each weight, see [non woven geotextile price in India](/guides/non-woven-geotextile-price-india). Send the GSM, fibre, area and site through the [enquiry form](/contact#enquiry). Samples are free, to any location.',
+          'Our [non woven geotextile manufacturer in India](/non-woven-geotextile-manufacturer-india) page sets out what we make for civil works.',
         ],
       },
     ],
