@@ -39,6 +39,7 @@ const GUIDES_FOR_AREA = {
     'non-woven-geotextile-price-india',
     'non-woven-geotextile-gsm-weights',
     'geotextile-vs-geogrid',
+    'geotextile-vs-weed-barrier-fabric',
     'geotextile-hill-slope-protection-india',
     'geotextile-test-methods-explained',
     'geotextile-vs-geomembrane',

@@ -38,6 +38,23 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
+## 17 Dec 2026 (Thursday: internal links to the three manufacturer landing pages)
+
+- Product-page tool links merged and deployed 16 Dec (PR #93, after an SEO-LOG merge conflict
+  with #92); indexing requested.
+- Audit of in-content links (inside `<main>`, nav and footer excluded) across all 100 built
+  pages: no broken internal links. Weakest money pages: /non-woven-geotextile-manufacturer-india
+  (3 in-content links), /automotive-felt-manufacturer-india (2), /filter-felt-manufacturer-india
+  (2), and those links came only from each other.
+- Fix: keyword-anchor links from the matching category pages (geotextile, automotive,
+  industrial; seo.js category copy) and from 10 guides (geotextile hub, road GSM, road, GSM
+  weights, roll calculator, drainage; NVH and OEM automotive; dust collector and bag filter
+  felt). Each sentence is worded differently to avoid repeated lines. Result: geotextile landing
+  10 in-content links, automotive 5, filter 5.
+- Note: another session is adding daily guides (#94 to #98); this session keeps to links,
+  tools and fixes so topics do not overlap.
+- Checks: build, smoke, content test passed.
+
 ## 16 Dec 2026 (Wednesday: product pages link the calculators)
 
 - GSM to oz converter merged and deployed 15 Dec (PR #91); indexing requested for the guide and

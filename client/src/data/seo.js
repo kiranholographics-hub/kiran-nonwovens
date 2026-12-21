@@ -68,6 +68,7 @@ export const CATEGORY_COPY = {
     paragraphs: [
       'Start from the job: separating a soft subgrade from the aggregate above it, filtering water around a drain, protecting a buried pipe or cable, or filtering air in a dust collector. Each material below is needle punched and made to order across a 100–1200 GSM range in roll widths of 5.0–5.2 m, so the practical choices are fibre, weight and roll size.',
       'Read [how a nonwoven geotextile works and how to specify it](/guides/nonwoven-geotextile-guide), or compare [PP and polyester fibre](/guides/polyester-vs-polypropylene-nonwoven) before you decide.',
+      'For buyers comparing suppliers, our page for [non woven geotextile manufacturer in India](/non-woven-geotextile-manufacturer-india) sets out what we make, the range, and how orders and exports run.',
     ],
     faqs: [
       {
@@ -93,6 +94,7 @@ export const CATEGORY_COPY = {
     paragraphs: [
       'Automotive felt is specified per component: a floor needs backing and cushioning, a door panel or headliner needs a formable, lightweight layer, and an engine bay needs insulation that tolerates heat. The three materials below cover general interior felt, combined acoustic and thermal insulation, and NVH control.',
       'GSM, thickness, density, width, colour and fibre blend are set to each component’s requirement, and the felts cut, mould, laminate, stitch and die-cut cleanly. See [how nonwoven felt reduces noise and heat](/guides/automotive-nvh-felt-guide).',
+      'Comparing suppliers for a vehicle programme? See [automotive felt manufacturer in India](/automotive-felt-manufacturer-india) for what we make for OEM and tier suppliers and how sampling and approval run.',
     ],
     faqs: [
       {
@@ -143,6 +145,7 @@ export const CATEGORY_COPY = {
     paragraphs: [
       'Industrial felt covers a wide range of jobs — medical padding, flooring underlay, carpet backing, packaging protection, luggage and bag support — and, where none of those fit, custom development. The right choice comes down to fibre, weight and finish, so the materials below are all made to order.',
       'If nothing here matches your requirement, our [customised nonwoven solutions](/products/industrial/customised-nonwoven-solutions) are developed to your GSM, thickness, density, fibre blend, colour and finish.',
+      'For dust collection and filter bag work, see [filter felt manufacturer in India](/filter-felt-manufacturer-india).',
     ],
     faqs: [
       {
@@ -318,6 +321,7 @@ export function productFaq(product) {
       '[nonwoven geotextile guide](/guides/nonwoven-geotextile-guide)',
       '[woven vs nonwoven geotextile guide](/guides/woven-vs-nonwoven-geotextile)',
       '[geotextile vs geogrid guide](/guides/geotextile-vs-geogrid)',
+      '[geotextile vs weed barrier guide](/guides/geotextile-vs-weed-barrier-fabric)',
       '[geobag fabric guide](/guides/geobag-fabric-nonwoven-geotextile-india)',
       '[canal and pond lining guide](/guides/geotextile-canal-pond-lining-india)',
       '[green roof and terrace garden guide](/guides/geotextile-green-roof-terrace-garden-india)',
