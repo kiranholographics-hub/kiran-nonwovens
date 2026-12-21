@@ -321,6 +321,7 @@ export function productFaq(product) {
       '[nonwoven geotextile guide](/guides/nonwoven-geotextile-guide)',
       '[woven vs nonwoven geotextile guide](/guides/woven-vs-nonwoven-geotextile)',
       '[geotextile vs geogrid guide](/guides/geotextile-vs-geogrid)',
+      '[geotextile vs weed barrier guide](/guides/geotextile-vs-weed-barrier-fabric)',
       '[geobag fabric guide](/guides/geobag-fabric-nonwoven-geotextile-india)',
       '[canal and pond lining guide](/guides/geotextile-canal-pond-lining-india)',
       '[green roof and terrace garden guide](/guides/geotextile-green-roof-terrace-garden-india)',
