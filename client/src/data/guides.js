@@ -4686,6 +4686,120 @@ export const guides = [
     ],
   },
   {
+    slug: 'polyester-felt-vs-wool-felt',
+    title: 'Polyester felt vs wool felt: how the two compare, and where each one is used',
+    seoTitle: 'Polyester Felt vs Wool Felt Compared',
+    description:
+      'Polyester felt vs wool felt: how they compare on moisture, heat, fire, moths and consistency, where each one is used, and what to ask for in a polyester felt roll.',
+    readMins: 5,
+    published: '2026-12-21',
+    intro:
+      'Felt was first made from wool, and many buyers still picture wool when they hear the word. Most industrial felt today is made from synthetic fibres, and polyester is the most common of them. The two look alike on a roll and can be made to the same weight, but they behave differently with water, heat, fire and insects. This guide compares them so you can pick the fibre for your job, and explains what to specify when you order polyester felt.',
+    sections: [
+      {
+        h: 'Side by side',
+        table: {
+          head: ['', 'Polyester felt', 'Wool felt'],
+          rows: [
+            ['Fibre', 'Synthetic (PET)', 'Natural animal fibre'],
+            ['How it is made', 'Usually needle punched, sometimes thermal bonded', 'Pressed with heat, moisture and pressure, or needle punched'],
+            ['Moisture', 'Absorbs little water and dries quickly', 'Takes up a lot of moisture and stays warm when damp'],
+            ['Heat', 'Softens and melts at high temperature', 'Does not melt; scorches and chars'],
+            ['Fire', 'Melts and can drip as it burns', 'Harder to ignite and tends to char'],
+            ['Moths and beetles', 'Not attacked', 'Can be attacked in storage unless treated'],
+            ['Batch to batch', 'Consistent fibre, so easier to repeat a spec', 'Varies with the wool grade'],
+            ['Cost', 'Usually the lower-cost fibre', 'Usually costs more for the same weight'],
+          ],
+        },
+        p: [
+          'Neither fibre is better in every way. Polyester wins on consistency, moisture and insect resistance; wool wins where the felt must not melt, or where a natural fibre is asked for.',
+        ],
+      },
+      {
+        h: 'Where polyester felt is the usual choice',
+        list: [
+          'Automotive interiors: boot liners, parcel shelves, under-carpet and sound insulation felt',
+          'Carpet backing and flooring underlay',
+          'Footwear and garment padding, shoulder pads and linings',
+          'Dust collector filter bags at cool to moderate temperatures',
+          'Luggage and bag support, and protective packaging felt',
+        ],
+        p: [
+          'In these uses the felt is bought by the roll, cut by machine and expected to behave the same from one order to the next. A synthetic fibre with a steady supply suits that better than a natural one.',
+        ],
+      },
+      {
+        h: 'Where wool felt is still chosen',
+        list: [
+          'Parts that sit against hot surfaces, where a melting fibre would stick or smear',
+          'Polishing and buffing, and some seals and wicks, where wool’s feel and oil take-up are wanted',
+          'Products sold on being a natural fibre',
+        ],
+        p: [
+          'If your current part is wool felt and you want to try polyester, check the temperature the part sees first. Below that limit a polyester felt of the right density often does the job; near hot metal it may not.',
+        ],
+      },
+      {
+        h: 'Polyester felt roll or sheet: what to specify',
+        list: [
+          'Weight in GSM, and the tolerance you can accept',
+          'Thickness, measured under a stated pressure, or the density you need',
+          'Width and roll length, or the cut size',
+          'Colour, if it shows in the finished product',
+          'Finish: plain, calendered (pressed smooth) or heat set on one side',
+          'The use, so the fibre fineness and needling can be set to it',
+        ],
+        p: [
+          'GSM and thickness are not the same thing: two felts of equal weight can differ in thickness because of density. The [felt thickness vs GSM guide](/guides/felt-thickness-vs-gsm) explains how they relate, and you can check the weight of a sample yourself with the method in [felt ka GSM kaise nikale](/guides/felt-ka-gsm-kaise-nikale).',
+        ],
+      },
+      {
+        h: 'Fire and heat: check before you switch',
+        p: [
+          'Because polyester melts and wool chars, the change from one to the other matters most where there is heat or a fire rule. Vehicle interiors, buildings and public spaces often have their own fire tests. Test the polyester felt you plan to use against the rule that applies to your product; do not assume a result from the fibre name alone.',
+        ],
+      },
+      {
+        h: 'What we make',
+        p: [
+          'We make needle punched and thermal bonded felt in polyester, PP, viscose and custom blends, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not make wool felt. Samples are free to any location, so you can compare a polyester felt against your current material before you decide.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is polyester felt as good as wool felt?',
+        a: 'For most industrial uses it does the job at a lower cost and is more consistent from order to order. Wool is still the better choice where the felt touches hot surfaces or a natural fibre is required.',
+      },
+      {
+        q: 'Does polyester felt absorb water?',
+        a: 'Very little, and it dries quickly. Wool takes up much more moisture, which can be useful in clothing but is a drawback in many industrial parts.',
+      },
+      {
+        q: 'Is polyester felt fire resistant?',
+        a: 'Plain polyester felt melts and burns; it is not fire resistant by itself. Where a fire rule applies, test the actual felt against that rule.',
+      },
+      {
+        q: 'Can I replace wool felt with polyester felt in my part?',
+        a: 'Often, if the part stays below the temperature where polyester softens. Ask for a sample at the weight and thickness of your current felt and test it in the part.',
+      },
+      {
+        q: 'Do you send samples?',
+        a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+    ],
+    relatedProducts: [
+      'industrial/multi-colour-needle-punched-felt',
+      'automotive/automotive-needle-punched-felt',
+      'industrial/customised-nonwoven-solutions',
+    ],
+    relatedGuides: [
+      'polyester-vs-polypropylene-nonwoven',
+      'felt-thickness-vs-gsm',
+      'needle-punched-felt-price-factors-india',
+    ],
+  },
+  {
     slug: 'felt-ka-gsm-kaise-nikale',
     lang: 'hi',
     title: 'Felt ka GSM kaise nikale: scale aur ruler se do minute mein',
