@@ -55,6 +55,7 @@ const GUIDES_FOR_AREA = {
   ],
   industrial: [
     'dust-collector-filter-bag-felt',
+    'polyester-felt-vs-wool-felt',
     'carpet-backing-and-underlay-felt',
     'orthopaedic-cast-padding-nonwoven-india',
     'bag-filter-felt-cement-steel-power-india',

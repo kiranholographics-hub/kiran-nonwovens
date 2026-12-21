@@ -351,6 +351,7 @@ export function productFaq(product) {
       '[needle punched exhibition carpet rolls](/guides/exhibition-carpet-needle-punched-nonwoven-india)',
       '[what decides the price of needle punched felt](/guides/needle-punched-felt-price-factors-india)',
       '[felt ka GSM kaise nikale (Hinglish)](/guides/felt-ka-gsm-kaise-nikale)',
+      '[polyester felt vs wool felt](/guides/polyester-felt-vs-wool-felt)',
     ])}.`,
     carpet:
       'Read our guide to [needle punched exhibition carpet rolls](/guides/exhibition-carpet-needle-punched-nonwoven-india) and the [carpet backing and flooring underlay felt guide](/guides/carpet-backing-and-underlay-felt).',
