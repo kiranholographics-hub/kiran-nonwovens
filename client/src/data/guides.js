@@ -4686,6 +4686,105 @@ export const guides = [
     ],
   },
   {
+    slug: 'pp-felt-filter-bag-polypropylene',
+    title: 'PP felt for filter bags: where polypropylene needle felt works, and where it does not',
+    seoTitle: 'PP Felt for Filter Bags: Polypropylene Guide',
+    description:
+      'Polypropylene (PP) needle felt for liquid and dust filter bags: where it works, its temperature and chemical limits, PP vs polyester, and what to tell a supplier.',
+    readMins: 5,
+    published: '2026-12-22',
+    intro:
+      'PP felt, also called polypropylene needle felt, is one of the two most common filter felts, with polyester. It is light, takes up almost no water and stands up to many acids and alkalis, so it is widely used in liquid filter bags and in dust collectors that handle cool, damp or chemical-laden air. Its weak point is heat. This guide sets out where PP felt fits, where it does not, and what to settle with your supplier before an order.',
+    sections: [
+      {
+        h: 'PP felt vs polyester felt for filtration',
+        table: {
+          head: ['', 'PP (polypropylene) felt', 'Polyester felt'],
+          rows: [
+            ['Heat', 'Up to roughly 90 °C', 'Up to roughly 130–150 °C'],
+            ['Water', 'Absorbs almost none', 'Absorbs little; weakens in hot, wet conditions'],
+            ['Acids and alkalis', 'Resists most', 'Resists acids fairly well; weak in strong alkali'],
+            ['Weight', 'Lightest common fibre; floats on water', 'Heavier for the same volume'],
+            ['Typical use', 'Liquid filter bags; cool, damp or chemical dust', 'General industrial dust collection'],
+          ],
+        },
+        p: [
+          'The temperature figures are general industry reference points, not a product specification. They fall when the gas or liquid carries moisture, acid or oxidising chemicals, so confirm the limit for your own system with the equipment maker.',
+        ],
+      },
+      {
+        h: 'Where PP felt is a good choice',
+        list: [
+          'Liquid filter bags for water, chemicals, paints, inks, oils and process liquids at moderate temperature',
+          'Dust collectors on cool, damp air, where polyester would take up moisture',
+          'Dust or fume with acid or alkali in it, at low temperature',
+          'Wet scrubber and effluent filtration, where the media sits in water',
+        ],
+      },
+      {
+        h: 'Where PP felt is the wrong choice',
+        list: [
+          'Hot gas: above roughly 90 °C it softens, and above that range polyester or a high-temperature fibre is needed',
+          'Strong oxidising chemicals and some solvents, which can attack polypropylene; check a chemical compatibility chart for your liquid',
+          'Sparks or hot particles, which can melt holes in the felt',
+        ],
+      },
+      {
+        h: 'How the felt is set up for filtration',
+        p: [
+          'Filter felt is needle punched to an even, dense structure so the particles are caught in the depth of the felt. The surface that faces the dirty side is often singed or calendered (pressed smooth with heat) so the dust cake releases more easily and loose fibres do not shed into the filtered liquid. Weight, thickness and air permeability are set to the job. For liquid bags, the bag maker rates each grade by the particle size it holds back; that rating comes from their own tests on the finished bag, so confirm it against a sample rather than from the felt weight alone.',
+        ],
+      },
+      {
+        h: 'What to tell your supplier',
+        list: [
+          'Liquid or air, and what is in it',
+          'Normal and peak temperature',
+          'Any acid, alkali, solvent or oxidising chemical, and its strength',
+          'The particle size you need to hold back, or the grade you use now',
+          'Weight in GSM, roll width and finish, if you already have a spec',
+          'Roll stock for your own bag making, or finished bags',
+        ],
+      },
+      {
+        h: 'What we make',
+        p: [
+          'We make needle punched filter felt in PP and polyester as roll stock, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not stitch finished filter bags, and we do not make high-temperature fibres such as aramid, PPS or PTFE. Samples are free to any location, so your bag maker can test the felt before you order. For hot gas and plant-by-plant choices, see the [dust collector filter bag felt guide](/guides/dust-collector-filter-bag-felt) and the [bag filter felt guide for cement, steel and power](/guides/bag-filter-felt-cement-steel-power-india).',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is PP felt used for?',
+        a: 'Mostly filtration: liquid filter bags and dust collectors on cool, damp or chemical-laden air. It is also used where a light felt that does not take up water is wanted.',
+      },
+      {
+        q: 'What temperature can PP filter felt take?',
+        a: 'Up to roughly 90 °C as a general reference, lower with moisture or aggressive chemicals. Above that, polyester or a high-temperature fibre is used.',
+      },
+      {
+        q: 'Is PP or polyester better for filter bags?',
+        a: 'PP for liquids and for cool, wet or chemical dust; polyester for general dust collection up to roughly 130–150 °C. The temperature and chemistry of your stream decide.',
+      },
+      {
+        q: 'Do you supply finished filter bags?',
+        a: 'No. We supply PP and polyester filter felt as roll stock to bag makers.',
+      },
+      {
+        q: 'Do you send samples?',
+        a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+    ],
+    relatedProducts: [
+      'industrial/customised-nonwoven-solutions',
+    ],
+    relatedGuides: [
+      'dust-collector-filter-bag-felt',
+      'bag-filter-felt-cement-steel-power-india',
+      'polyester-vs-polypropylene-nonwoven',
+    ],
+  },
+  {
     slug: 'non-woven-felt-meaning-and-uses',
     title: 'Non woven felt: what it means, how it is made, and where it is used',
     seoTitle: 'Non Woven Felt: Meaning and Uses',

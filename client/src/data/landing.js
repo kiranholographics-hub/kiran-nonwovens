@@ -174,6 +174,7 @@ export const LANDING = {
     reading: [
       '[Dust collector filter bag felt](/guides/dust-collector-filter-bag-felt) — fibre and temperature',
       '[Bag filter felt for cement, steel and power plants](/guides/bag-filter-felt-cement-steel-power-india) — point by point',
+      '[PP felt for filter bags](/guides/pp-felt-filter-bag-polypropylene) — liquid and cool, damp dust',
       '[Polyester vs polypropylene](/guides/polyester-vs-polypropylene-nonwoven) — choosing a fibre',
       '[How to test a sample](/guides/how-to-test-a-nonwoven-felt-sample) — before you order in bulk',
       '[The quote checklist](/guides/how-to-request-a-nonwoven-felt-quote) — what to send with an enquiry',
