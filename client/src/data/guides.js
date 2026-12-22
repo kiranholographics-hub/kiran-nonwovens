@@ -4715,7 +4715,7 @@ export const guides = [
       {
         h: 'How non woven felt is made',
         p: [
-          'Fibre is opened and blended, then carded or air-laid into a thin web. Layers of web are built up to the weight needed, measured in GSM (grams per square metre). The web is then bonded in one of a few ways:',
+          'Before any of these, the fibre is opened and blended, then carded or air-laid into a thin web, and layers of web are built up to the weight needed, measured in GSM (grams per square metre). Bonding is the last step that turns this loose web into felt.',
         ],
         list: [
           'Needle punching: thousands of barbed needles push through the web and tangle the fibres together. This gives a strong, dense felt and is the most common way to make industrial felt and geotextile.',
