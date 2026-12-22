@@ -61,6 +61,7 @@ const GUIDES_FOR_AREA = {
     'carpet-backing-and-underlay-felt',
     'orthopaedic-cast-padding-nonwoven-india',
     'bag-filter-felt-cement-steel-power-india',
+    'pp-felt-filter-bag-polypropylene',
     'luggage-bag-support-felt-india',
     'packaging-protective-felt-india',
     'needle-punched-felt-price-factors-india',

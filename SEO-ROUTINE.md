@@ -147,6 +147,10 @@ Queue extension (18 Dec, from the same 16 Dec autocomplete data):
 - [x] geotextile vs weed barrier / landscape fabric (18 Dec) -> /guides/geotextile-vs-weed-barrier-fabric
 - [x] polyester felt roll and sheet, and polyester felt vs wool felt (21 Dec) -> /guides/polyester-felt-vs-wool-felt
 - [x] non woven felt meaning and uses (22 Dec) -> /guides/non-woven-felt-meaning-and-uses
+Queue extension (22 Dec, from the 16 Dec autocomplete data; all earlier non-(ask) topics done):
+- [x] PP felt / polypropylene felt filter bags (22 Dec) -> /guides/pp-felt-filter-bag-polypropylene
+- [ ] felt backed carpet: is it good, how long does it last (carpet backing felt cluster; check overlap with the carpet backing guide first)
+- [ ] carpet pad felt and needle punched felt rug pad (no claims about rug-pad grip or thickness we have not confirmed)
 Checked and NOT added: "needle punched felt supplier Jaipur" (crowded with local Jaipur makers and traders; /india and /needle-punched-felt-india already cover it) and "geotextile for river bank and flood embankments" (overlaps the gabion, geobag and hill slope guides).
 Rules: no MOQ, price, lead time, certification, capacity, client names, years or standards-compliance claims; MoRTH/IRC/RDSO/BIS only as "confirm the current edition with your engineer"; we make needle punched and thermal bonded only (not spunbond, spunlace, meltblown); keep the Miracle Nonwoven Industries wording; do not name or rank competitors.
 
