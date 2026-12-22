@@ -4686,6 +4686,117 @@ export const guides = [
     ],
   },
   {
+    slug: 'non-woven-felt-meaning-and-uses',
+    title: 'Non woven felt: what it means, how it is made, and where it is used',
+    seoTitle: 'Non Woven Felt: Meaning and Uses',
+    description:
+      'What non woven felt means, how it differs from woven cloth, how needle punched and thermal bonded felt are made, and the everyday and industrial uses of each.',
+    readMins: 5,
+    published: '2026-12-22',
+    intro:
+      'Non woven felt is a fabric made straight from fibres, without spinning them into yarn and without weaving or knitting. The fibres are laid into a web and then locked together, by needles, by heat or by a binder. The result is a flat, even sheet that can be thin and firm or thick and soft, and that does not unravel when it is cut. This page explains the word, how the felt is made, and where it is used, with links to our more detailed guides for each use.',
+    sections: [
+      {
+        h: 'Non woven vs woven: the basic difference',
+        table: {
+          head: ['', 'Woven fabric', 'Non woven felt'],
+          rows: [
+            ['Starting point', 'Fibre is spun into yarn first', 'Fibre goes straight into a web'],
+            ['How it holds together', 'Yarns cross over and under each other', 'Fibres are tangled or bonded to each other'],
+            ['Cut edge', 'Frays unless hemmed', 'Does not unravel'],
+            ['Structure', 'A grid of yarns, with a grain', 'A random mat of fibres'],
+            ['Thickness range', 'Mostly thin', 'From thin sheets to thick, soft pads'],
+          ],
+        },
+        p: [
+          '"Felt" originally meant wool pressed together with heat and moisture. Today most felt in industry is non woven felt made from synthetic fibres such as polyester and polypropylene, and the two words are often used together.',
+        ],
+      },
+      {
+        h: 'How non woven felt is made',
+        p: [
+          'Fibre is opened and blended, then carded or air-laid into a thin web. Layers of web are built up to the weight needed, measured in GSM (grams per square metre). The web is then bonded in one of a few ways:',
+        ],
+        list: [
+          'Needle punching: thousands of barbed needles push through the web and tangle the fibres together. This gives a strong, dense felt and is the most common way to make industrial felt and geotextile.',
+          'Thermal bonding: a share of low-melt fibre is mixed in, and heat softens it so it glues the other fibres where they touch. This gives a lighter, springy felt.',
+          'Other methods, such as water jets or chemical binders, are used for other kinds of nonwoven.',
+        ],
+      },
+      {
+        h: 'What decides how a felt behaves',
+        list: [
+          'Fibre: polyester, PP, viscose or a blend, chosen for heat, moisture and chemicals',
+          'Weight (GSM): how much fibre is in each square metre',
+          'Thickness and density: the same weight can be made thin and firm or thick and soft',
+          'Bonding: needle punched, thermal bonded, or both',
+          'Finish: plain, calendered smooth, heat set or coloured',
+        ],
+        p: [
+          'Our guides on [GSM](/guides/gsm-in-nonwoven-fabric), [thickness vs GSM](/guides/felt-thickness-vs-gsm) and [polyester vs PP](/guides/polyester-vs-polypropylene-nonwoven) go into each of these.',
+        ],
+      },
+      {
+        h: 'Where non woven felt is used',
+        list: [
+          'Roads, drains and walls, as [nonwoven geotextile](/guides/nonwoven-geotextile-guide) that separates soil and stone and lets water through',
+          'Cars, as boot liners, parcel shelves and [sound and heat insulation felt](/guides/automotive-nvh-felt-guide)',
+          'Floors, as [carpet backing and underlay](/guides/carpet-backing-and-underlay-felt) and [exhibition carpet](/guides/exhibition-carpet-needle-punched-nonwoven-india)',
+          'Factories, as [dust collector filter bag felt](/guides/dust-collector-filter-bag-felt)',
+          'Shoes and clothes, as [linings, interlinings and shoulder pads](/guides/nonwoven-fabric-for-footwear-and-apparel)',
+          'Bags and packing, as [luggage support felt](/guides/luggage-bag-support-felt-india) and [protective packaging felt](/guides/packaging-protective-felt-india)',
+          'Medical padding, such as [orthopaedic cast padding](/guides/orthopaedic-cast-padding-nonwoven-india)',
+          'Gardening, as [felt grow bag fabric](/guides/felt-grow-bag-fabric-nonwoven-india)',
+        ],
+      },
+      {
+        h: 'Strengths and limits',
+        p: [
+          'Non woven felt is quick to make in wide rolls, cuts cleanly without fraying, and can be built to a wide range of weights and thicknesses. It filters, cushions, insulates and separates well because of its open, random structure.',
+          'It is generally less strong along its length than a woven fabric of the same weight, so where a job needs high tensile strength, such as reinforcing soil, a woven fabric or a geogrid is used instead. A felt surface can also fuzz or pill with heavy rubbing unless it is finished for that.',
+        ],
+      },
+      {
+        h: 'What we make',
+        p: [
+          'We make needle punched and thermal bonded non woven felt and geotextile in polyester, PP, viscose and custom blends, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not make spunbond, spunlace, meltblown or woven fabric. Samples are free to any location.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is the meaning of non woven felt?',
+        a: 'A fabric made directly from fibres that are tangled or bonded together, without spinning yarn or weaving. It is cut and used like cloth but has no yarns and does not fray.',
+      },
+      {
+        q: 'What is non woven felt made of?',
+        a: 'Most industrial felt is made of polyester or polypropylene fibre, sometimes with viscose or a blend. Wool felt also exists but is a separate product.',
+      },
+      {
+        q: 'Is non woven felt the same as non woven fabric?',
+        a: 'Felt is one kind of nonwoven. The word usually means a thicker, needle punched or thermal bonded material. Thin nonwovens such as spunbond carry bags are nonwoven fabric but are not usually called felt.',
+      },
+      {
+        q: 'Is non woven felt washable?',
+        a: 'Polyester and PP felt are not damaged by water, but washing can change the feel and thickness of a felt. Whether a product can be washed depends on its finish; test a piece first.',
+      },
+      {
+        q: 'Do you send samples?',
+        a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+    ],
+    relatedProducts: [
+      'industrial/multi-colour-needle-punched-felt',
+      'automotive/automotive-needle-punched-felt',
+      'industrial/customised-nonwoven-solutions',
+    ],
+    relatedGuides: [
+      'needle-punched-vs-thermal-bonded-nonwoven',
+      'gsm-in-nonwoven-fabric',
+      'polyester-felt-vs-wool-felt',
+    ],
+  },
+  {
     slug: 'polyester-felt-vs-wool-felt',
     title: 'Polyester felt vs wool felt: how the two compare, and where each one is used',
     seoTitle: 'Polyester Felt vs Wool Felt Compared',

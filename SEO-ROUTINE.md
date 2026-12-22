@@ -146,7 +146,7 @@ Queue extension (16 Dec, Google autocomplete, see research/2026-12-16-keyword-ma
 Queue extension (18 Dec, from the same 16 Dec autocomplete data):
 - [x] geotextile vs weed barrier / landscape fabric (18 Dec) -> /guides/geotextile-vs-weed-barrier-fabric
 - [x] polyester felt roll and sheet, and polyester felt vs wool felt (21 Dec) -> /guides/polyester-felt-vs-wool-felt
-- [ ] non woven felt meaning and uses (check overlap with the needle punched and GSM guides first)
+- [x] non woven felt meaning and uses (22 Dec) -> /guides/non-woven-felt-meaning-and-uses
 Checked and NOT added: "needle punched felt supplier Jaipur" (crowded with local Jaipur makers and traders; /india and /needle-punched-felt-india already cover it) and "geotextile for river bank and flood embankments" (overlaps the gabion, geobag and hill slope guides).
 Rules: no MOQ, price, lead time, certification, capacity, client names, years or standards-compliance claims; MoRTH/IRC/RDSO/BIS only as "confirm the current edition with your engineer"; we make needle punched and thermal bonded only (not spunbond, spunlace, meltblown); keep the Miracle Nonwoven Industries wording; do not name or rank competitors.
 
