@@ -149,8 +149,9 @@ Queue extension (18 Dec, from the same 16 Dec autocomplete data):
 - [x] non woven felt meaning and uses (22 Dec) -> /guides/non-woven-felt-meaning-and-uses
 Queue extension (22 Dec, from the 16 Dec autocomplete data; all earlier non-(ask) topics done):
 - [x] PP felt / polypropylene felt filter bags (22 Dec) -> /guides/pp-felt-filter-bag-polypropylene
-- [ ] felt backed carpet: is it good, how long does it last (carpet backing felt cluster; check overlap with the carpet backing guide first)
-- [ ] carpet pad felt and needle punched felt rug pad (no claims about rug-pad grip or thickness we have not confirmed)
+- [x] felt backed carpet: SKIPPED (23 Dec), owner agreed it is a consumer search, not a B2B buyer one. Do not write it.
+- [x] carpet pad / rug pad felt: SKIPPED (23 Dec), consumer search. Do not write it.
+Rule from 23 Dec (owner): new topics must be ones a B2B buyer types (price, spec, grade, supplier, export, a named industrial use). Skip home, garden, DIY and retail searches. The routine now runs Tuesday and Friday.
 Checked and NOT added: "needle punched felt supplier Jaipur" (crowded with local Jaipur makers and traders; /india and /needle-punched-felt-india already cover it) and "geotextile for river bank and flood embankments" (overlaps the gabion, geobag and hill slope guides).
 Rules: no MOQ, price, lead time, certification, capacity, client names, years or standards-compliance claims; MoRTH/IRC/RDSO/BIS only as "confirm the current edition with your engineer"; we make needle punched and thermal bonded only (not spunbond, spunlace, meltblown); keep the Miracle Nonwoven Industries wording; do not name or rank competitors.
 
