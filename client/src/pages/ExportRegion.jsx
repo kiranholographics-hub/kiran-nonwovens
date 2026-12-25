@@ -64,6 +64,7 @@ const GUIDES_FOR_AREA = {
     'pp-felt-filter-bag-polypropylene',
     'luggage-bag-support-felt-india',
     'packaging-protective-felt-india',
+    'floor-protection-felt-roll-india',
     'needle-punched-felt-price-factors-india',
     'felt-ka-gsm-kaise-nikale',
     'felt-thickness-vs-gsm',

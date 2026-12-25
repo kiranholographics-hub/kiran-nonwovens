@@ -4686,6 +4686,112 @@ export const guides = [
     ],
   },
   {
+    slug: 'floor-protection-felt-roll-india',
+    title: 'Floor protection felt: what contractors and suppliers should specify',
+    seoTitle: 'Floor Protection Felt Roll: Buyer Guide',
+    description:
+      'Floor protection felt (painter\'s fleece) for builders and interior contractors: where it is used, plain vs backed felt, GSM, fibre, colour and roll size to specify.',
+    readMins: 6,
+    published: '2026-12-25',
+    intro:
+      'A new marble, tile or wooden floor is often laid before the painting, carpentry and fit-out are finished, and every drip, dropped tool and dragged ladder after that is a repair. Floor protection felt, also sold as painter\'s fleece, protection fleece or floor guard, is the roll laid over the finished floor until handover. This guide is for contractors who buy it in bulk and for the suppliers and converters who sell it on.',
+    sections: [
+      {
+        h: 'Where floor protection felt is used',
+        list: [
+          'Over new marble, granite, tile and wooden floors during painting and POP work',
+          'Under carpentry, tile cutting and fit-out work in flats, offices and showrooms',
+          'On stairs, lift lobbies and corridors that carry workers and material every day',
+          'While moving furniture, appliances and stock into a finished building',
+          'Over floors in occupied buildings during repair and renovation',
+        ],
+        p: [
+          'In each case the felt is a temporary layer: it is laid at the start of the work and lifted at the end. The job decides how heavy it needs to be and whether it needs a backing.',
+        ],
+      },
+      {
+        h: 'Plain felt or felt with a backing',
+        table: {
+          head: ['', 'Plain needle punched felt', 'Felt with a film or anti-slip backing'],
+          rows: [
+            ['What it is', 'Felt only, fibres on both faces', 'Felt laminated or coated on one side'],
+            ['Spills', 'The fibre face catches drips; a large spill can soak through', 'The backing stops liquid reaching the floor'],
+            ['Staying in place', 'Held with tape at joints and edges', 'The backing helps it grip the floor'],
+            ['Converting', 'Cut, slit and rewound easily', 'An extra lamination or coating step'],
+            ['Suits best', 'Dust, dry work, light foot traffic', 'Painting, plastering and wet work'],
+          ],
+        },
+        p: [
+          'Many suppliers sell both. The felt is the same base material; the backing is added by lamination or coating afterwards.',
+        ],
+      },
+      {
+        h: 'What to specify: GSM, thickness, fibre and colour',
+        list: [
+          'GSM and thickness: a lighter felt for dust and light traffic, a heavier one where tools drop and trolleys roll',
+          'Fibre: PP (virgin or recycled), polyester or a blend; recycled PP is often chosen for a temporary layer',
+          'Colour: grey and other darker shades hide dirt; a light felt shows exactly where paint landed',
+          'Roll width and length: what one worker can lay and tape, and what fits your rewinding line',
+        ],
+        p: [
+          'There is no single right GSM. Compare two or three weights on your own site work before fixing one for bulk, and confirm the thickness you need against a sample.',
+        ],
+      },
+      {
+        h: 'Check it on the real floor first',
+        p: [
+          'Floors differ. Polished stone, fresh grout and some wooden finishes can mark under a damp layer or under tape. Before a bulk order, lay a sample on the actual floor for a few days of normal work, lift it, and check the surface, the tape line and any colour transfer. If something is wrong, the GSM, fibre or colour can change before production, because the felt is made to order.',
+        ],
+      },
+      {
+        h: 'What we supply, and what we do not',
+        p: [
+          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched felt in rolls, from 100 to 1200 GSM, produced at 5.0–5.2 m width and slit narrower for your line, with a 50 m standard roll length and colour made to order. We do not make tapes, corrugated plastic sheets or hardboard, and we do not sell small retail packs; contractors, distributors and converters cut and pack our felt for site use. If you need a film or anti-slip backing, say so in the enquiry and we will tell you what can be done for your order.',
+        ],
+      },
+      {
+        h: 'What to send with your enquiry',
+        list: [
+          'The work: painting, fit-out, moving, renovation, and the floor finish it protects',
+          'Plain felt, or felt with a backing',
+          'GSM or thickness if you know them, otherwise a sample of what you use today',
+          'Fibre and colour, roll width and length, and the quantity',
+          'Whether you resell or convert it, and the delivery location',
+        ],
+        p: [
+          'Send it through the [enquiry form](/contact#enquiry). Samples are free, to any location. The [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote) covers the general details, and the [packaging and protective felt guide](/guides/packaging-protective-felt-india) covers felt that protects products in transit rather than floors on site.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'What is floor protection felt?',
+        a: 'A needle punched felt laid over a finished floor during painting, carpentry, fit-out and moving, so drips, dust and dropped tools do not damage it. It is also sold as painter\'s fleece, protection fleece or floor guard.',
+      },
+      {
+        q: 'Is painter\'s fleece the same as floor protection felt?',
+        a: 'Usually, yes. Painter\'s fleece is the name common in Europe for the same kind of product: a felt, often with a film or anti-slip backing on one side, laid over floors while painters work.',
+      },
+      {
+        q: 'Does floor protection felt need a backing?',
+        a: 'For dry work and light traffic, plain felt taped at the joints is often enough. For painting, plastering and other wet work, a film backing stops liquid soaking through to the floor.',
+      },
+      {
+        q: 'What GSM should floor protection felt be?',
+        a: 'It depends on the work: lighter for dust and foot traffic, heavier where tools drop and trolleys roll. Compare a few weights on your own site and confirm against a sample. We produce from 100 to 1200 GSM.',
+      },
+      {
+        q: 'Do you supply floor protection felt in small rolls?',
+        a: 'We supply felt in rolls for contractors, distributors and converters, slit to the width you need. We do not sell retail packs.',
+      },
+    ],
+    relatedProducts: [
+      'industrial/packaging-protective-felt',
+      'industrial/customised-nonwoven-solutions',
+    ],
+    relatedGuides: ['packaging-protective-felt-india', 'felt-thickness-vs-gsm', 'how-to-test-a-nonwoven-felt-sample'],
+  },
+  {
     slug: 'pp-felt-filter-bag-polypropylene',
     title: 'PP felt for filter bags: where polypropylene needle felt works, and where it does not',
     seoTitle: 'PP Felt for Filter Bags: Polypropylene Guide',
