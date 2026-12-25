@@ -6588,6 +6588,10 @@ export const guides = [
         q: 'Can you make a felt to a set GSM and thickness?',
         a: 'Yes. GSM, thickness and density are set for each order across our 100–1200 GSM range. Send both figures with tolerances, or a sample to match.',
       },
+      {
+        q: 'How thick is nonwoven geotextile?',
+        a: 'A needle punched nonwoven geotextile is much thicker than a woven one of the same weight, and it gets thicker as the GSM goes up. The exact figure depends on the fibre and how hard it is needled, and geotextile thickness is read under a set pressure named in the test method, so compare readings taken the same way. Confirm the thickness of a grade against a sample; the [geotextile test methods guide](/guides/geotextile-test-methods-explained) explains the measurement.',
+      },
     ],
     relatedProducts: [
       'industrial/customised-nonwoven-solutions',
