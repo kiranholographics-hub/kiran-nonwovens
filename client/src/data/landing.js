@@ -13,12 +13,12 @@ export const LANDING = {
     category: 'geotextile',
     trailLabel: 'Nonwoven geotextile',
     seo: {
-      title: 'Non Woven Geotextile Manufacturer, India',
+      title: 'Non Woven Geotextile Manufacturer and Supplier',
       description:
-        'Needle punched non woven geotextile from Jaipur, India: PP and polyester, 100–1200 GSM including 150, 200, 300 and 400 GSM, 5.0–5.2 m rolls. Free samples.',
+        'Non woven geotextile fabric manufacturer and supplier in India: PP and polyester, 100–1200 GSM incl. 150, 200, 300, 400 GSM, 5.0–5.2 m rolls. Free samples.',
     },
     kicker: 'Nonwoven geotextile · Jaipur, India',
-    h1: 'Non woven geotextile manufacturer in India',
+    h1: 'Non woven geotextile fabric manufacturer and supplier in India',
     lead: 'Needle punched nonwoven geotextile in polyester and PP, made to your specification at our manufacturing partner’s plant in Phagi, Jaipur, and exported to buyers worldwide.',
     intro: [
       'A nonwoven geotextile is a needle punched fabric that sits in the ground and does one of four jobs: it separates two layers of soil or stone, filters water while holding soil back, drains water along its own plane, or protects a membrane or pipe. This page sets out what we supply for those jobs and how an order works.',
