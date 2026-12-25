@@ -152,6 +152,7 @@ Queue extension (22 Dec, from the 16 Dec autocomplete data; all earlier non-(ask
 - [x] felt backed carpet: SKIPPED (23 Dec), owner agreed it is a consumer search, not a B2B buyer one. Do not write it.
 - [x] carpet pad / rug pad felt: SKIPPED (23 Dec), consumer search. Do not write it.
 - [x] floor protection felt roll / painter's fleece for contractors (added and written 25 Dec; buyers are contractors, distributors, converters) -> /guides/floor-protection-felt-roll-india
+- [x] does water pass through geotextile (added and written 25 Dec, owner asked for content on the top competitor keywords) -> /guides/does-water-pass-through-geotextile
 - [ ] geotextile for airport runways, taxiways and aprons (added 25 Dec; EPC buyers; SERP is product listings; keep separate from the road guides, no project claims)
 - [ ] geotextile under industrial yards, warehouse floors and hardstands (added 25 Dec; EPC and developer buyers; check overlap with the solar access road and paver guides first)
 Rule from 23 Dec (owner): new topics must be ones a B2B buyer types (price, spec, grade, supplier, export, a named industrial use). Skip home, garden, DIY and retail searches. The routine now runs Tuesday and Friday.

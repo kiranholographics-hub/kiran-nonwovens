@@ -42,6 +42,7 @@ const GUIDES_FOR_AREA = {
     'geotextile-vs-weed-barrier-fabric',
     'geotextile-hill-slope-protection-india',
     'geotextile-test-methods-explained',
+    'does-water-pass-through-geotextile',
     'geotextile-vs-geomembrane',
     'geotextile-embankment-soft-soil-india',
     'geotextile-gabion-stone-pitching-india',

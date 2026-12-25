@@ -5438,6 +5438,105 @@ export const guides = [
     ],
   },
   {
+    slug: 'does-water-pass-through-geotextile',
+    title: 'Does water pass through geotextile? Through it, along it, and when it stops',
+    seoTitle: 'Does Water Pass Through Geotextile Fabric?',
+    description:
+      'Yes: nonwoven geotextile lets water through its thickness and along its plane. What changes the flow, why it can clog, and how flow is tested before a project.',
+    readMins: 6,
+    published: '2026-12-25',
+    intro:
+      'Engineers, contractors and site supervisors ask this before they specify a geotextile for a drain, a wall or a paved area. The short answer is yes: a needle punched nonwoven geotextile is permeable by design, and it is not a waterproofing layer. The useful answer is which way the water goes, what slows it down, and what to check so the fabric keeps passing water for the life of the job.',
+    sections: [
+      {
+        h: 'Two directions water can take',
+        table: {
+          head: ['', 'Through the fabric', 'Along the fabric'],
+          rows: [
+            ['What happens', 'Water crosses the thickness, from soil on one side to stone or a drain on the other', 'Water enters the fabric and travels inside it, in its own plane'],
+            ['The job it does', 'Filtration: water leaves, soil stays behind', 'Drainage: the fabric itself carries water to an outlet'],
+            ['Typical places', 'Drain wraps, under riprap and gabions, under paver bedding', 'Behind walls, under covers and in thin drainage layers'],
+            ['Test term you will see', 'Water flow rate or permittivity', 'Transmissivity, at a stated load'],
+          ],
+        },
+        p: [
+          'Most jobs use the first direction. A thick needle punched nonwoven can also carry some water along its plane, but a large flow needs a proper drainage layer or a drainage composite, not a heavier felt.',
+        ],
+      },
+      {
+        h: 'What changes how much water gets through',
+        list: [
+          'Weight and thickness: a heavier, thicker nonwoven has more room inside it to carry water along its plane; flow straight through is often lower in a denser fabric',
+          'Load: once the fabric is buried and pressed under fill or stone, it is thinner, and flow along it falls',
+          'Fibre and needling: how tightly the web is needled sets how open the structure is',
+          'The soil against it: fine silt and clay pass water more slowly than the fabric does, so the soil often controls the flow, not the geotextile',
+        ],
+        p: [
+          'This is why a grade is chosen for the soil and the job, not by weight alone. The [100 to 400 GSM comparison](/guides/non-woven-geotextile-gsm-weights) sets out how weight relates to the usual jobs.',
+        ],
+      },
+      {
+        h: 'When water stops passing well',
+        list: [
+          'Clogging: fine soil particles lodge inside the fabric and narrow the paths water takes',
+          'Blinding: a thin skin of fines builds up on the face of the fabric and seals it',
+          'Sealing on site: cement slurry, grout, bitumen or paint reaches the fabric before it is covered',
+          'A poor match: the openings in the fabric are too small for the soil, or too large, so soil washes through and then blocks the drain beyond it',
+        ],
+        p: [
+          'The designer prevents most of this by matching the opening size of the geotextile to the soil being filtered, and the site prevents the rest by keeping the fabric clean until it is covered. The [drainage and erosion control guide](/guides/geotextile-for-drainage-and-erosion-control) covers drain wraps in more detail.',
+        ],
+      },
+      {
+        h: 'Nonwoven, woven, and a waterproof layer',
+        p: [
+          'A needle punched nonwoven passes water freely across its thickness and some along it. A woven geotextile made from flat tapes passes much less, which is one reason nonwovens are the usual choice for filtration; the [woven vs nonwoven guide](/guides/woven-vs-nonwoven-geotextile) compares them.',
+          'If the aim is to stop water, a geotextile is the wrong product. That needs a geomembrane, with a nonwoven laid against it as a cushion. See [geotextile vs geomembrane](/guides/geotextile-vs-geomembrane).',
+        ],
+      },
+      {
+        h: 'How flow is measured',
+        p: [
+          'Flow through the fabric and along it are both laboratory tests, run on samples of the grade and reported with the test method and, for flow along the plane, the load it was tested under. A project specification names the tests and the minimum values. Test values on a project come from an independent laboratory, not from us. Confirm the values for your grade against a sample, and confirm the current edition of any standard with your engineer. The [geotextile test methods guide](/guides/geotextile-test-methods-explained) explains each test.',
+        ],
+      },
+      {
+        h: 'What we supply, and what we do not',
+        p: [
+          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide and 50 m long as standard. We do not make woven geotextile, geomembrane, drainage composites or drain pipe, and we do not install. Send the application, the soil and any test values your specification names through the [enquiry form](/contact#enquiry); samples are free, to any location.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does water go through geotextile fabric?',
+        a: 'Yes. A nonwoven geotextile is permeable: water passes through its thickness, and a thick needle punched grade also carries some water along its plane, while the fibres hold the soil back.',
+      },
+      {
+        q: 'Is nonwoven geotextile waterproof?',
+        a: 'No. It is made to let water through. To stop water you need a geomembrane; a nonwoven geotextile is then often laid against it as a protection layer.',
+      },
+      {
+        q: 'Can a geotextile clog?',
+        a: 'Yes, if fine soil lodges inside it, a skin of fines seals its face, or cement or bitumen reaches it on site. Matching the fabric to the soil and keeping it clean until it is covered prevents most of this.',
+      },
+      {
+        q: 'Which geotextile is best for drainage?',
+        a: 'For filtration around drains, a needle punched nonwoven is the usual choice. The grade depends on the soil and the job, so confirm the opening size and flow values for your grade against a sample.',
+      },
+      {
+        q: 'Will rainwater drain through geotextile under paver blocks?',
+        a: 'Water passes through the geotextile itself; how fast the area drains depends on the joints, the bedding and the soil below. See the [guide to geotextile under paver blocks](/guides/geotextile-under-paver-blocks-india).',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/drainage-soil-erosion-control-geotextile',
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/pipeline-cable-protection-geotextile',
+    ],
+    relatedGuides: ['geotextile-test-methods-explained', 'geotextile-for-drainage-and-erosion-control', 'woven-vs-nonwoven-geotextile'],
+  },
+  {
     slug: 'non-woven-geotextile-gsm-weights',
     title: 'Non woven geotextile 100, 150, 200, 300 and 400 GSM: what each weight is used for',
     seoTitle: 'Non Woven Geotextile 100 to 400 GSM Compared',
