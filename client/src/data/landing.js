@@ -23,6 +23,7 @@ export const LANDING = {
     intro: [
       'A nonwoven geotextile is a needle punched fabric that sits in the ground and does one of four jobs: it separates two layers of soil or stone, filters water while holding soil back, drains water along its own plane, or protects a membrane or pipe. This page sets out what we supply for those jobs and how an order works.',
       'The fabric is made to order. You give us the application, fibre, weight and width, we confirm a specification and a sample, and the roll is produced against it. Your project specification sets the weight and any test values; we do not quote one weight for every job.',
+      'If you are comparing geotextile manufacturers and suppliers in India, three questions sort them quickly: who actually makes the fabric, whether it is made to your specification or sold from stock, and which products they do not make. The answers for us are on this page: made in Phagi, Jaipur, by our manufacturing partner, made to order, and nonwoven only.',
     ],
     specCaption: 'Nonwoven geotextile: what we supply',
     specNote:
@@ -103,6 +104,10 @@ export const LANDING = {
       {
         q: 'Are samples free?',
         a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+      {
+        q: 'Do you supply geotextile to buyers within India?',
+        a: 'Yes. Our office is in Adarsh Nagar, Jaipur, Rajasthan, and the fabric is made at our partner’s plant in Phagi, Jaipur. Send the application, grade, quantity and delivery location through the [enquiry form](/contact#enquiry); the [India page](/india) covers domestic orders.',
       },
     ],
     faqTitle: 'Nonwoven geotextile: common questions',
