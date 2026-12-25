@@ -361,7 +361,8 @@ export function productFaq(product) {
     carpet:
       'Read our guide to [needle punched exhibition carpet rolls](/guides/exhibition-carpet-needle-punched-nonwoven-india) and the [carpet backing and flooring underlay felt guide](/guides/carpet-backing-and-underlay-felt).',
     luggage: 'Read our [luggage and bag support felt guide](/guides/luggage-bag-support-felt-india).',
-    packaging: 'Read our [packaging and protective felt guide](/guides/packaging-protective-felt-india).',
+    packaging:
+      'Read our [packaging and protective felt guide](/guides/packaging-protective-felt-india) and the [floor protection felt guide](/guides/floor-protection-felt-roll-india).',
     shoulderPad:
       'Read our [shoulder pad nonwoven fabric guide](/guides/shoulder-pad-nonwoven-fabric-india) and the [footwear and apparel nonwoven guide](/guides/nonwoven-fabric-for-footwear-and-apparel).',
     'apparel-footwear':
