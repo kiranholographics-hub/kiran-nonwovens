@@ -5438,6 +5438,117 @@ export const guides = [
     ],
   },
   {
+    slug: 'geotextile-airport-runway-taxiway-apron-india',
+    title: 'Geotextile for airport runways, taxiways and aprons: where it goes and what to specify',
+    seoTitle: 'Geotextile for Airport Runways and Aprons',
+    description:
+      'Where nonwoven geotextile is used on airport runways, taxiways, aprons and runway strips, why airside work is different, and what to send a supplier with the spec.',
+    readMins: 6,
+    published: '2026-12-25',
+    intro:
+      'Airport pavements carry heavy, repeated wheel loads and have to drain fast, and the work is often done in short night or weekend windows on a live airfield. Nonwoven geotextile does the same jobs here as under a road, separation and filtration, but the specification, the site rules and the cost of a failure are different. This guide is for contractors, consultants and procurement teams pricing airside civil works.',
+    sections: [
+      {
+        h: 'Where geotextile goes on an airfield',
+        table: {
+          head: ['Location', 'What the geotextile does', 'Worth knowing'],
+          rows: [
+            ['Under runway and taxiway pavement layers', 'Separation: keeps the granular base out of the subgrade', 'The pavement design sets the grade; the fabric does not add structural strength'],
+            ['Aprons, stands and hardstands', 'Separation under the base, filtration where water drains through', 'Large flat areas, so roll width and overlap layout matter'],
+            ['Edge drains and runway strip drainage', 'Wraps the trench or pipe so fines do not silt it up', 'Matched to the soil so it keeps passing water'],
+            ['Culvert outlets, channels and slopes', 'Filter under stone, riprap or gabions', 'Stops soil washing out from under the stone'],
+            ['Perimeter and service roads', 'Separation under the road base', 'Same logic as any road on weak ground'],
+          ],
+        },
+        p: [
+          'Reinforcement, where the design calls for it, comes from geogrid or high-strength woven fabric, not from a nonwoven. The [geotextile vs geogrid guide](/guides/geotextile-vs-geogrid) explains the difference.',
+        ],
+      },
+      {
+        h: 'Why airside work is different',
+        list: [
+          'Loads: aircraft wheel loads are concentrated and repeated, so the designer works from the pavement design, not a rule of thumb',
+          'Drainage: water left in the base weakens it, so drains, strips and their filters get close attention',
+          'Short work windows: wide rolls mean fewer joints to lay and overlap in a closure',
+          'Loose material near operating areas: offcuts, packing and uncovered fabric must not be left where they can be blown or picked up; cover laid fabric promptly and clear waste the same shift',
+        ],
+        p: [
+          'The airport operator and the project specification set the site rules. Follow them over any general advice here.',
+        ],
+      },
+      {
+        h: 'Choosing the grade',
+        p: [
+          'The designer sets the weight, strength and opening size from the subgrade, the aggregate placed on the fabric, and the drainage it has to pass. Heavier, angular stone and heavy plant during construction push the grade up even for plain separation. The [100 to 400 GSM comparison](/guides/non-woven-geotextile-gsm-weights) shows how weight relates to the usual jobs, and the [geotextile test methods guide](/guides/geotextile-test-methods-explained) explains the values a tender lists.',
+          'Asphalt overlay interlayers, often called paving fabrics, are a separate specification and are not covered by this page.',
+        ],
+      },
+      {
+        h: 'Specifications and test values',
+        p: [
+          'Airport works follow the specification issued for the project, which names the tests and minimum values for the geotextile. Confirm the current edition of any standard it refers to with your engineer. Test values on a project come from an independent laboratory, not from us, so send the specification with the enquiry and we will say whether the material we make suits it, then confirm the values against a sample before bulk.',
+        ],
+      },
+      {
+        h: 'Laying it within a closure',
+        list: [
+          'Plan the roll layout and overlap direction before the closure starts, so crews are not cutting and re-laying',
+          'Lay flat and loose on a prepared subgrade, with the overlap the specification sets',
+          'Hold edges down against wind and jet blast at the working face, as the site rules require',
+          'Place the base course over it in the same shift where the programme allows',
+        ],
+        p: [
+          'The [installation guide](/guides/how-to-install-nonwoven-geotextile) covers the general site steps.',
+        ],
+      },
+      {
+        h: 'What we supply, and what we do not',
+        p: [
+          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide and 50 m long as standard, slit narrower if the layout needs it. We do not make geogrid, woven geotextile, geomembrane or drainage composites, and we do not install. Range and ordering are on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+        ],
+      },
+      {
+        h: 'What to send with your enquiry',
+        list: [
+          'The project and the areas: runway, taxiway, apron, strip drainage, service roads',
+          'The geotextile clause of the specification, with the tests and values it lists',
+          'Area in square metres for each grade, and roll width preferred',
+          'Delivery location and the dates of the closures the material is needed for',
+        ],
+        p: [
+          'Send it through the [enquiry form](/contact#enquiry). Samples are free, to any location. The [roll weight and coverage guide](/guides/geotextile-roll-weight-and-coverage) helps turn an area into a roll count.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is geotextile used in airport runway construction?',
+        a: 'Yes. Nonwoven geotextile is used under runway, taxiway and apron pavement layers to keep the base separate from the subgrade, and in edge drains and under stone to filter water while holding soil back.',
+      },
+      {
+        q: 'Does geotextile strengthen a runway pavement?',
+        a: 'A nonwoven geotextile separates and filters; it does not add structural strength. Where the design needs reinforcement, it uses geogrid or high-strength woven fabric.',
+      },
+      {
+        q: 'What GSM geotextile is used under an airport pavement?',
+        a: 'The project specification and the pavement design decide it, from the subgrade, the aggregate and the construction loads. Confirm the grade and its test values against a sample. We produce from 100 to 1200 GSM.',
+      },
+      {
+        q: 'Do you supply paving fabric for asphalt overlays on runways?',
+        a: 'This guide covers geotextile under pavement layers and in drainage. Asphalt overlay interlayers are a separate specification; send it with your enquiry and we will tell you whether our material suits it.',
+      },
+      {
+        q: 'Can you supply wide rolls for apron work?',
+        a: 'Yes. Rolls are produced 5.0–5.2 m wide, 50 m long as standard, and can be slit narrower to suit the layout.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: ['geotextile-for-road-construction', 'geotextile-gsm-for-road-construction-india', 'how-to-install-nonwoven-geotextile'],
+  },
+  {
     slug: 'does-water-pass-through-geotextile',
     title: 'Does water pass through geotextile? Through it, along it, and when it stops',
     seoTitle: 'Does Water Pass Through Geotextile Fabric?',
