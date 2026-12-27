@@ -47,6 +47,7 @@ const routes = [
   '/non-woven-geotextile-manufacturer-india',
   '/filter-felt-manufacturer-india',
   '/automotive-felt-manufacturer-india',
+  '/polyester-felt-manufacturer-india',
   '/contact',
   '/guides',
   '/exports',
