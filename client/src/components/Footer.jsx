@@ -51,6 +51,7 @@ export default function Footer() {
             <Link to="/non-woven-geotextile-manufacturer-india">Nonwoven geotextile</Link>
             <Link to="/filter-felt-manufacturer-india">Filter felt</Link>
             <Link to="/automotive-felt-manufacturer-india">Automotive felt</Link>
+            <Link to="/polyester-felt-manufacturer-india">Polyester felt</Link>
             {businessAreas.map((area) => (
               <Link key={area.slug} to={`/products/${area.slug}`}>
                 {area.name}

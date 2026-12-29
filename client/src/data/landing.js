@@ -306,6 +306,114 @@ export const LANDING = {
     ],
     faqTitle: 'Automotive felt: common questions',
   },
+
+  polyester: {
+    path: '/polyester-felt-manufacturer-india',
+    category: null,
+    productSlugs: [],
+    trailLabel: 'Polyester felt',
+    seo: {
+      title: 'Polyester Felt Manufacturer, India',
+      description:
+        'Needle punched and thermal bonded polyester felt rolls from Jaipur, India: 100–1200 GSM, 5.0–5.2 m wide, colour to order. For converters and OEMs. Free samples.',
+    },
+    kicker: 'Polyester felt · Jaipur, India',
+    h1: 'Polyester felt manufacturer in India',
+    lead: 'Needle punched and thermal bonded polyester felt in rolls, made to your specification at our manufacturing partner’s plant in Phagi, Jaipur, for converters, OEMs and distributors in India and abroad.',
+    intro: [
+      'Polyester is the fibre most nonwoven felt buyers start from. It recovers its loft after compression, does not absorb moisture, and generally tolerates higher temperatures than PP, so it holds its shape in padding, lining, automotive and flooring work. This page is for buyers of polyester felt as roll stock: what we make, where it is used, and what we do not supply.',
+      'The felt is made to order. You give us the application, weight, width and colour, we confirm a specification and a sample, and the roll is produced against it. If you are comparing polyester felt manufacturers in India, ask each one the same three things: is the felt made to your specification or sold from stock, which processes they run, and what they do not make. Our answers are on this page.',
+    ],
+    specCaption: 'Polyester felt: what we supply',
+    specNote:
+      'Thickness, density and colour are set for each order from the application, so they are quoted with the specification rather than listed as one fixed figure.',
+    supplyTitle: 'What we supply',
+    supply: [
+      'Needle punched polyester felt, and thermal bonded polyester felt where the job needs a lighter, loftier structure',
+      'Polyester on its own or blended with PP or viscose where a blend fits the job better',
+      'Rolls 5.0–5.2 m wide, slit narrower to suit your line; standard roll length 50 m, other lengths on request',
+      'Single colour, multi-colour or a matched shade',
+    ],
+    usesTitle: 'Where polyester felt is used',
+    uses: [
+      'Car interiors, underlay and noise insulation: the [automotive NVH felt guide](/guides/automotive-nvh-felt-guide)',
+      'Carpet backing and flooring underlay: the [carpet backing and underlay guide](/guides/carpet-backing-and-underlay-felt)',
+      'Shoulder pads, shoe linings and garment parts: the [footwear and apparel guide](/guides/nonwoven-fabric-for-footwear-and-apparel)',
+      'Luggage and bag stiffening: the [luggage and bag support felt guide](/guides/luggage-bag-support-felt-india)',
+      'Protective packaging and interleaving: the [packaging and protective felt guide](/guides/packaging-protective-felt-india)',
+      'Filter bags at cool and moderate temperatures: the [dust collector filter felt guide](/guides/dust-collector-filter-bag-felt)',
+    ],
+    notTitle: 'What we do not supply',
+    notText: [
+      'We make needle punched and thermal bonded felt only. We do not make wool felt, pressed felt or high-temperature felts such as aramid, PPS or PTFE, and we do not make spunbond, spunlace or meltblown fabric. If your part needs one of those, you will buy it elsewhere; the [polyester felt vs wool felt guide](/guides/polyester-felt-vs-wool-felt) helps decide whether polyester will do.',
+      'We supply rolls, not finished or die-cut parts. Cutting, stitching, laminating and moulding are done on your line or by your converter.',
+    ],
+    fibreTitle: 'What to settle before you order',
+    fibres: [
+      {
+        title: 'Polyester or a blend',
+        text: 'Polyester on its own suits most padding, lining and automotive work. A blend with PP or viscose can balance cost, softness or absorbency. The polyester vs polypropylene guide below sets out the trade-off.',
+      },
+      {
+        title: 'Needle punched or thermal bonded',
+        text: 'Needle punching gives a denser, stronger felt; thermal bonding gives a lighter, loftier one and suits moulding. The process guide below compares the two.',
+      },
+      {
+        title: 'Weight and thickness',
+        text: 'Weight alone does not fix thickness. Give both, with tolerances, or a sample to match. The thickness vs GSM guide below explains why.',
+      },
+      {
+        title: 'Colour and finish',
+        text: 'Colour is made to order. Say how the felt will be cut, laminated or printed so the finish suits your process.',
+      },
+    ],
+    productsTitle: 'Related products',
+    productsLead:
+      'Polyester felt is made to order for each of these. Each product page lists its applications, specification and an enquiry form.',
+    productPaths: [
+      ['multi-colour-needle-punched-felt', 'industrial'],
+      ['acoustic-thermal-insulation-felt', 'automotive'],
+      ['shoulder-pad-nonwoven-fabric', 'apparel-footwear'],
+      ['carpet-backing-felt', 'industrial'],
+      ['customised-nonwoven-solutions', 'industrial'],
+    ],
+    reading: [
+      '[Polyester felt vs wool felt](/guides/polyester-felt-vs-wool-felt) — which one a job needs',
+      '[Polyester vs polypropylene](/guides/polyester-vs-polypropylene-nonwoven) — choosing a fibre',
+      '[Needle punched vs thermal bonded](/guides/needle-punched-vs-thermal-bonded-nonwoven) — which process',
+      '[What decides the price of needle punched felt](/guides/needle-punched-felt-price-factors-india) — why quotes differ',
+      '[Felt thickness vs GSM](/guides/felt-thickness-vs-gsm) — specifying both',
+      '[How to test a sample](/guides/how-to-test-a-nonwoven-felt-sample) — before you order in bulk',
+      '[The quote checklist](/guides/how-to-request-a-nonwoven-felt-quote) — what to send with an enquiry',
+    ],
+    faqs: [
+      {
+        q: 'What is polyester felt?',
+        a: 'A nonwoven felt made from polyester fibre, bonded by needle punching or by heat rather than woven. It recovers after compression and does not absorb moisture, so it is used for padding, lining, insulation, underlay and stiffening.',
+      },
+      {
+        q: 'Are you the manufacturer?',
+        a: 'We are an exporter working with a manufacturing partner. Miracle Nonwoven Industries makes the material at its plant in Phagi, Jaipur, against the specification agreed with each buyer.',
+      },
+      {
+        q: 'What GSM and width of polyester felt can you make?',
+        a: '100 to 1200 GSM, in rolls 5.0–5.2 m wide that can be slit narrower. The standard roll is 50 m long, with other lengths on request. Thickness and colour are set per order.',
+      },
+      {
+        q: 'Is polyester felt better than wool felt?',
+        a: 'For most padding, lining, automotive and packaging work it is the usual choice, because it is consistent from batch to batch and does not take up moisture. Wool is still chosen for some hot, polishing or natural-fibre jobs. The [polyester felt vs wool felt guide](/guides/polyester-felt-vs-wool-felt) compares them. We do not make wool felt.',
+      },
+      {
+        q: 'Do you supply polyester felt to buyers within India?',
+        a: 'Yes. Our office is in Adarsh Nagar, Jaipur, Rajasthan, and the felt is made at our partner’s plant in Phagi, Jaipur. The [India page](/india) covers domestic orders.',
+      },
+      {
+        q: 'Are samples free?',
+        a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+    ],
+    faqTitle: 'Polyester felt: common questions',
+  },
 };
 
-export const LANDING_LIST = [LANDING.geotextile, LANDING.filter, LANDING.automotive];
+export const LANDING_LIST = [LANDING.geotextile, LANDING.filter, LANDING.automotive, LANDING.polyester];
