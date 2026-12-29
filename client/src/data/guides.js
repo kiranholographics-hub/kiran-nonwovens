@@ -5438,6 +5438,115 @@ export const guides = [
     ],
   },
   {
+    slug: 'geotextile-warehouse-floor-industrial-yard-india',
+    title: 'Geotextile under warehouse floors, industrial yards and hardstands: where it goes and what to specify',
+    seoTitle: 'Geotextile for Warehouse Floors and Yards',
+    description:
+      'Where nonwoven geotextile goes under warehouse floor slabs, container yards, truck parking and hardstands, what it does and does not do, and what to send a supplier.',
+    readMins: 6,
+    published: '2026-12-29',
+    intro:
+      'Warehouses, logistics parks, container yards and factory hardstands are large, flat areas built fast, often on filled or soft ground. When the subgrade and the stone base mix, the slab cracks, yard paving sinks in wheel tracks and joints open. A nonwoven geotextile is one of the layers used to stop the base and the soil mixing. This guide is for EPC contractors, developers and procurement teams pricing the ground works under a slab or a yard.',
+    sections: [
+      {
+        h: 'Where geotextile goes in an industrial build-up',
+        table: {
+          head: ['Area', 'Where the geotextile sits', 'What it does there'],
+          rows: [
+            ['Warehouse floor slab', 'On the compacted subgrade, under the granular sub-base (GSB)', 'Keeps the sub-base out of the soil, so the slab keeps its support'],
+            ['Container and storage yards', 'On the subgrade, under the base of the paving', 'Separation under heavy, repeated wheel and stacking loads'],
+            ['Truck parking and docking aprons', 'Under the base of the apron', 'Stops wheel tracks forming as soil pumps into the stone'],
+            ['Internal roads in the park', 'On the subgrade, under the road base', 'The same job as under any road on weak ground'],
+            ['Perimeter and yard drains', 'Around the trench or pipe', 'Filters water in while holding soil back, so the drain does not silt up'],
+          ],
+        },
+        p: [
+          'The fabric is laid under the base, not under the slab itself. The membrane laid directly under a concrete floor slab is a separate item, usually a polythene sheet, and the drawing should show both if both are used.',
+        ],
+      },
+      {
+        h: 'What it does, and what it does not do',
+        p: [
+          'Under load, and above all when the ground is wet, soft soil works up into the open spaces of a stone base and the stone presses down into the soil. The base gets thinner and loses support. A nonwoven geotextile between the two keeps them apart and lets water pass, so the base stays the thickness it was built.',
+          'It does not make weak ground strong. Where the design needs the base stiffened or the ground improved, it uses geogrid, geocell, a thicker base or soil treatment, often with a nonwoven separator underneath. That is the engineer’s decision; the [geotextile vs geogrid guide](/guides/geotextile-vs-geogrid) explains the difference.',
+        ],
+      },
+      {
+        h: 'Why these sites are different from a road',
+        list: [
+          'Area: a single warehouse floor or yard can run to tens of thousands of square metres, so roll width and overlap layout decide how much fabric is wasted',
+          'Loads: rack legs, forklifts, reach stackers and parked trailers put concentrated loads on the floor or paving',
+          'Programme: ground works are often done in large pours and fast sequences, so fabric has to be on site and laid ahead of the sub-base',
+          'Ground: logistics parks are often built on filled or low-lying land, where the fill and the soil under it need checking',
+        ],
+      },
+      {
+        h: 'Choosing the grade',
+        p: [
+          'The designer sets the weight and test values from the subgrade, the aggregate placed on the fabric and the plant that runs over it during construction. Angular stone and heavy compaction push the grade up even for plain separation. The [100 to 400 GSM comparison](/guides/non-woven-geotextile-gsm-weights) shows how weight relates to the usual jobs, and the [geotextile test methods guide](/guides/geotextile-test-methods-explained) explains the values a specification lists. Confirm the grade against a sample before bulk.',
+        ],
+      },
+      {
+        h: 'Laying it ahead of the sub-base',
+        list: [
+          'Trim and compact the subgrade to level, and remove sharp stones and debris',
+          'Roll the fabric out flat and loose, with the overlap the specification sets, and plan the roll direction so the sub-base is pushed over the overlaps, not against them',
+          'Tip and spread the sub-base from material already placed, so plant does not run on bare fabric',
+          'Cover laid fabric the same day where the programme allows, and keep rolls wrapped until use, as polypropylene weakens under long sunlight',
+        ],
+        p: [
+          'The general site steps are in [how to install nonwoven geotextile](/guides/how-to-install-nonwoven-geotextile).',
+        ],
+      },
+      {
+        h: 'What we supply, and what we do not',
+        p: [
+          'Our separator fabric is needle punched nonwoven geotextile in polyester or PP (virgin or recycled), anywhere from 100 to 1200 GSM. It is made at the Phagi, Jaipur plant of our manufacturing partner, Miracle Nonwoven Industries, and exported by Kiran Nonwovens. On a floor or yard measured in thousands of square metres, the 5.0–5.2 m roll width cuts the number of overlaps; the standard roll is 50 m, and rolls can be slit narrower for edges and bays.',
+          'We do not make geogrid, geocell, woven geotextile, the polythene sheet laid under a slab, or drainage composites, and we do not install. If your design calls for one of those, the nonwoven separator layer is the part we supply. Range and ordering are on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+        ],
+      },
+      {
+        h: 'What to send with your enquiry',
+        list: [
+          'Which parts of the park need fabric: floor slab, yard, docking apron, internal roads or drains',
+          'A copy of the separation or geotextile clause, so the grade is quoted against it',
+          'Square metres per grade, with any preference on roll width for the bay layout',
+          'Site location and the week the sub-base work starts',
+        ],
+        p: [
+          'Send it through the [enquiry form](/contact#enquiry). Samples are free, to any location. The [roll weight and coverage guide](/guides/geotextile-roll-weight-and-coverage) helps turn an area into a roll count. If the project follows a standard or agency specification, confirm the current edition with your engineer.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is geotextile used under a warehouse floor slab?',
+        a: 'Often, yes, on the compacted subgrade under the granular sub-base, where it keeps the sub-base and the soil apart. It is not laid directly under the concrete; the sheet there is usually polythene.',
+      },
+      {
+        q: 'Does geotextile stop a warehouse floor cracking?',
+        a: 'It helps keep the base under the slab from losing thickness into soft soil. It does not strengthen weak ground or replace slab design, joints or reinforcement. Where the ground needs improving, the design uses other products as well.',
+      },
+      {
+        q: 'What GSM geotextile is used under an industrial yard?',
+        a: 'The specification and the ground decide it, from the subgrade, the base stone and the construction plant. Confirm the grade and its test values against a sample. We produce from 100 to 1200 GSM.',
+      },
+      {
+        q: 'Do you supply geocell or geogrid for yards?',
+        a: 'No. We make needle punched and thermal bonded nonwoven geotextile only. If your design uses geocell or geogrid with a nonwoven separator under it, the separator is what we supply.',
+      },
+      {
+        q: 'What roll width suits a large warehouse floor?',
+        a: 'The widest your crew can handle, so there are fewer overlaps. Our rolls come off the line 5.0–5.2 m wide, and narrower slit rolls can be made for edges, bays and drains.',
+      },
+    ],
+    relatedProducts: [
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+      'geotextile/drainage-soil-erosion-control-geotextile',
+    ],
+    relatedGuides: ['geotextile-under-paver-blocks-india', 'geotextile-embankment-soft-soil-india', 'geotextile-vs-geogrid'],
+  },
+  {
     slug: 'geotextile-airport-runway-taxiway-apron-india',
     title: 'Geotextile for airport runways, taxiways and aprons: where it goes and what to specify',
     seoTitle: 'Geotextile for Airport Runways and Aprons',
