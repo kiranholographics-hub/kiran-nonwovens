@@ -319,6 +319,7 @@ export function productFaq(product) {
       '[railway track guide](/guides/nonwoven-geotextile-for-railway-track-india)',
       '[solar plant access roads guide](/guides/geotextile-solar-plant-access-roads-india)',
       '[airport runway, taxiway and apron guide](/guides/geotextile-airport-runway-taxiway-apron-india)',
+      '[warehouse floor and industrial yard guide](/guides/geotextile-warehouse-floor-industrial-yard-india)',
       '[nonwoven geotextile guide](/guides/nonwoven-geotextile-guide)',
       '[woven vs nonwoven geotextile guide](/guides/woven-vs-nonwoven-geotextile)',
       '[geotextile vs geogrid guide](/guides/geotextile-vs-geogrid)',
