@@ -111,6 +111,8 @@ export const guides = [
       'nonwoven-manufacturers-in-india',
       'gsm-in-nonwoven-fabric',
       'nonwoven-fabric-for-footwear-and-apparel',
+      'non-woven-felt-meaning-and-uses',
+      'airlay-vs-needle-punch-nonwoven',
     ],
   },
 
@@ -191,7 +193,7 @@ export const guides = [
       'industrial/packaging-protective-felt',
       'apparel-footwear/shoulder-pad-nonwoven-fabric',
     ],
-    relatedGuides: ['hs-code-nonwoven-felt-geotextile', 'needle-punched-vs-thermal-bonded-nonwoven', 'carpet-backing-and-underlay-felt', 'geotextile-roll-weight-and-coverage'],
+    relatedGuides: ['hs-code-nonwoven-felt-geotextile', 'needle-punched-vs-thermal-bonded-nonwoven', 'carpet-backing-and-underlay-felt', 'geotextile-roll-weight-and-coverage', 'felt-ka-gsm-kaise-nikale', 'airlay-vs-needle-punch-nonwoven'],
   },
 
   {
@@ -1038,7 +1040,7 @@ export const guides = [
       'industrial/customised-nonwoven-solutions',
       'geotextile/drainage-soil-erosion-control-geotextile',
     ],
-    relatedGuides: ['polyester-vs-polypropylene-nonwoven', 'gsm-in-nonwoven-fabric'],
+    relatedGuides: ['polyester-vs-polypropylene-nonwoven', 'gsm-in-nonwoven-fabric', 'pp-felt-filter-bag-polypropylene'],
   },
 
   {
@@ -1148,7 +1150,7 @@ export const guides = [
       'industrial/flooring-underlay-felt',
       'industrial/multi-colour-needle-punched-felt',
     ],
-    relatedGuides: ['gsm-in-nonwoven-fabric', 'polyester-vs-polypropylene-nonwoven', 'exhibition-carpet-needle-punched-nonwoven-india'],
+    relatedGuides: ['gsm-in-nonwoven-fabric', 'polyester-vs-polypropylene-nonwoven', 'exhibition-carpet-needle-punched-nonwoven-india', 'floor-protection-felt-roll-india'],
   },
 
   {
@@ -1703,7 +1705,7 @@ export const guides = [
       'geotextile/pp-geotextile-fabric-for-civil-works',
       'automotive/automotive-needle-punched-felt',
     ],
-    relatedGuides: ['needle-punched-nonwoven-manufacturer-india', 'needle-punched-vs-thermal-bonded-nonwoven'],
+    relatedGuides: ['needle-punched-nonwoven-manufacturer-india', 'needle-punched-vs-thermal-bonded-nonwoven', 'non-woven-felt-meaning-and-uses'],
   },
 
   {
@@ -2034,7 +2036,7 @@ export const guides = [
       'industrial/customised-nonwoven-solutions',
       'geotextile/drainage-soil-erosion-control-geotextile',
     ],
-    relatedGuides: ['dust-collector-filter-bag-felt', 'polyester-vs-polypropylene-nonwoven', 'nonwoven-manufacturers-in-india'],
+    relatedGuides: ['dust-collector-filter-bag-felt', 'polyester-vs-polypropylene-nonwoven', 'nonwoven-manufacturers-in-india', 'pp-felt-filter-bag-polypropylene'],
   },
   {
     slug: 'geobag-fabric-nonwoven-geotextile-india',
@@ -2992,7 +2994,7 @@ export const guides = [
       'industrial/carpet-backing-felt',
       'industrial/flooring-underlay-felt',
     ],
-    relatedGuides: ['carpet-backing-and-underlay-felt', 'gsm-in-nonwoven-fabric', 'polyester-vs-polypropylene-nonwoven'],
+    relatedGuides: ['carpet-backing-and-underlay-felt', 'gsm-in-nonwoven-fabric', 'polyester-vs-polypropylene-nonwoven', 'floor-protection-felt-roll-india'],
   },
   {
     slug: 'luggage-bag-support-felt-india',
@@ -3202,7 +3204,7 @@ export const guides = [
       'industrial/luggage-bag-support-felt',
       'industrial/customised-nonwoven-solutions',
     ],
-    relatedGuides: ['polyester-vs-polypropylene-nonwoven', 'gsm-in-nonwoven-fabric', 'how-to-request-a-nonwoven-felt-quote'],
+    relatedGuides: ['polyester-vs-polypropylene-nonwoven', 'gsm-in-nonwoven-fabric', 'how-to-request-a-nonwoven-felt-quote', 'floor-protection-felt-roll-india'],
   },
   {
     slug: 'non-woven-geotextile-hindi',
@@ -3299,7 +3301,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/filter-geo-bag-felt',
     ],
-    relatedGuides: ['nonwoven-geotextile-guide', 'geotextile-for-road-construction', 'geotextile-gsm-for-road-construction-india'],
+    relatedGuides: ['nonwoven-geotextile-guide', 'geotextile-for-road-construction', 'geotextile-gsm-for-road-construction-india', 'felt-ka-gsm-kaise-nikale'],
   },
   {
     slug: 'geotextile-embankment-soft-soil-india',
@@ -5113,6 +5115,7 @@ export const guides = [
       'polyester-vs-polypropylene-nonwoven',
       'felt-thickness-vs-gsm',
       'needle-punched-felt-price-factors-india',
+      'non-woven-felt-meaning-and-uses',
     ],
   },
   {
@@ -6922,6 +6925,7 @@ export const guides = [
       'how-to-test-a-nonwoven-felt-sample',
       'polyester-vs-polypropylene-nonwoven',
       'needle-punched-vs-thermal-bonded-nonwoven',
+      'airlay-vs-needle-punch-nonwoven',
     ],
   },
   {

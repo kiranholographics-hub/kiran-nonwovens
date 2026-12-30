@@ -38,6 +38,20 @@ build uses the real domain (checked live 26 Oct).
 ## Product page upgrades (Tuesdays)
 - 27 Oct: pp-geotextile-fabric-for-civil-works (4 product FAQs). Ordering terms on all 16.
 
+## 30 Dec 2026 (Wednesday: rank check + internal links)
+
+- Rank check (TinyFish search, India): /non-woven-geotextile-manufacturer-india is **#1** for
+  "non woven geotextile manufacturer in India". For "non woven geotextile price in India per
+  square metre" the top 10 is all IndiaMART/TradeIndia-style listings with a price; our price
+  guide (no prices, by design) is not in it. We do not quote a price (owner has given none).
+- No gap in the writing queue: every unticked topic needs an owner answer (recycled PET, building
+  acoustic felt, appliance insulation, mattress felt, paving fabric). No new guide today.
+- Audit of the 109 built pages: one H1, unique titles and descriptions, canonical and alt on
+  every page, no issues. Lowest inbound links were five recent guides (2-3 each).
+- Fix: added them to the related-guides block of 11 matching guides (floor protection felt roll,
+  non-woven felt meaning, airlay vs needle punch, felt ka GSM (Hinglish), PP felt filter bags).
+- Checks: build (109 pages), smoke, lint passed.
+
 ## 17 Dec 2026 (Thursday: internal links to the three manufacturer landing pages)
 
 - Product-page tool links merged and deployed 16 Dec (PR #93, after an SEO-LOG merge conflict
