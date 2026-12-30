@@ -13,6 +13,10 @@
  *  - sitemap.xml and robots.txt are served, name the real domain and not localhost,
  *  - an unknown address is a real 404,
  *  - the API says it is connected to its database.
+ *
+ * Exit codes: 0 all passed, 1 a check failed, 2 the site could not be reached
+ * at all from this machine (a network or firewall problem on the runner's
+ * side, not proof that the site is down).
  */
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -45,7 +49,9 @@ async function get(url, { redirect = 'manual', tries = 3 } = {}) {
       await new Promise((r) => setTimeout(r, 2000 * (i + 1)));
     }
   }
-  return { status: 0, location: '', text: '', error: String(last?.message || last) };
+  const code = last?.cause?.code || last?.code;
+  const msg = String(last?.message || last);
+  return { status: 0, location: '', text: '', error: code ? `${msg} (${code})` : msg };
 }
 
 const bundleOf = (html) => (html.match(/\/assets\/index-[\w-]+\.js/) || [''])[0];
@@ -61,6 +67,13 @@ console.log(`Checking ${SITE} (build bundle ${bundleOf(localHtml)}, ${wantUrls} 
 
 const home = await get(`${SITE}/`, { redirect: 'follow' });
 report(home.status === 200, 'home page answers 200', home.error || `status ${home.status}`);
+
+// No answer at all: the remaining checks would only time out the same way,
+// so say so plainly and stop, rather than spend minutes on each of them.
+if (home.status === 0) {
+  console.error(`\nCould not connect to ${SITE} from this machine: ${home.error}`);
+  process.exit(2);
+}
 report(
   home.status === 200 && bundleOf(home.text) === bundleOf(localHtml),
   'home page serves this build’s JavaScript bundle',

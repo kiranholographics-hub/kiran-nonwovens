@@ -78,12 +78,25 @@ jobs:
       # Hostinger deploys main by itself, which takes a few minutes. The live
       # check passes only once the live home page serves THIS build's bundle,
       # so keep trying for up to ~15 minutes.
+      # verify-live exits 2 when it cannot connect to the site at all. That is
+      # usually this runner's network, not the site, so after a few in a row
+      # stop and say so instead of running into the job timeout, where the
+      # run shows only as "cancelled".
       - name: Wait for Hostinger, then check the live site
         if: github.event_name != 'pull_request'
         working-directory: client
+        timeout-minutes: 20
         run: |
+          unreachable=0
           for i in $(seq 1 20); do
-            if node scripts/verify-live.mjs; then exit 0; fi
+            code=0
+            node scripts/verify-live.mjs || code=$?
+            if [ "$code" -eq 0 ]; then exit 0; fi
+            if [ "$code" -eq 2 ]; then unreachable=$((unreachable + 1)); else unreachable=0; fi
+            if [ "$unreachable" -ge 5 ]; then
+              echo "::error::This GitHub runner could not connect to kirannonwovens.com on 5 tries in a row. The site itself may be fine: open it in a browser, then re-run this job."
+              exit 1
+            fi
             echo "Not live yet (try $i of 20) — waiting 45s for Hostinger's deploy..."
             sleep 45
           done
