@@ -96,6 +96,7 @@ export default function Products() {
               'nonwoven-manufacturers-in-india',
               'airlay-vs-needle-punch-nonwoven',
               'export-documents-nonwoven-geotextile-india',
+              'how-to-import-nonwoven-felt-from-india',
             ]}
           />
         </div>

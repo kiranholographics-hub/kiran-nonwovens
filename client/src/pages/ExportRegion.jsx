@@ -74,6 +74,7 @@ const GUIDES_FOR_AREA = {
   ],
 };
 const ALWAYS_GUIDES = [
+  'how-to-import-nonwoven-felt-from-india',
   'nonwoven-manufacturers-in-india',
   'hs-code-nonwoven-felt-geotextile',
   'how-to-request-a-nonwoven-felt-quote',

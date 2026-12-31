@@ -6121,6 +6121,135 @@ export const guides = [
     ],
   },
   {
+    slug: 'how-to-import-nonwoven-felt-from-india',
+    title: 'How to import needle punched nonwoven felt and geotextile from India: a step-by-step guide for overseas buyers',
+    seoTitle: 'How to Import Nonwoven Felt from India',
+    description:
+      'A step-by-step guide for overseas buyers importing needle punched felt and nonwoven geotextile from India: specification, samples, trade terms, documents, shipping.',
+    readMins: 7,
+    published: '2026-12-31',
+    intro:
+      'Buying nonwoven felt or geotextile from India for the first time is mostly a matter of doing things in the right order: the specification before the price, the sample before the bulk order, the trade term before the freight. This guide walks an overseas buyer through an import from India in the order the steps happen, and points to the detailed guide for each one.',
+    sections: [
+      {
+        h: 'Step 1: Write down what you need',
+        list: [
+          'Application: what the felt or fabric does in your product or project',
+          'Process: needle punched or thermal bonded',
+          'Fibre: polyester, PP (virgin or recycled), viscose or a blend',
+          'Weight (GSM) and thickness, with the tolerances you can accept',
+          'Roll width, roll length and colour',
+          'Quantity, and how often you expect to reorder',
+          'Destination port or city',
+        ],
+        p: [
+          'If you have no written specification, a piece of the material you use today does the same job. The [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote) lists everything worth sending with an enquiry.',
+        ],
+      },
+      {
+        h: 'Step 2: Find out who actually makes the material',
+        p: [
+          'Ask every supplier the same three questions: who makes the material, whether it is made to your specification or sold from stock, and which products they do not make. The answers sort traders from makers quickly, and tell you whether the supplier can hold a specification from one order to the next.',
+          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We make needle punched and thermal bonded nonwovens only, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide. The [guide to nonwoven manufacturers in India](/guides/nonwoven-manufacturers-in-india) explains what else to check.',
+        ],
+      },
+      {
+        h: 'Step 3: Test a sample in your own process',
+        p: [
+          'A datasheet does not tell you how a felt behaves on your line or in your ground. Ask for a sample cut from the grade being quoted, and use it the way you will use the bulk material: cut it, sew it, mould it or lay it. Our samples are free, to any location. [How to test a sample](/guides/how-to-test-a-nonwoven-felt-sample) covers the checks worth running before you commit.',
+        ],
+      },
+      {
+        h: 'Step 4: Agree the trade term',
+        table: {
+          head: ['Term', 'Where the supplier’s job ends', 'Suits'],
+          rows: [
+            ['EXW', 'At the factory gate', 'Buyers with their own forwarder and export clearance in India'],
+            ['FOB', 'On board the ship at the Indian port', 'Buyers who book their own sea freight'],
+            ['CIF', 'At your port, with sea freight and insurance paid', 'Buyers placing a first order from India'],
+          ],
+        },
+        p: [
+          'The term decides who pays for and arranges each part of the journey, and where the risk passes to you. Our [Incoterms guide](/guides/incoterms-nonwoven-felt-india) compares these and the other common terms for nonwoven orders.',
+        ],
+      },
+      {
+        h: 'Step 5: Plan the container before you fix the quantity',
+        p: [
+          'Felt and geotextile rolls are bulky for their weight, so the number of rolls in a container is often set by space rather than by the weight limit. GSM, roll width, roll length, thickness and core size all change the count. Work it out before you fix the order quantity, so you do not pay to ship empty space. The [rolls per container calculator](/guides/rolls-per-container-nonwoven-felt-india) checks both space and weight.',
+        ],
+      },
+      {
+        h: 'Step 6: Classify the goods for your customs',
+        p: [
+          'Nonwoven felt and nonwoven geotextile are usually classified under HS heading 5603, the heading for nonwovens. The first six digits of a code are shared internationally; the digits after them, and the duty, are set by your own country. Confirm the full code and the duty with your customs broker before you place the order. The [HS code guide](/guides/hs-code-nonwoven-felt-geotextile) explains how the weight bands work.',
+        ],
+      },
+      {
+        h: 'Step 7: Agree the documents at the start',
+        list: [
+          'Commercial invoice',
+          'Packing list, with roll count, weights and dimensions',
+          'Bill of lading for sea freight, or an air waybill',
+          'Certificate of origin, where your market asks for one',
+          'Anything else your customs, your bank or your client requires',
+        ],
+        p: [
+          'Tell the supplier which documents you need when you order, not after the goods have shipped. The [export documents guide](/guides/export-documents-nonwoven-geotextile-india) explains each one and who issues it.',
+        ],
+      },
+      {
+        h: 'Step 8: Put it all in the purchase order',
+        p: [
+          'The purchase order should carry the agreed specification and tolerances, the approved sample as the reference, packing and roll marking, the trade term, the documents and the delivery port. Ask the supplier for the dispatch date with the order confirmation, and your forwarder for the transit time to your port, since that depends on the route and the shipping line.',
+        ],
+      },
+      {
+        h: 'Step 9: Check the delivery against the sample',
+        p: [
+          'When the container arrives, check the roll count against the packing list and look for damaged wrapping or crushed cores. Test a few rolls against the approved sample before they go into production. If something is wrong, send the supplier the roll numbers and photos straight away.',
+        ],
+      },
+      {
+        h: 'Mistakes that cost first-time importers',
+        list: [
+          'Asking for prices before the specification is fixed, so quotes from different suppliers cannot be compared',
+          'Skipping the sample, or approving a sample from a different grade than the one quoted',
+          'Choosing FOB without a forwarder ready at the Indian port',
+          'Finding out which documents customs needs after the ship has sailed',
+          'Fixing the quantity before working out how many rolls fit in the container',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Do you ship samples outside India?',
+        a: 'Yes. Samples are free, to any location. How long a sample takes to reach you depends on where you are.',
+      },
+      {
+        q: 'What is the HS code for nonwoven felt and geotextile?',
+        a: 'They are usually classified under HS heading 5603, the heading for nonwovens. Confirm the full code and the duty for your country with your customs broker.',
+      },
+      {
+        q: 'Which trade term should I use for a first order from India?',
+        a: 'For a first order, CIF keeps it simple: we arrange the sea freight and insurance, and your side starts at your own port. Buyers who already work with a forwarder in India often move to FOB later, to control the freight themselves.',
+      },
+      {
+        q: 'Can you make to my specification?',
+        a: 'Yes. The material is made to order against the specification agreed with each buyer, within 100 to 1200 GSM and rolls up to 5.0–5.2 m wide. Send your specification or a sample of what you use today.',
+      },
+      {
+        q: 'Do you export to my region?',
+        a: 'We supply buyers worldwide. The [exports page](/exports) has a page for each region, with the materials buyers there usually ask for.',
+      },
+    ],
+    relatedProducts: [
+      'industrial/customised-nonwoven-solutions',
+      'geotextile/pp-geotextile-fabric-for-civil-works',
+    ],
+    relatedGuides: ['incoterms-nonwoven-felt-india', 'export-documents-nonwoven-geotextile-india', 'rolls-per-container-nonwoven-felt-india'],
+  },
+  {
     slug: 'incoterms-nonwoven-felt-india',
     title: 'EXW, FOB or CIF: choosing the term when you import nonwoven from India',
     seoTitle: 'Incoterms for Nonwoven Felt from India',
