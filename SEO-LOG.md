@@ -39,7 +39,7 @@ build uses the real domain (checked live 26 Oct).
 
 **Not done (needs the owner)**
 - Quality and proof page: plant photos, test reports, registration details, customer stories.
-- Author page for Ranjeet Sharma: role, experience, photo.
+- Author page for Rajneesh Sharma: role, experience, photo.
 - sameAs in Organization markup: only after real profiles exist (GBP, LinkedIn, IndiaMART...).
 - http://www double redirect: the app already does one 301; the first hop is Hostinger's Force
   HTTPS setting.
@@ -47,6 +47,12 @@ build uses the real domain (checked live 26 Oct).
   the prerendered HTML uses the local catalogue.
 - Category page merge (/business-areas/* into /products/*) and the two-month pause on new
   guides: left for the owner to decide.
+
+## 31 Dec 2026 (author name)
+
+- Owner correction: the guide author is **Rajneesh Sharma** (not "Ranjeet Sharma"). Changed the
+  byline and Article author in `pages/Guide.jsx` (all 66 guides) and the off-page drafts in
+  `offpage/`. The 29 Oct entry below keeps the old spelling as history.
 
 ## Pending for owner
 - [ ] Search Console: paste last 28 days (Queries + Pages: clicks, impressions, CTR, position) for the Monday review

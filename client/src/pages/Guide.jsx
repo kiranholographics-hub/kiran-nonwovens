@@ -30,7 +30,7 @@ const LABELS = {
 const EN = { productPage: 'Product page', guide: 'Guide', minRead: 'min read', toc: 'In this guide', faq: 'Questions', updated: 'Updated', published: 'Published', by: 'By', keyPoints: 'Key points' };
 
 /** The person who writes the guides (owner, 29 Oct 2026). Role and experience to be added when confirmed. */
-const AUTHOR = 'Ranjeet Sharma';
+const AUTHOR = 'Rajneesh Sharma';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 /** '2026-10-27' -> '27 Oct 2026', the same on the server and in the browser. */

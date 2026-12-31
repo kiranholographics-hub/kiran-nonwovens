@@ -1,6 +1,6 @@
 # Backlinks, round 2: 22 Nov 2026
 
-Status: DRAFTS for the owner (or Ranjeet Sharma) to send. Nothing has been sent or submitted.
+Status: DRAFTS for the owner (or Rajneesh Sharma) to send. Nothing has been sent or submitted.
 Round 1 (directories, list outreach, why we do not swap links) is in
 offpage/2026-11-13-backlink-outreach.md. This file adds the links that carry the most weight for
 a B2B site: industry magazines, industry bodies, our own partners, and the calculator.
@@ -41,7 +41,7 @@ Subject: Link to Kiran Nonwovens from your website
 > would help.
 >
 > Thank you,
-> Ranjeet Sharma, Kiran Nonwovens · +91 78781 09226
+> Rajneesh Sharma, Kiran Nonwovens · +91 78781 09226
 
 (If Miracle has no website yet, skip this until they do; note it in listings.md.)
 
@@ -77,19 +77,19 @@ Subject: Article offer: "Specifying geotextile on Indian projects: why the GSM i
 > differ, and a short checklist for writing a specification. It is educational, names no brands
 > and makes no product claims.
 >
-> I am Ranjeet Sharma of Kiran Nonwovens, Jaipur, a supplier of needle punched nonwoven felt and
+> I am Rajneesh Sharma of Kiran Nonwovens, Jaipur, a supplier of needle punched nonwoven felt and
 > geotextile. The full text is below / attached. A short author line with our website link at the
 > end would be appreciated, if your policy allows it.
 >
 > Regards,
-> Ranjeet Sharma
+> Rajneesh Sharma
 > Kiran Nonwovens · https://kirannonwovens.com · +91 78781 09226
 
 ### The article (original; not published anywhere)
 
 **Specifying geotextile on Indian projects: why the GSM is not enough**
 
-*By Ranjeet Sharma, Kiran Nonwovens, Jaipur*
+*By Rajneesh Sharma, Kiran Nonwovens, Jaipur*
 
 Walk onto almost any Indian road or drainage site where a nonwoven geotextile is being laid and
 ask what fabric was ordered. The answer is nearly always a number: "two hundred GSM", "three
@@ -169,7 +169,7 @@ A tender that says "300 GSM" invites the cheapest 300 GSM. A tender that states 
 puncture, opening size and permeability the design needs, with the methods named, gets the
 fabric the design assumed.
 
-*Ranjeet Sharma is with Kiran Nonwovens, Jaipur, a supplier of needle punched nonwoven felt and
+*Rajneesh Sharma is with Kiran Nonwovens, Jaipur, a supplier of needle punched nonwoven felt and
 geotextile. Technical guides: kirannonwovens.com/guides/geotextile-test-methods-explained*
 
 (Author line: if the magazine allows one link, keep this one. It points to the guide that goes
@@ -197,7 +197,7 @@ Subject: Membership enquiry: Kiran Nonwovens, Jaipur
 > Website: https://kirannonwovens.com · Phone: +91 78781 09226
 >
 > Regards,
-> Ranjeet Sharma, Kiran Nonwovens
+> Rajneesh Sharma, Kiran Nonwovens
 
 Decision for Sir: membership costs money; it is worth it only if the association also brings
 buyers, events or tender information, not for the link alone.
@@ -228,11 +228,11 @@ Subject: Free geotextile roll and weight calculator for your resource page
 >
 > Thank you for considering it.
 >
-> Ranjeet Sharma, Kiran Nonwovens
+> Rajneesh Sharma, Kiran Nonwovens
 
 ---
 
-## E. Quora answers (post from Ranjeet Sharma's profile; one link at most per answer)
+## E. Quora answers (post from Rajneesh Sharma's profile; one link at most per answer)
 
 Search Quora for each question; answer an existing question rather than asking a new one.
 Mention in the profile: "Works at Kiran Nonwovens, Jaipur (nonwoven felt and geotextile)".
