@@ -126,7 +126,7 @@ export default function NeedlePunchedFelt() {
       <section className="block block--sand">
         <div className="wrap">
           <p className="eyebrow">The range</p>
-          <h2>What we make, in figures</h2>
+          <h2>What we supply, in figures</h2>
           <div style={{ marginTop: 14 }}>
             <SpecTable
               specs={CAPABILITY}

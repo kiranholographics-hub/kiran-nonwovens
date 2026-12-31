@@ -87,7 +87,7 @@ export const guides = [
       },
       {
         q: 'Does Kiran Nonwovens offer both processes?',
-        a: 'Yes. We make needle punched and thermal bonded nonwovens in polyester, PP (virgin and recycled), viscose and custom blends, and develop custom materials where no standard product fits.',
+        a: 'Yes. We supply needle punched and thermal bonded nonwovens in polyester, PP (virgin and recycled), viscose and custom blends, and develop custom materials where no standard product fits.',
       },
       {
         q: 'Which is better for insulation and padding?',
@@ -319,7 +319,7 @@ export const guides = [
       },
       {
         q: 'What GSM of geotextile should I use?',
-        a: 'The project design sets it, from the job, the ground and the stone placed on the fabric, usually together with strength, puncture and permeability values. We make 100 to 1200 GSM. See the [road GSM guide](/guides/geotextile-gsm-for-road-construction-india) and the [test methods guide](/guides/geotextile-test-methods-explained).',
+        a: 'The project design sets it, from the job, the ground and the stone placed on the fabric, usually together with strength, puncture and permeability values. We supply 100 to 1200 GSM. See the [road GSM guide](/guides/geotextile-gsm-for-road-construction-india) and the [test methods guide](/guides/geotextile-test-methods-explained).',
       },
       {
         q: 'Is nonwoven geotextile waterproof?',
@@ -1009,7 +1009,7 @@ export const guides = [
         ],
         p: [
           'If some of that is unknown, describe the plant and the dust and send a swatch of the media you use today. Send it through the [enquiry form](/contact#enquiry) and our team will recommend a construction; samples of [filter geo bag felt](/products/geotextile/filter-geo-bag-felt) are available on request so you can trial it before a bulk order.',
-          'Plants buying filter media can see what we make on our [filter felt manufacturer in India](/filter-felt-manufacturer-india) page.',
+          'Plants buying filter media can see what we supply on our [filter felt manufacturer in India](/filter-felt-manufacturer-india) page.',
         ],
       },
     ],
@@ -1020,11 +1020,11 @@ export const guides = [
       },
       {
         q: 'What GSM is used for filter bag felt?',
-        a: 'Industrial filter felt is commonly supplied in the region of 400–550 GSM, but the right weight depends on the dust, the cleaning method and the pressure drop you can accept. We produce from 100 to 1200 GSM, so the construction is set to your duty rather than to a standard weight.',
+        a: 'Industrial filter felt is commonly supplied in the region of 400–550 GSM, but the right weight depends on the dust, the cleaning method and the pressure drop you can accept. We supply from 100 to 1200 GSM, so the construction is set to your duty rather than to a standard weight.',
       },
       {
         q: 'Can polyester filter felt handle hot gas?',
-        a: 'Polyester is generally used up to roughly 130–150 °C continuous, and the real limit drops when the gas carries moisture or acid. Above that range a high-temperature fibre is needed. Tell us your continuous and peak temperatures and we will confirm whether the material we make suits the duty.',
+        a: 'Polyester is generally used up to roughly 130–150 °C continuous, and the real limit drops when the gas carries moisture or acid. Above that range a high-temperature fibre is needed. Tell us your continuous and peak temperatures and we will confirm whether the material we supply suits the duty.',
       },
       {
         q: 'Do you supply finished filter bags?',
@@ -1353,7 +1353,7 @@ export const guides = [
       },
       {
         q: 'What GSM is needed for drainage geotextile?',
-        a: 'It follows from the soil, the flow and the installation conditions rather than from a standard figure, and a project design will usually state it. We produce from 100 to 1200 GSM to the specification you supply, and can discuss a weight if the design has not set one.',
+        a: 'It follows from the soil, the flow and the installation conditions rather than from a standard figure, and a project design will usually state it. We supply from 100 to 1200 GSM to the specification you send, and can discuss a weight if the design has not set one.',
       },
       {
         q: 'Can geotextile be left exposed to sunlight?',
@@ -1577,7 +1577,7 @@ export const guides = [
           'Overlap and cover, as set by the engineer; PP is sensitive to prolonged sunlight, so it is normally covered soon after it is laid',
         ],
         p: [
-          'Send your requirement through the [enquiry form](/contact#enquiry) or use the [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote). Samples are available on request. For the grades we make and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
+          'Send your requirement through the [enquiry form](/contact#enquiry) or use the [quote checklist](/guides/how-to-request-a-nonwoven-felt-quote). Samples are available on request. For the grades we supply and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -1640,7 +1640,7 @@ export const guides = [
           'Light, lofty insulation or lining material — look for thermal bonded producers',
         ],
         p: [
-          'Kiran Nonwovens works in the last two groups: needle punched and thermal bonded felt and geotextile, in a 100–1200 GSM range and roll widths of 5.0–5.2 m. We do not make spunbond, spunlace or meltblown fabric, and we would rather say so than quote on something we cannot supply well.',
+          'Kiran Nonwovens works in the last two groups: needle punched and thermal bonded felt and geotextile, in a 100–1200 GSM range and roll widths of 5.0–5.2 m. We do not supply spunbond, spunlace or meltblown fabric, and we would rather say so than quote on something we cannot supply well.',
         ],
       },
       {
@@ -1666,7 +1666,7 @@ export const guides = [
       {
         h: 'Where needle punched nonwoven is used',
         p: [
-          'The main uses of the material we make are geotextile for roads, railways and drainage (see [geotextile for road construction in India](/guides/geotextile-for-road-construction)), automotive felt (see the [NVH felt guide](/guides/automotive-nvh-felt-guide)), filter felt (see the [dust collector felt guide](/guides/dust-collector-filter-bag-felt)), footwear and apparel components, flooring, packaging and medical padding.',
+          'The main uses of the material we supply are geotextile for roads, railways and drainage (see [geotextile for road construction in India](/guides/geotextile-for-road-construction)), automotive felt (see the [NVH felt guide](/guides/automotive-nvh-felt-guide)), filter felt (see the [dust collector felt guide](/guides/dust-collector-filter-bag-felt)), footwear and apparel components, flooring, packaging and medical padding.',
         ],
       },
       {
@@ -1693,7 +1693,7 @@ export const guides = [
       },
       {
         q: 'What does Kiran Nonwovens make?',
-        a: 'Needle punched and thermal bonded nonwoven felt and geotextile, in a 100–1200 GSM range and roll widths of 5.0–5.2 m, made to the buyer’s specification. We do not make spunbond, spunlace or meltblown fabric.',
+        a: 'Needle punched and thermal bonded nonwoven felt and geotextile, in a 100–1200 GSM range and roll widths of 5.0–5.2 m, made to the buyer’s specification. We do not supply spunbond, spunlace or meltblown fabric.',
       },
       {
         q: 'Do you export?',
@@ -1970,8 +1970,8 @@ export const guides = [
       {
         h: 'Where we are the right source, and where we are not',
         p: [
-          'We make needle punched and thermal bonded nonwovens in polyester, PP (virgin and recycled), viscose and blends. That covers the cool and moderate-temperature collection points described above, which in most plants are the majority of the bags by count even when they are not the most talked-about.',
-          'We do not make aramid, PPS, PTFE or fibreglass media, so for kiln exhaust, clinker coolers, furnace fume or flue gas we are not your supplier. Telling you that at the enquiry stage costs us an order and saves you a bag change. Our [dust collector filter felt guide](/guides/dust-collector-filter-bag-felt) carries the general fibre and temperature picture, with the figures labelled as industry reference rather than a product specification.',
+          'We supply needle punched and thermal bonded nonwovens in polyester, PP (virgin and recycled), viscose and blends. That covers the cool and moderate-temperature collection points described above, which in most plants are the majority of the bags by count even when they are not the most talked-about.',
+          'We do not supply aramid, PPS, PTFE or fibreglass media, so for kiln exhaust, clinker coolers, furnace fume or flue gas we are not your supplier. Telling you that at the enquiry stage costs us an order and saves you a bag change. Our [dust collector filter felt guide](/guides/dust-collector-filter-bag-felt) carries the general fibre and temperature picture, with the figures labelled as industry reference rather than a product specification.',
         ],
       },
       {
@@ -2005,14 +2005,14 @@ export const guides = [
         ],
         p: [
           'If the temperature at a point is unknown, say so — it is the one figure worth measuring before ordering. Send the details through the [enquiry form](/contact#enquiry); samples are available on request so you can trial the media before a bulk order. For sourcing background, see [nonwoven manufacturers in India](/guides/nonwoven-manufacturers-in-india).',
-          'Our [filter felt manufacturer in India](/filter-felt-manufacturer-india) page sets out the media we make and how supply runs.',
+          'Our [filter felt manufacturer in India](/filter-felt-manufacturer-india) page sets out the media we supply and how orders run.',
         ],
       },
     ],
     faqs: [
       {
         q: 'Which filter bag material is used in cement plants?',
-        a: 'It depends on the collection point. Crushing, raw material handling, packing and dispatch run near ambient and commonly use polyester or PP needle punched felt. Kiln exhaust and clinker coolers run far hotter and need a high-temperature fibre, which we do not make.',
+        a: 'It depends on the collection point. Crushing, raw material handling, packing and dispatch run near ambient and commonly use polyester or PP needle punched felt. Kiln exhaust and clinker coolers run far hotter and need a high-temperature fibre, which we do not supply.',
       },
       {
         q: 'Can polyester filter felt be used in a power plant?',
@@ -2020,7 +2020,7 @@ export const guides = [
       },
       {
         q: 'Do you supply aramid, PPS or PTFE filter media?',
-        a: 'No. We make needle punched and thermal bonded nonwovens in polyester, PP, viscose and blends. For high-temperature media we are not the right source, and we would rather say that than supply something that fails early.',
+        a: 'No. We supply needle punched and thermal bonded nonwovens in polyester, PP, viscose and blends. For high-temperature media we are not the right source, and we would rather say that than supply something that fails early.',
       },
       {
         q: 'Do you supply finished filter bags?',
@@ -2028,7 +2028,7 @@ export const guides = [
       },
       {
         q: 'What GSM is used for bag filter felt?',
-        a: 'Industrial filter felt is commonly supplied in the region of 400–550 GSM, but the right weight depends on the dust, the cleaning method and the pressure drop you can accept. We produce from 100 to 1200 GSM to the duty rather than to a standard weight.',
+        a: 'Industrial filter felt is commonly supplied in the region of 400–550 GSM, but the right weight depends on the dust, the cleaning method and the pressure drop you can accept. We supply from 100 to 1200 GSM to the duty rather than to a standard weight.',
       },
     ],
     relatedProducts: [
@@ -2086,14 +2086,14 @@ export const guides = [
         h: 'Why a needle punched nonwoven suits the job',
         p: [
           'A needle punched geotextile is thick and three-dimensional, with fibres running in every direction rather than in a regular weave. That structure absorbs a puncture load instead of letting a tear run, holds fine sand back while letting water through, and keeps working when the surface has been abraded.',
-          'Woven geotextiles are also used for geobags, and the choice between them belongs to the project design rather than to a supplier. What we make is the needle punched kind — see our [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide) for how the material behaves.',
+          'Woven geotextiles are also used for geobags, and the choice between them belongs to the project design rather than to a supplier. What we supply is the needle punched kind — see our [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide) for how the material behaves.',
         ],
       },
       {
         h: 'The specification comes from the project, not from us',
         p: [
           'Geobag works for river training are designed, and the design sets the numbers: bag size and filled weight, fabric mass per unit area, tensile and seam strength, puncture and tear resistance, opening size against the local sand, and permeability. Those values follow from the river, the velocity, the bed material and the depth of expected scour.',
-          'Where your project cites a standard or a code of practice, confirm the current edition with your engineer and send us the clauses that apply to the fabric. We produce to a specification; we do not set the design values and would be guessing if we offered them.',
+          'Where your project cites a standard or a code of practice, confirm the current edition with your engineer and send us the clauses that apply to the fabric. We supply to a specification; we do not set the design values and would be guessing if we offered them.',
         ],
       },
       {
@@ -2121,18 +2121,18 @@ export const guides = [
           'Roll width suited to your bag layout, quantity, and the delivery location',
         ],
         p: [
-          'Send it through the [enquiry form](/contact#enquiry); samples are available on request so the fabric can be stitched and tested before a bulk order. For background on buying from an Indian supplier, see [nonwoven manufacturers in India](/guides/nonwoven-manufacturers-in-india). What we make, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'Send it through the [enquiry form](/contact#enquiry); samples are available on request so the fabric can be stitched and tested before a bulk order. For background on buying from an Indian supplier, see [nonwoven manufacturers in India](/guides/nonwoven-manufacturers-in-india). What we supply, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
     faqs: [
       {
         q: 'What fabric are geobags made from?',
-        a: 'Geotextile — needle punched nonwoven or woven, depending on the project design. A needle punched nonwoven is thick and absorbs puncture and abrasion while letting water through and holding sand back. We make the needle punched kind.',
+        a: 'Geotextile — needle punched nonwoven or woven, depending on the project design. A needle punched nonwoven is thick and absorbs puncture and abrasion while letting water through and holding sand back. We supply the needle punched kind.',
       },
       {
         q: 'What GSM is used for geobag fabric?',
-        a: 'It is set by the project design, from the bag size, how the bags are placed and the river conditions — not by a standard figure. We produce from 100 to 1200 GSM to the specification you supply.',
+        a: 'It is set by the project design, from the bag size, how the bags are placed and the river conditions — not by a standard figure. We supply from 100 to 1200 GSM to the specification you send.',
       },
       {
         q: 'Do you supply filled or stitched geobags?',
@@ -2163,7 +2163,7 @@ export const guides = [
     readMins: 6,
     published: '2026-10-22',
     intro:
-      'Buyers searching for canal lining usually want two different materials without realising it. The layer that stops water is a geomembrane. The layer that stops the geomembrane getting punctured is a geotextile. They are made by different processes and they are not interchangeable. This guide separates them and covers the one we make.',
+      'Buyers searching for canal lining usually want two different materials without realising it. The layer that stops water is a geomembrane. The layer that stops the geomembrane getting punctured is a geotextile. They are made by different processes and they are not interchangeable. This guide separates them and covers the one we supply.',
     sections: [
       {
         h: 'Two layers, two different materials',
@@ -2174,7 +2174,7 @@ export const guides = [
             ['Its job', 'Holding water in — the lining itself', 'Cushioning and protecting the membrane; filtering'],
             ['Water', 'Must not pass through', 'Must pass through'],
             ['Made by', 'Extruding and sheeting polymer', 'Mechanically entangling fibres'],
-            ['Do we supply it?', 'No — we do not make geomembrane', 'Yes'],
+            ['Do we supply it?', 'No — we do not supply geomembrane', 'Yes'],
           ],
         },
         p: [
@@ -2211,11 +2211,11 @@ export const guides = [
         h: 'The numbers come from the design',
         p: [
           'A protection layer is specified on mass per unit area, thickness, puncture and tear resistance, and permeability — and those values follow from the membrane thickness, the subgrade, the head of water and the cover material. The project design sets them.',
-          'Where your specification cites a standard or a code of practice, confirm the current edition with your engineer and send us the clauses that apply to the fabric. We produce to a specification; we would be guessing if we offered the design values ourselves.',
+          'Where your specification cites a standard or a code of practice, confirm the current edition with your engineer and send us the clauses that apply to the fabric. We supply to a specification; we would be guessing if we offered the design values ourselves.',
         ],
       },
       {
-        h: 'What we make, plainly',
+        h: 'What we supply, plainly',
         p: [
           'Needle punched and thermal bonded nonwovens in polyester, PP (virgin and recycled), viscose and blends, from 100 to 1200 GSM, in roll widths of 5.0–5.2 m that can be cut narrower. That covers the protection, cushion, separation and filtration layers in a canal or pond.',
           'It does not cover geomembrane, and it does not cover woven geotextile or geogrid. Where a project needs those alongside ours, they come from elsewhere — tell us what the full build-up is and we will quote only our part of it.',
@@ -2239,7 +2239,7 @@ export const guides = [
     faqs: [
       {
         q: 'Do you supply canal lining material?',
-        a: 'We supply the nonwoven geotextile used as the protection, cushion, separation and filtration layer. The waterproof lining itself is a geomembrane, usually HDPE or LDPE, which is a different process and not something we make.',
+        a: 'We supply the nonwoven geotextile used as the protection, cushion, separation and filtration layer. The waterproof lining itself is a geomembrane, usually HDPE or LDPE, which is a different process and not something we supply.',
       },
       {
         q: 'Why is a geotextile needed under a canal liner?',
@@ -2247,7 +2247,7 @@ export const guides = [
       },
       {
         q: 'What GSM is used for a geomembrane protection layer?',
-        a: 'It follows from the membrane thickness, the subgrade, the head of water and the cover material, so the project design sets it. We produce from 100 to 1200 GSM to the specification you supply.',
+        a: 'It follows from the membrane thickness, the subgrade, the head of water and the cover material, so the project design sets it. We supply from 100 to 1200 GSM to the specification you send.',
       },
       {
         q: 'Can geotextile line a pond on its own, without a membrane?',
@@ -2255,7 +2255,7 @@ export const guides = [
       },
       {
         q: 'Do you supply woven geotextile or geogrid?',
-        a: 'No. We make needle punched and thermal bonded nonwovens. Where a project needs woven geotextile or geogrid alongside ours, those come from elsewhere and we quote only our part.',
+        a: 'No. We supply needle punched and thermal bonded nonwovens. Where a project needs woven geotextile or geogrid alongside ours, those come from elsewhere and we quote only our part.',
       },
     ],
     relatedProducts: [
@@ -2310,7 +2310,7 @@ export const guides = [
         h: 'PP or polyester around leachate',
         p: [
           'Leachate and some mine waters can be strongly alkaline or acidic. Polypropylene is generally regarded as resistant across a wide pH range, while polyester can lose strength over time in strongly alkaline conditions, for example in contact with lime or fresh concrete. For that reason PP is often preferred where the fabric sits in leachate or in alkaline water.',
-          'That is a general rule, not a substitute for the design. The project engineer decides the polymer from the chemistry of the site, and we make both. For the wider comparison, see our [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide).',
+          'That is a general rule, not a substitute for the design. The project engineer decides the polymer from the chemistry of the site, and we supply both. For the wider comparison, see our [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide).',
         ],
       },
       {
@@ -2329,7 +2329,7 @@ export const guides = [
         h: 'The specification belongs to the design',
         p: [
           'Landfill and mine works are usually designed to rules on waste management, pollution control and mine closure, and the fabric values follow from that design: mass per unit area, thickness, puncture and tear resistance, permeability, apparent opening size and polymer. Where your specification cites a standard, a guideline or a code of practice, confirm the current edition with your engineer and send us the clauses that apply to the geotextile.',
-          'We produce to a specification and can share test data for the grade you order. We do not set design values ourselves, and we do not make geomembrane, geosynthetic clay liner, woven geotextile or geogrid. How the geotextile and the geomembrane split the work is explained in our [geotextile vs geomembrane guide](/guides/geotextile-vs-geomembrane).',
+          'We supply to a specification and can share test data for the grade you order. We do not set design values ourselves, and we do not supply geomembrane, geosynthetic clay liner, woven geotextile or geogrid. How the geotextile and the geomembrane split the work is explained in our [geotextile vs geomembrane guide](/guides/geotextile-vs-geomembrane).',
         ],
       },
       {
@@ -2353,11 +2353,11 @@ export const guides = [
       },
       {
         q: 'What GSM geotextile is used to protect a landfill liner?',
-        a: 'It depends on the drainage stone size, the waste height and the membrane, and the designer usually confirms it with a puncture test. Protection layers are typically much heavier than road grades. We produce from 100 to 1200 GSM to the specification you supply.',
+        a: 'It depends on the drainage stone size, the waste height and the membrane, and the designer usually confirms it with a puncture test. Protection layers are typically much heavier than road grades. We supply from 100 to 1200 GSM to the specification you send.',
       },
       {
         q: 'Is PP or polyester geotextile better for landfill?',
-        a: 'PP is often preferred where the fabric is in contact with leachate or alkaline water, because polypropylene is generally resistant across a wide pH range while polyester can weaken in strongly alkaline conditions. The project engineer decides from the site chemistry; we make both.',
+        a: 'PP is often preferred where the fabric is in contact with leachate or alkaline water, because polypropylene is generally resistant across a wide pH range while polyester can weaken in strongly alkaline conditions. The project engineer decides from the site chemistry; we supply both.',
       },
       {
         q: 'Where is geotextile used in mining?',
@@ -2365,7 +2365,7 @@ export const guides = [
       },
       {
         q: 'Do you supply geomembrane or GCL for landfills?',
-        a: 'No. We make needle punched and thermal bonded nonwoven geotextile. Geomembrane, geosynthetic clay liner, woven geotextile and geogrid come from other suppliers, and we quote only our part of the build-up.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven geotextile. Geomembrane, geosynthetic clay liner, woven geotextile and geogrid come from other suppliers, and we quote only our part of the build-up.',
       },
     ],
     relatedProducts: [
@@ -2423,7 +2423,7 @@ export const guides = [
           'Send the drawing or part description, the target GSM and thickness, and your process (moulded, laminated, die-cut or stitched)',
           'Trial the sample in your own press and against your own acoustic, thermal and flammability tests',
           'Adjust GSM, thickness, density or fibre mix after the trial; the felt is made to order, so it can change',
-          'Agree the roll width and length that suit your cutting layout; we produce up to 5.0–5.2 m wide and can slit narrower',
+          'Agree the roll width and length that suit your cutting layout; we supply up to 5.0–5.2 m wide and can slit narrower',
         ],
         p: [
           'If your programme needs particular documentation from a supplier, ask at the start, so the answer comes before the trials rather than after them.',
@@ -2433,7 +2433,7 @@ export const guides = [
         h: 'Where our range fits',
         p: [
           'General interior felt is on the [automotive needle punched felt](/products/automotive/automotive-needle-punched-felt) page; heat and sound together on [acoustic and thermal insulation felt](/products/automotive/acoustic-thermal-insulation-felt); and noise-first parts on [NVH and sound insulation fabric](/products/automotive/nvh-sound-insulation-fabric). If you are new to NVH, start with our [automotive NVH felt guide](/guides/automotive-nvh-felt-guide), which explains how felt absorbs sound and heat.',
-          'We supply the felt. We do not mould or assemble finished parts, and we do not make the face fabrics, foams or films that are laminated to it.',
+          'We supply the felt. We do not mould or assemble finished parts, and we do not supply the face fabrics, foams or films that are laminated to it.',
         ],
       },
       {
@@ -2608,7 +2608,7 @@ export const guides = [
     readMins: 5,
     published: '2026-10-25',
     intro:
-      'Buyers of geotextile ask the same practical questions before they order: how heavy is one roll, how much ground does a tonne cover, and how many rolls will a container take? All three come from one formula. This guide shows it, works through examples for the wide rolls we make, and explains what the answer does and does not tell you.',
+      'Buyers of geotextile ask the same practical questions before they order: how heavy is one roll, how much ground does a tonne cover, and how many rolls will a container take? All three come from one formula. This guide shows it, works through examples for the wide rolls we supply, and explains what the answer does and does not tell you.',
     sections: [
       {
         h: 'Roll calculator',
@@ -2798,7 +2798,7 @@ export const guides = [
           'Roll width and length, so overlaps and waste fit the wall',
         ],
         p: [
-          'On public works, the technical specification decides the grade and test values; confirm the current edition with your project engineer and send us the figures it asks for. Needle punched geotextile is made to order across 100–1200 GSM in rolls 5.0–5.2 m wide, and samples are available on request. Our [drainage and erosion control geotextile](/products/geotextile/drainage-soil-erosion-control-geotextile) is made for this role; send the requirement through the [enquiry form](/contact#enquiry). For the grades we make and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
+          'On public works, the technical specification decides the grade and test values; confirm the current edition with your project engineer and send us the figures it asks for. Needle punched geotextile is made to order across 100–1200 GSM in rolls 5.0–5.2 m wide, and samples are available on request. Our [drainage and erosion control geotextile](/products/geotextile/drainage-soil-erosion-control-geotextile) is made for this role; send the requirement through the [enquiry form](/contact#enquiry). For the grades we supply and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -3058,7 +3058,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We supply the felt in rolls, slit to the width you need, in polyester, PP or blends, from 100 to 1200 GSM, with thickness and colour set per order. We do not make bags, cut components, or the fabrics, foams and boards used alongside the felt.',
+          'We supply the felt in rolls, slit to the width you need, in polyester, PP or blends, from 100 to 1200 GSM, with thickness and colour set per order. We do not supply bags, cut components, or the fabrics, foams and boards used alongside the felt.',
         ],
       },
       {
@@ -3160,7 +3160,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We supply protective felt in rolls, slit to width, from 100 to 1200 GSM, with thickness and colour set per order. We do not make boxes, crates, foam inserts or finished packaging; packers and converters build those with our felt. Details are on the [packaging and protective felt](/products/industrial/packaging-protective-felt) product page.',
+          'We supply protective felt in rolls, slit to width, from 100 to 1200 GSM, with thickness and colour set per order. We do not supply boxes, crates, foam inserts or finished packaging; packers and converters build those with our felt. Details are on the [packaging and protective felt](/products/industrial/packaging-protective-felt) product page.',
         ],
       },
       {
@@ -3192,7 +3192,7 @@ export const guides = [
       },
       {
         q: 'What GSM felt should I use for packaging?',
-        a: 'A light felt is often enough to stop scuffs between flat sheets; heavier felt gives more cushioning for heavier parts. Test a sample against your own product. We produce from 100 to 1200 GSM.',
+        a: 'A light felt is often enough to stop scuffs between flat sheets; heavier felt gives more cushioning for heavier parts. Test a sample against your own product. We supply from 100 to 1200 GSM.',
       },
       {
         q: 'Do you make finished packaging?',
@@ -3325,7 +3325,7 @@ export const guides = [
           ],
         },
         p: [
-          'We make the first and the filter part of the second. Basal reinforcement is a structural design using high-strength woven fabric or geogrid, which we do not make. A bill of quantities that keeps these apart avoids a separation fabric being asked to hold up a bank.',
+          'We supply the first and the filter part of the second. Basal reinforcement is a structural design using high-strength woven fabric or geogrid, which we do not supply. A bill of quantities that keeps these apart avoids a separation fabric being asked to hold up a bank.',
         ],
       },
       {
@@ -3357,7 +3357,7 @@ export const guides = [
           'Whether the fabric also filters, and against which soil',
         ],
         p: [
-          'Mass per unit area, puncture strength, opening size and permeability follow from these, so the design sets them. Where your specification cites a standard or code of practice, confirm the current edition with your engineer and send us the clauses that apply to the fabric. We produce to the specification rather than setting design values ourselves.',
+          'Mass per unit area, puncture strength, opening size and permeability follow from these, so the design sets them. Where your specification cites a standard or code of practice, confirm the current edition with your engineer and send us the clauses that apply to the fabric. We supply to the specification rather than setting design values ourselves.',
         ],
       },
       {
@@ -3369,7 +3369,7 @@ export const guides = [
           'Roll width suited to the embankment width, total area, and delivery location',
         ],
         p: [
-          'Send it through the [enquiry form](/contact#enquiry); samples are available on request. For roll quantities from an area, see [geotextile roll weight and coverage](/guides/geotextile-roll-weight-and-coverage). What we make, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'Send it through the [enquiry form](/contact#enquiry); samples are available on request. For roll quantities from an area, see [geotextile roll weight and coverage](/guides/geotextile-roll-weight-and-coverage). What we supply, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -3388,11 +3388,11 @@ export const guides = [
       },
       {
         q: 'What GSM geotextile is used for embankments?',
-        a: 'It depends on the soil, the fill, the stone size and the plant working on it, so the design decides. We produce from 100 to 1200 GSM to the specification you send.',
+        a: 'It depends on the soil, the fill, the stone size and the plant working on it, so the design decides. We supply from 100 to 1200 GSM to the specification you send.',
       },
       {
         q: 'Do you supply geogrid or high-strength woven geotextile?',
-        a: 'No. We make needle punched and thermal bonded nonwoven geotextile. Reinforcement materials come from other suppliers, and we quote only our part.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven geotextile. Reinforcement materials come from other suppliers, and we quote only our part.',
       },
     ],
     relatedProducts: [
@@ -3482,7 +3482,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We make needle punched and thermal bonded nonwoven fabric, which is what goes in the protection and filter layers. We do not supply waterproofing membranes or coatings, root barriers, drainage boards or cells, soil or planters, and we do not make woven geotextile, geogrid or geomembrane. For those you will buy from the relevant supplier. We also do not offer installation. Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched and thermal bonded nonwoven fabric, which is what goes in the protection and filter layers. We do not supply waterproofing membranes or coatings, root barriers, drainage boards or cells, soil or planters, and we do not supply woven geotextile, geogrid or geomembrane. For those you will buy from the relevant supplier. We also do not offer installation. Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -3509,7 +3509,7 @@ export const guides = [
       },
       {
         q: 'Do you supply drainage boards or waterproofing for terrace gardens?',
-        a: 'No. We make needle punched and thermal bonded nonwoven fabric only.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven fabric only.',
       },
     ],
     relatedProducts: [
@@ -3586,7 +3586,7 @@ export const guides = [
       {
         h: 'Ordering to suit the site',
         p: [
-          'Tell us the roll width and length that suit your crew and your layout; we produce rolls up to 5.0–5.2 m wide and can slit narrower. Send the application, GSM and quantity through the [enquiry form](/contact#enquiry); samples are available on request. Range, ordering and samples are on our [geotextile manufacturer and supplier page](/non-woven-geotextile-manufacturer-india).',
+          'Tell us the roll width and length that suit your crew and your layout; we supply rolls up to 5.0–5.2 m wide and can slit narrower. Send the application, GSM and quantity through the [enquiry form](/contact#enquiry); samples are available on request. Range, ordering and samples are on our [geotextile manufacturer and supplier page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -3698,7 +3698,7 @@ export const guides = [
       {
         h: 'What we do not supply',
         p: [
-          'We make needle punched and thermal bonded nonwovens. We do not make woven geotextile, geogrid or geocell, which are the products usually specified for stabilising a soft subgrade. If your drawing asks for one of those, we are not the right supplier for that item. The [woven vs nonwoven comparison](/guides/woven-vs-nonwoven-geotextile) explains how to tell which one a job needs. For the grades we make and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched and thermal bonded nonwovens. We do not supply woven geotextile, geogrid or geocell, which are the products usually specified for stabilising a soft subgrade. If your drawing asks for one of those, we are not the right supplier for that item. The [woven vs nonwoven comparison](/guides/woven-vs-nonwoven-geotextile) explains how to tell which one a job needs. For the grades we supply and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -3725,7 +3725,7 @@ export const guides = [
       },
       {
         q: 'Do you supply woven geotextile or geogrid for paver bases?',
-        a: 'No. We make needle punched and thermal bonded nonwoven fabric only.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven fabric only.',
       },
     ],
     relatedProducts: [
@@ -3822,7 +3822,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We make needle punched and thermal bonded nonwoven fabric, which is what lines the trenches and separates the base. We do not make drain pipes, geocomposite drains, woven separation fabric, geogrid, geomembrane, artificial turf, infill, shock pads or the sand and gravel layers, and we do not install. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. What we make, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched and thermal bonded nonwoven fabric, which is what lines the trenches and separates the base. We do not supply drain pipes, geocomposite drains, woven separation fabric, geogrid, geomembrane, artificial turf, infill, shock pads or the sand and gravel layers, and we do not install. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. What we supply, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -3849,7 +3849,7 @@ export const guides = [
       },
       {
         q: 'Do you supply drain pipes, turf or shock pads?',
-        a: 'No. We make needle punched and thermal bonded nonwoven fabric only.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven fabric only.',
       },
     ],
     relatedProducts: [
@@ -3933,7 +3933,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We make needle punched and thermal bonded nonwoven fabric, which is what goes behind the membrane. We do not make waterproofing membranes, geomembrane, drainage composites, woven geotextile or geogrid, and we do not install. The [geotextile vs geomembrane guide](/guides/geotextile-vs-geomembrane) explains how the two differ. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched and thermal bonded nonwoven fabric, which is what goes behind the membrane. We do not supply waterproofing membranes, geomembrane, drainage composites, woven geotextile or geogrid, and we do not install. The [geotextile vs geomembrane guide](/guides/geotextile-vs-geomembrane) explains how the two differ. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -3952,7 +3952,7 @@ export const guides = [
       },
       {
         q: 'Do you supply the waterproofing membrane?',
-        a: 'No. We make needle punched and thermal bonded nonwoven fabric only, not membrane, geomembrane or drainage composites.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven fabric only, not membrane, geomembrane or drainage composites.',
       },
       {
         q: 'Do you give a fire rating for tunnel use?',
@@ -4032,9 +4032,9 @@ export const guides = [
         ],
       },
       {
-        h: 'What we make',
+        h: 'What we supply',
         p: [
-          'We make needle punched and thermal bonded nonwovens, from carded webs, in polyester, PP and blends, from 100 to 1200 GSM and up to 5.0–5.2 m wide. We do not run airlay lines and do not make airlaid pulp products. If your product needs a property you associate with airlay, send the target values and a sample, and we will tell you plainly whether our route can match it.',
+          'We supply needle punched and thermal bonded nonwovens, from carded webs, in polyester, PP and blends, from 100 to 1200 GSM and up to 5.0–5.2 m wide. We do not run airlay lines and do not make airlaid pulp products. If your product needs a property you associate with airlay, send the target values and a sample, and we will tell you plainly whether our route can match it.',
           'Send it through the [enquiry form](/contact#enquiry). For the different nonwoven processes made in India, see [nonwoven manufacturers in India](/guides/nonwoven-manufacturers-in-india).',
         ],
       },
@@ -4054,7 +4054,7 @@ export const guides = [
       },
       {
         q: 'Do you make airlay nonwovens?',
-        a: 'No. We make needle punched and thermal bonded nonwovens from carded webs. Send your target properties and a sample, and we will say plainly whether our route can match them.',
+        a: 'No. We supply needle punched and thermal bonded nonwovens from carded webs. Send your target properties and a sample, and we will say plainly whether our route can match them.',
       },
     ],
     relatedProducts: [
@@ -4150,7 +4150,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We make needle punched and thermal bonded nonwoven fabric. We do not make geogrid, geocell, woven geotextile, erosion-control mats, jute or coir netting, or gabion mesh. Those are the products usually specified for reinforcing a slope or for open-surface erosion control, and if your drawing asks for them you will buy them elsewhere. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. Range, ordering and samples are on our [geotextile manufacturer and supplier page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched and thermal bonded nonwoven fabric. We do not supply geogrid, geocell, woven geotextile, erosion-control mats, jute or coir netting, or gabion mesh. Those are the products usually specified for reinforcing a slope or for open-surface erosion control, and if your drawing asks for them you will buy them elsewhere. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. Range, ordering and samples are on our [geotextile manufacturer and supplier page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -4177,7 +4177,7 @@ export const guides = [
       },
       {
         q: 'Do you supply geogrid, geocell or erosion-control mats?',
-        a: 'No. We make needle punched and thermal bonded nonwoven fabric only.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven fabric only.',
       },
     ],
     relatedProducts: [
@@ -4199,7 +4199,7 @@ export const guides = [
     readMins: 6,
     published: '2026-10-28',
     intro:
-      'Woven and nonwoven geotextiles are both permeable fabrics laid in the ground, and tenders sometimes treat them as interchangeable. They are not. A woven geotextile is built for tensile strength; a nonwoven is built for water flow, filtration and cushioning. This guide explains the difference and how to match each to the job. We make nonwoven geotextile only, and say plainly below where a woven fabric is the better choice.',
+      'Woven and nonwoven geotextiles are both permeable fabrics laid in the ground, and tenders sometimes treat them as interchangeable. They are not. A woven geotextile is built for tensile strength; a nonwoven is built for water flow, filtration and cushioning. This guide explains the difference and how to match each to the job. We supply nonwoven geotextile only, and say plainly below where a woven fabric is the better choice.',
     keyPoints: [
       'Woven geotextile is thin and strong in tension; nonwoven (needle punched) is thick and felt-like and lets water pass through and along it.',
       'Use nonwoven for drainage, filtration, liner protection and separation on wet ground; use woven or geogrid for reinforcement over very soft ground.',
@@ -4271,8 +4271,8 @@ export const guides = [
       {
         h: 'What we supply',
         p: [
-          'We make needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, with a standard roll length of 50 m and other lengths on request. We do not make woven geotextile. If your design calls for a woven, we will say so rather than offer a nonwoven in its place.',
-          'See [PP geotextile fabric for civil works](/products/geotextile/pp-geotextile-fabric-for-civil-works) and [drainage and erosion control geotextile](/products/geotextile/drainage-soil-erosion-control-geotextile), or send your specification through the [enquiry form](/contact#enquiry). Samples are free. For the grades we make and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, with a standard roll length of 50 m and other lengths on request. We do not supply woven geotextile. If your design calls for a woven, we will say so rather than offer a nonwoven in its place.',
+          'See [PP geotextile fabric for civil works](/products/geotextile/pp-geotextile-fabric-for-civil-works) and [drainage and erosion control geotextile](/products/geotextile/drainage-soil-erosion-control-geotextile), or send your specification through the [enquiry form](/contact#enquiry). Samples are free. For the grades we supply and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -4295,7 +4295,7 @@ export const guides = [
       },
       {
         q: 'Do you make woven geotextile?',
-        a: 'No. We make needle punched nonwoven geotextile only. If your design needs a woven fabric, we will tell you so.',
+        a: 'No. We supply needle punched nonwoven geotextile only. If your design needs a woven fabric, we will tell you so.',
       },
     ],
     relatedProducts: [
@@ -4385,7 +4385,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We make needle punched and thermal bonded nonwoven fabric, which is what goes behind and under the stone. We do not make gabion wire mesh or baskets, woven geotextile, geogrid or geomembrane. If your drawing needs one of those, you will buy it elsewhere. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. What we make, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched and thermal bonded nonwoven fabric, which is what goes behind and under the stone. We do not supply gabion wire mesh or baskets, woven geotextile, geogrid or geomembrane. If your drawing needs one of those, you will buy it elsewhere. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. What we supply, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -4412,7 +4412,7 @@ export const guides = [
       },
       {
         q: 'Do you supply gabion baskets or wire mesh?',
-        a: 'No. We make needle punched and thermal bonded nonwoven fabric only, not gabion mesh, woven geotextile, geogrid or geomembrane.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven fabric only, not gabion mesh, woven geotextile, geogrid or geomembrane.',
       },
     ],
     relatedProducts: [
@@ -4461,7 +4461,7 @@ export const guides = [
       {
         h: 'What it does not do',
         p: [
-          'A nonwoven separates and filters. It does not make soft ground strong. On very soft ground, designs often call for a thicker stone layer, soil treatment, or a different product, such as a woven geotextile or geogrid, that is specified for stabilising a weak subgrade. We make none of those. If your road design needs reinforcement, say so to the engineer, and use a nonwoven only where the drawing asks for separation or filtration. The [woven vs nonwoven guide](/guides/woven-vs-nonwoven-geotextile) explains how the two differ.',
+          'A nonwoven separates and filters. It does not make soft ground strong. On very soft ground, designs often call for a thicker stone layer, soil treatment, or a different product, such as a woven geotextile or geogrid, that is specified for stabilising a weak subgrade. We supply none of those. If your road design needs reinforcement, say so to the engineer, and use a nonwoven only where the drawing asks for separation or filtration. The [woven vs nonwoven guide](/guides/woven-vs-nonwoven-geotextile) explains how the two differ.',
         ],
       },
       {
@@ -4506,7 +4506,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We make needle punched and thermal bonded nonwoven fabric, which is what goes under the road and around the trenches. We do not make woven geotextile, geogrid, geocell, geomembrane or drainage pipe, and we do not install. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched and thermal bonded nonwoven fabric, which is what goes under the road and around the trenches. We do not supply woven geotextile, geogrid, geocell, geomembrane or drainage pipe, and we do not install. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -4525,7 +4525,7 @@ export const guides = [
       },
       {
         q: 'Is a nonwoven enough for very soft ground?',
-        a: 'Not always. Very soft ground may need a thicker stone layer, soil treatment or a different product such as woven geotextile or geogrid, which we do not make. The engineer decides.',
+        a: 'Not always. Very soft ground may need a thicker stone layer, soil treatment or a different product such as woven geotextile or geogrid, which we do not supply. The engineer decides.',
       },
       {
         q: 'Which GSM should be used for a solar plant road?',
@@ -4533,7 +4533,7 @@ export const guides = [
       },
       {
         q: 'Do you supply geogrid or woven geotextile for solar roads?',
-        a: 'No. We make needle punched and thermal bonded nonwoven fabric only.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven fabric only.',
       },
     ],
     relatedProducts: [
@@ -4647,7 +4647,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We make needle punched and thermal bonded nonwoven fabric, which is what protects and separates in the trench. We do not make pipes, ducts, pipe coatings or wrapping tape, warning tape, drainage composites, woven geotextile or geogrid, and we do not install. See the [pipeline and cable protection geotextile](/products/geotextile/pipeline-cable-protection-geotextile) page for the range. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. Range, ordering and samples are on our [geotextile manufacturer and supplier page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched and thermal bonded nonwoven fabric, which is what protects and separates in the trench. We do not supply pipes, ducts, pipe coatings or wrapping tape, warning tape, drainage composites, woven geotextile or geogrid, and we do not install. See the [pipeline and cable protection geotextile](/products/geotextile/pipeline-cable-protection-geotextile) page for the range. Send the application, the weight and the quantity through the [enquiry form](/contact#enquiry). Samples are free, to any location. Range, ordering and samples are on our [geotextile manufacturer and supplier page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -4674,7 +4674,7 @@ export const guides = [
       },
       {
         q: 'Do you supply pipe coating or wrapping tape?',
-        a: 'No. We make needle punched and thermal bonded nonwoven fabric only, not coatings, tapes, pipes or ducts.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven fabric only, not coatings, tapes, pipes or ducts.',
       },
     ],
     relatedProducts: [
@@ -4748,7 +4748,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched felt in rolls, from 100 to 1200 GSM, produced at 5.0–5.2 m width and slit narrower for your line, with a 50 m standard roll length and colour made to order. We do not make tapes, corrugated plastic sheets or hardboard, and we do not sell small retail packs; contractors, distributors and converters cut and pack our felt for site use. If you need a film or anti-slip backing, say so in the enquiry and we will tell you what can be done for your order.',
+          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched felt in rolls, from 100 to 1200 GSM, produced at 5.0–5.2 m width and slit narrower for your line, with a 50 m standard roll length and colour made to order. We do not supply tapes, corrugated plastic sheets or hardboard, and we do not sell small retail packs; contractors, distributors and converters cut and pack our felt for site use. If you need a film or anti-slip backing, say so in the enquiry and we will tell you what can be done for your order.',
         ],
       },
       {
@@ -4780,7 +4780,7 @@ export const guides = [
       },
       {
         q: 'What GSM should floor protection felt be?',
-        a: 'It depends on the work: lighter for dust and foot traffic, heavier where tools drop and trolleys roll. Compare a few weights on your own site and confirm against a sample. We produce from 100 to 1200 GSM.',
+        a: 'It depends on the work: lighter for dust and foot traffic, heavier where tools drop and trolleys roll. Compare a few weights on your own site and confirm against a sample. We supply from 100 to 1200 GSM.',
       },
       {
         q: 'Do you supply floor protection felt in small rolls?',
@@ -4855,9 +4855,9 @@ export const guides = [
         ],
       },
       {
-        h: 'What we make',
+        h: 'What we supply',
         p: [
-          'We make needle punched filter felt in PP and polyester as roll stock, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not stitch finished filter bags, and we do not make high-temperature fibres such as aramid, PPS or PTFE. Samples are free to any location, so your bag maker can test the felt before you order. For hot gas and plant-by-plant choices, see the [dust collector filter bag felt guide](/guides/dust-collector-filter-bag-felt) and the [bag filter felt guide for cement, steel and power](/guides/bag-filter-felt-cement-steel-power-india).',
+          'We supply needle punched filter felt in PP and polyester as roll stock, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not stitch finished filter bags, and we do not supply high-temperature fibres such as aramid, PPS or PTFE. Samples are free to any location, so your bag maker can test the felt before you order. For hot gas and plant-by-plant choices, see the [dust collector filter bag felt guide](/guides/dust-collector-filter-bag-felt) and the [bag filter felt guide for cement, steel and power](/guides/bag-filter-felt-cement-steel-power-india).',
         ],
       },
     ],
@@ -4964,9 +4964,9 @@ export const guides = [
         ],
       },
       {
-        h: 'What we make',
+        h: 'What we supply',
         p: [
-          'We make needle punched and thermal bonded non woven felt and geotextile in polyester, PP, viscose and custom blends, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not make spunbond, spunlace, meltblown or woven fabric. Samples are free to any location.',
+          'We supply needle punched and thermal bonded non woven felt and geotextile in polyester, PP, viscose and custom blends, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not supply spunbond, spunlace, meltblown or woven fabric. Samples are free to any location.',
         ],
       },
     ],
@@ -5078,9 +5078,9 @@ export const guides = [
         ],
       },
       {
-        h: 'What we make',
+        h: 'What we supply',
         p: [
-          'We make needle punched and thermal bonded felt in polyester, PP, viscose and custom blends, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not make wool felt. Samples are free to any location, so you can compare a polyester felt against your current material before you decide.',
+          'We supply needle punched and thermal bonded felt in polyester, PP, viscose and custom blends, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not supply wool felt. Samples are free to any location, so you can compare a polyester felt against your current material before you decide.',
         ],
       },
     ],
@@ -5293,9 +5293,9 @@ export const guides = [
         ],
       },
       {
-        h: 'What we make',
+        h: 'What we supply',
         p: [
-          'We make needle punched nonwoven geotextile in PP and polyester, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not make woven or spunbond weed mats. For paths, driveways, drains and terrace gardens, the [GSM weights guide](/guides/non-woven-geotextile-gsm-weights) helps pick a weight, and samples are free to any location so you can check the fabric before you order. For the grades we make and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched nonwoven geotextile in PP and polyester, from 100 to 1200 GSM, in 5.0–5.2 m wide rolls of 50 m. We do not supply woven or spunbond weed mats. For paths, driveways, drains and terrace gardens, the [GSM weights guide](/guides/non-woven-geotextile-gsm-weights) helps pick a weight, and samples are free to any location so you can check the fabric before you order. For the grades we supply and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -5340,7 +5340,7 @@ export const guides = [
     readMins: 6,
     published: '2026-12-16',
     intro:
-      'Geotextile and geogrid are both called geosynthetics, are both laid under roads and walls, and are often named in the same tender. They do different jobs. A nonwoven geotextile is a fabric that separates layers, filters water and protects. A geogrid is an open grid that locks into stone and soil and reinforces them. Choosing one for the other’s job is a common and expensive mistake. This page sets out the difference and when a design uses both. We make nonwoven geotextile only, not geogrid, so we say plainly where our fabric fits and where it does not.',
+      'Geotextile and geogrid are both called geosynthetics, are both laid under roads and walls, and are often named in the same tender. They do different jobs. A nonwoven geotextile is a fabric that separates layers, filters water and protects. A geogrid is an open grid that locks into stone and soil and reinforces them. Choosing one for the other’s job is a common and expensive mistake. This page sets out the difference and when a design uses both. We supply nonwoven geotextile only, not geogrid, so we say plainly where our fabric fits and where it does not.',
     sections: [
       {
         h: 'Side by side',
@@ -5400,7 +5400,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'We make needle punched and thermal bonded nonwoven geotextile in PP and polyester, 100 to 1200 GSM. We do not make geogrid, geocell, woven geotextile or geomembrane. If your drawing needs a geogrid, you will buy it elsewhere; if it also needs a nonwoven separator or filter, that layer is what we supply. The [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide) lists the other geosynthetics and what each does. If your project follows a standard or agency specification, confirm the current edition with your engineer. Send the GSM, area and site through the [enquiry form](/contact#enquiry). Samples are free, to any location. What we make, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched and thermal bonded nonwoven geotextile in PP and polyester, 100 to 1200 GSM. We do not supply geogrid, geocell, woven geotextile or geomembrane. If your drawing needs a geogrid, you will buy it elsewhere; if it also needs a nonwoven separator or filter, that layer is what we supply. The [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide) lists the other geosynthetics and what each does. If your project follows a standard or agency specification, confirm the current edition with your engineer. Send the GSM, area and site through the [enquiry form](/contact#enquiry). Samples are free, to any location. What we supply, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -5423,7 +5423,7 @@ export const guides = [
       },
       {
         q: 'Do you supply geogrid?',
-        a: 'No. We make needle punched and thermal bonded nonwoven geotextile only. If your design needs both, the nonwoven layer is what we supply.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven geotextile only. If your design needs both, the nonwoven layer is what we supply.',
       },
       {
         q: 'Are samples free?',
@@ -5505,7 +5505,7 @@ export const guides = [
         h: 'What we supply, and what we do not',
         p: [
           'Our separator fabric is needle punched nonwoven geotextile in polyester or PP (virgin or recycled), anywhere from 100 to 1200 GSM. It is made at the Phagi, Jaipur plant of our manufacturing partner, Miracle Nonwoven Industries, and exported by Kiran Nonwovens. On a floor or yard measured in thousands of square metres, the 5.0–5.2 m roll width cuts the number of overlaps; the standard roll is 50 m, and rolls can be slit narrower for edges and bays.',
-          'We do not make geogrid, geocell, woven geotextile, the polythene sheet laid under a slab, or drainage composites, and we do not install. If your design calls for one of those, the nonwoven separator layer is the part we supply. Range and ordering are on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'We do not supply geogrid, geocell, woven geotextile, the polythene sheet laid under a slab, or drainage composites, and we do not install. If your design calls for one of those, the nonwoven separator layer is the part we supply. Range and ordering are on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
       {
@@ -5532,11 +5532,11 @@ export const guides = [
       },
       {
         q: 'What GSM geotextile is used under an industrial yard?',
-        a: 'The specification and the ground decide it, from the subgrade, the base stone and the construction plant. Confirm the grade and its test values against a sample. We produce from 100 to 1200 GSM.',
+        a: 'The specification and the ground decide it, from the subgrade, the base stone and the construction plant. Confirm the grade and its test values against a sample. We supply from 100 to 1200 GSM.',
       },
       {
         q: 'Do you supply geocell or geogrid for yards?',
-        a: 'No. We make needle punched and thermal bonded nonwoven geotextile only. If your design uses geocell or geogrid with a nonwoven separator under it, the separator is what we supply.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven geotextile only. If your design uses geocell or geogrid with a nonwoven separator under it, the separator is what we supply.',
       },
       {
         q: 'What roll width suits a large warehouse floor?',
@@ -5598,7 +5598,7 @@ export const guides = [
       {
         h: 'Specifications and test values',
         p: [
-          'Airport works follow the specification issued for the project, which names the tests and minimum values for the geotextile. Confirm the current edition of any standard it refers to with your engineer. Test values on a project come from an independent laboratory, not from us, so send the specification with the enquiry and we will say whether the material we make suits it, then confirm the values against a sample before bulk.',
+          'Airport works follow the specification issued for the project, which names the tests and minimum values for the geotextile. Confirm the current edition of any standard it refers to with your engineer. Test values on a project come from an independent laboratory, not from us, so send the specification with the enquiry and we will say whether the material we supply suits it, then confirm the values against a sample before bulk.',
         ],
       },
       {
@@ -5616,7 +5616,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide and 50 m long as standard, slit narrower if the layout needs it. We do not make geogrid, woven geotextile, geomembrane or drainage composites, and we do not install. Range and ordering are on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide and 50 m long as standard, slit narrower if the layout needs it. We do not supply geogrid, woven geotextile, geomembrane or drainage composites, and we do not install. Range and ordering are on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
       {
@@ -5643,7 +5643,7 @@ export const guides = [
       },
       {
         q: 'What GSM geotextile is used under an airport pavement?',
-        a: 'The project specification and the pavement design decide it, from the subgrade, the aggregate and the construction loads. Confirm the grade and its test values against a sample. We produce from 100 to 1200 GSM.',
+        a: 'The project specification and the pavement design decide it, from the subgrade, the aggregate and the construction loads. Confirm the grade and its test values against a sample. We supply from 100 to 1200 GSM.',
       },
       {
         q: 'Do you supply paving fabric for asphalt overlays on runways?',
@@ -5726,7 +5726,7 @@ export const guides = [
       {
         h: 'What we supply, and what we do not',
         p: [
-          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide and 50 m long as standard. We do not make woven geotextile, geomembrane, drainage composites or drain pipe, and we do not install. Send the application, the soil and any test values your specification names through the [enquiry form](/contact#enquiry); samples are free, to any location. Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide and 50 m long as standard. We do not supply woven geotextile, geomembrane, drainage composites or drain pipe, and we do not install. Send the application, the soil and any test values your specification names through the [enquiry form](/contact#enquiry); samples are free, to any location. Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -5822,10 +5822,10 @@ export const guides = [
         ],
       },
       {
-        h: 'What we make',
+        h: 'What we supply',
         p: [
-          'We make needle punched and thermal bonded nonwoven geotextile in PP and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, so every weight on this page is inside our range. We do not make woven geotextile, geogrid or geomembrane. For what decides the rate at each weight, see [non woven geotextile price in India](/guides/non-woven-geotextile-price-india). Send the GSM, fibre, area and site through the [enquiry form](/contact#enquiry). Samples are free, to any location.',
-          'Our [non woven geotextile manufacturer in India](/non-woven-geotextile-manufacturer-india) page sets out what we make for civil works.',
+          'We supply needle punched and thermal bonded nonwoven geotextile in PP and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, so every weight on this page is inside our range. We do not supply woven geotextile, geogrid or geomembrane. For what decides the rate at each weight, see [non woven geotextile price in India](/guides/non-woven-geotextile-price-india). Send the GSM, fibre, area and site through the [enquiry form](/contact#enquiry). Samples are free, to any location.',
+          'Our [non woven geotextile manufacturer in India](/non-woven-geotextile-manufacturer-india) page sets out what we supply for civil works.',
         ],
       },
     ],
@@ -5940,7 +5940,7 @@ export const guides = [
       {
         h: 'Why we do not publish a rate list',
         p: [
-          'Our geotextile is made to order in PP and polyester, so one list rate would not mean anything: it depends on the GSM, fibre, tests, roll size and where it is delivered. We quote after we read the specification. We make needle punched and thermal bonded nonwoven geotextile only, not woven geotextile, geogrid or geomembrane, so a rate from us covers the nonwoven layer and nothing else.',
+          'Our geotextile is made to order in PP and polyester, so one list rate would not mean anything: it depends on the GSM, fibre, tests, roll size and where it is delivered. We quote after we read the specification. We supply needle punched and thermal bonded nonwoven geotextile only, not woven geotextile, geogrid or geomembrane, so a rate from us covers the nonwoven layer and nothing else.',
         ],
       },
     ],
@@ -6150,7 +6150,7 @@ export const guides = [
         h: 'Step 2: Find out who actually makes the material',
         p: [
           'Ask every supplier the same three questions: who makes the material, whether it is made to your specification or sold from stock, and which products they do not make. The answers sort traders from makers quickly, and tell you whether the supplier can hold a specification from one order to the next.',
-          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We make needle punched and thermal bonded nonwovens only, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide. The [guide to nonwoven manufacturers in India](/guides/nonwoven-manufacturers-in-india) explains what else to check.',
+          'Kiran Nonwovens exports material made at the plant of its manufacturing partner, Miracle Nonwoven Industries, in Phagi, Jaipur. We supply needle punched and thermal bonded nonwovens only, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide. The [guide to nonwoven manufacturers in India](/guides/nonwoven-manufacturers-in-india) explains what else to check.',
         ],
       },
       {
@@ -6306,7 +6306,7 @@ export const guides = [
       {
         h: 'What we do, and what we do not',
         p: [
-          'We make and supply the material, and we coordinate dispatch to your port. We are not a freight forwarder, a customs broker or an insurer, and we do not give customs or tax advice for your country. Duty, import clearance and any local compliance are yours, whatever the term says about carriage.',
+          'We supply and supply the material, and we coordinate dispatch to your port. We are not a freight forwarder, a customs broker or an insurer, and we do not give customs or tax advice for your country. Duty, import clearance and any local compliance are yours, whatever the term says about carriage.',
           'Tell us the term you want with the enquiry. Quoting EXW against a competitor’s CIF and calling it cheaper would be a false comparison, so we will quote on the basis you name.',
         ],
       },
@@ -6704,7 +6704,7 @@ export const guides = [
         h: 'Permeability: through the fabric and along it',
         p: [
           'Water flow through the fabric (normal to the plane) is reported in two common ways. ASTM D4491 gives permittivity, in units of s⁻¹: the flow of water per second through a unit area of fabric under a unit head of water (in effect, permeability divided by thickness, so fabrics of different thickness can be compared). ISO 11058 gives the velocity index, often written VH50, the flow velocity in mm/s (or l/m²/s) at a 50 mm head difference. Again, the two are not interchangeable.',
-          'Water flow along the fabric (in the plane) is transmissivity or in-plane flow capacity (ISO 12958, ASTM D4716). It is measured under a normal pressure, because flow along a felt drops as it is squeezed. It matters where the geotextile itself acts as a thin drain, for example behind a [retaining wall](/guides/geotextile-retaining-wall-drainage-india). For heavy drainage duty a geocomposite drain is often used instead, and we do not make those.',
+          'Water flow along the fabric (in the plane) is transmissivity or in-plane flow capacity (ISO 12958, ASTM D4716). It is measured under a normal pressure, because flow along a felt drops as it is squeezed. It matters where the geotextile itself acts as a thin drain, for example behind a [retaining wall](/guides/geotextile-retaining-wall-drainage-india). For heavy drainage duty a geocomposite drain is often used instead, and we do not supply those.',
           'Permeability is usually set as "at least" the flow the soil can deliver, with a margin, so the fabric never becomes the bottleneck. The [drainage and erosion control guide](/guides/geotextile-for-drainage-and-erosion-control) explains that balance.',
         ],
       },
@@ -6745,7 +6745,7 @@ export const guides = [
       {
         h: 'What we supply',
         p: [
-          'We make needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, with a standard roll length of 50 m and other lengths on request, at our partner plant, Miracle Nonwoven Industries, Phagi, Jaipur. We do not publish one set of test values for every grade, because the values depend on the fibre and the grade built for your job. Send your specification through the [enquiry form](/contact#enquiry), or see [PP geotextile fabric for civil works](/products/geotextile/pp-geotextile-fabric-for-civil-works). Samples are free, so you can have them tested at a lab of your choice before bulk. For the grades we make and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, with a standard roll length of 50 m and other lengths on request, at our partner plant, Miracle Nonwoven Industries, Phagi, Jaipur. We do not publish one set of test values for every grade, because the values depend on the fibre and the grade built for your job. Send your specification through the [enquiry form](/contact#enquiry), or see [PP geotextile fabric for civil works](/products/geotextile/pp-geotextile-fabric-for-civil-works). Samples are free, so you can have them tested at a lab of your choice before bulk. For the grades we supply and how an order works, see our [geotextile fabric supplier page for India](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -6795,7 +6795,7 @@ export const guides = [
     readMins: 7,
     published: '2026-11-06',
     intro:
-      'Geotextile and geomembrane are both rolls of synthetic material laid in the ground, often on the same site and sometimes in the same order, so they are easy to mix up. They do opposite jobs. A geotextile is a fabric that lets water pass while it separates, filters, drains or protects. A geomembrane is a plastic sheet that stops water and other liquids. This guide explains the difference, which jobs need which, and why a lined pond, canal or landfill usually needs both. We make nonwoven geotextile only, not geomembrane, and say so where it matters below.',
+      'Geotextile and geomembrane are both rolls of synthetic material laid in the ground, often on the same site and sometimes in the same order, so they are easy to mix up. They do opposite jobs. A geotextile is a fabric that lets water pass while it separates, filters, drains or protects. A geomembrane is a plastic sheet that stops water and other liquids. This guide explains the difference, which jobs need which, and why a lined pond, canal or landfill usually needs both. We supply nonwoven geotextile only, not geomembrane, and say so where it matters below.',
     keyPoints: [
       'Geotextile is permeable: it lets water through and holds soil back. Geomembrane is impermeable: it is the waterproof barrier.',
       'Geotextile is a fabric specified in GSM and test values; geomembrane is a plastic sheet (often HDPE) specified by thickness in millimetres.',
@@ -6861,7 +6861,7 @@ export const guides = [
       {
         h: 'Geosynthetic clay liners and composites',
         p: [
-          'Two other products sit between the two. A geosynthetic clay liner (GCL) is a layer of bentonite clay held between geotextiles; when wet the clay swells and forms a low-permeability barrier. A geocomposite bonds a geotextile to a drainage core or to a membrane, so two functions come in one roll. Both are designed products. We make neither, but our nonwoven is often used as the separate cushion, filter or separation layer next to them.',
+          'Two other products sit between the two. A geosynthetic clay liner (GCL) is a layer of bentonite clay held between geotextiles; when wet the clay swells and forms a low-permeability barrier. A geocomposite bonds a geotextile to a drainage core or to a membrane, so two functions come in one roll. Both are designed products. We supply neither, but our nonwoven is often used as the separate cushion, filter or separation layer next to them.',
         ],
       },
       {
@@ -6876,7 +6876,7 @@ export const guides = [
       {
         h: 'What we supply',
         p: [
-          'We make needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, with a standard roll length of 50 m and other lengths on request. It is used as the cushion, protection, filter and separation layer around geomembranes as well as on its own. We do not make geomembrane, GCL or geocomposites. See [PP geotextile fabric for civil works](/products/geotextile/pp-geotextile-fabric-for-civil-works), or send your build-up through the [enquiry form](/contact#enquiry). Samples are free. What we make, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched nonwoven geotextile in PP (virgin or recycled) and polyester, from 100 to 1200 GSM, in rolls 5.0–5.2 m wide, with a standard roll length of 50 m and other lengths on request. It is used as the cushion, protection, filter and separation layer around geomembranes as well as on its own. We do not supply geomembrane, GCL or geocomposites. See [PP geotextile fabric for civil works](/products/geotextile/pp-geotextile-fabric-for-civil-works), or send your build-up through the [enquiry form](/contact#enquiry). Samples are free. What we supply, and what we do not, is set out on the [non woven geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -6903,7 +6903,7 @@ export const guides = [
       },
       {
         q: 'Do you supply geomembrane?',
-        a: 'No. We make needle punched nonwoven geotextile only, used as the protection, filter and separation layer with a geomembrane. The membrane itself comes from a geomembrane supplier.',
+        a: 'No. We supply needle punched nonwoven geotextile only, used as the protection, filter and separation layer with a geomembrane. The membrane itself comes from a geomembrane supplier.',
       },
     ],
     relatedProducts: [
@@ -7010,7 +7010,7 @@ export const guides = [
           'A sample of the felt you use now, if you have one: we can measure it and match it',
         ],
         p: [
-          'We make felt and geotextile from 100 to 1200 GSM, with thickness and density set for each order. Send the figures through the [enquiry form](/contact#enquiry). For what the weight number means on its own, see [GSM in nonwoven fabric](/guides/gsm-in-nonwoven-fabric).',
+          'We supply felt and geotextile from 100 to 1200 GSM, with thickness and density set for each order. Send the figures through the [enquiry form](/contact#enquiry). For what the weight number means on its own, see [GSM in nonwoven fabric](/guides/gsm-in-nonwoven-fabric).',
         ],
       },
     ],
@@ -7140,7 +7140,7 @@ export const guides = [
           'The weight, puncture and strength values for the fill and subgrade',
         ],
         p: [
-          'We make needle punched nonwoven geotextile in polypropylene and polyester, 100–1200 GSM, in 5.0–5.2 m widths. Send the specification, including the site conditions above, through the [enquiry form](/contact#enquiry), and we will confirm the material and what test documentation we can supply for it. For the full picture of the material, see the [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide). Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
+          'We supply needle punched nonwoven geotextile in polypropylene and polyester, 100–1200 GSM, in 5.0–5.2 m widths. Send the specification, including the site conditions above, through the [enquiry form](/contact#enquiry), and we will confirm the material and what test documentation we can supply for it. For the full picture of the material, see the [nonwoven geotextile guide](/guides/nonwoven-geotextile-guide). Buyers comparing geotextile suppliers in India can find our range and terms on the [geotextile manufacturer page](/non-woven-geotextile-manufacturer-india).',
         ],
       },
     ],
@@ -7310,7 +7310,7 @@ export const guides = [
       },
       {
         q: 'Can you supply geotextile specified in ounces?',
-        a: 'Yes. We make it to the weight in GSM that matches your ounce figure, and quote in both units. Send the property values your specification asks for as well.',
+        a: 'Yes. We supply it to the weight in GSM that matches your ounce figure, and quote in both units. Send the property values your specification asks for as well.',
       },
     ],
     relatedProducts: [

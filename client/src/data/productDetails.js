@@ -20,7 +20,7 @@ export const PRODUCT_DETAILS = {
     p: [
       'On most civil jobs the fabric is doing one main job: keeping two layers apart (separation), letting water out while soil stays (filtration), or both. Name that job first; it decides whether weight, opening size or permeability matters most.',
       'Virgin PP is the usual choice where a specification calls for consistent test values. Recycled PP suits temporary works, site roads and landscaping, where cost matters more and the design does not fix a polymer grade.',
-      'We make it from 100 to 1200 GSM. Enquiries for civil works most often name 100, 120, 150, 200, 250, 300 or 400 GSM, but the weight follows the design, not a stock list: [100 to 400 GSM compared](/guides/non-woven-geotextile-gsm-weights) shows which weight suits which job, [GSM to oz](/guides/gsm-to-oz-geotextile-conversion) converts ounce grades, and the [price guide](/guides/non-woven-geotextile-price-india) shows how GSM moves the cost.',
+      'We supply it from 100 to 1200 GSM. Enquiries for civil works most often name 100, 120, 150, 200, 250, 300 or 400 GSM, but the weight follows the design, not a stock list: [100 to 400 GSM compared](/guides/non-woven-geotextile-gsm-weights) shows which weight suits which job, [GSM to oz](/guides/gsm-to-oz-geotextile-conversion) converts ounce grades, and the [price guide](/guides/non-woven-geotextile-price-india) shows how GSM moves the cost.',
     ],
     table: {
       head: ['Job on site', 'What matters most', 'Guide'],
@@ -49,7 +49,7 @@ export const PRODUCT_DETAILS = {
       },
       {
         q: 'Can you match a branded grade such as Terram or Bidim?',
-        a: 'Those are other makers’ product names, so we do not claim a grade is “equivalent” by name. Send the property values from the grade’s data sheet, with their test methods (strength, puncture, opening size, permeability), and we make to those values; test the sample at an independent laboratory before bulk.',
+        a: 'Those are other makers’ product names, so we do not claim a grade is “equivalent” by name. Send the property values from the grade’s data sheet, with their test methods (strength, puncture, opening size, permeability), and we supply to those values; test the sample at an independent laboratory before bulk.',
       },
     ],
   },
@@ -99,7 +99,7 @@ export const PRODUCT_DETAILS = {
       rows: [
         ['Dry dust, moderate temperature', 'Polyester', '[Dust collector filter felt](/guides/dust-collector-filter-bag-felt)'],
         ['Damp, sticky or chemically aggressive dust, lower temperature', 'Polypropylene', '[Polyester vs polypropylene](/guides/polyester-vs-polypropylene-nonwoven)'],
-        ['Cement, steel and power plant points', 'Depends on the point; some need fibres we do not make', '[Cement, steel and power plants](/guides/bag-filter-felt-cement-steel-power-india)'],
+        ['Cement, steel and power plant points', 'Depends on the point; some need fibres we do not supply', '[Cement, steel and power plants](/guides/bag-filter-felt-cement-steel-power-india)'],
         ['Hot gas beyond polyester\'s range', 'Aramid, PPS, PTFE or glass (not supplied by us)', 'Ask a specialist felt maker'],
       ],
     },
@@ -112,7 +112,7 @@ export const PRODUCT_DETAILS = {
     faqs: [
       {
         q: 'Which felt is used for cement plant bag filters?',
-        a: 'It depends on the point in the plant. Cooler, dry points often use polyester; hot kiln and cooler exhaust points can need fibres we do not make. Our [cement, steel and power plant guide](/guides/bag-filter-felt-cement-steel-power-india) goes point by point.',
+        a: 'It depends on the point in the plant. Cooler, dry points often use polyester; hot kiln and cooler exhaust points can need fibres we do not supply. Our [cement, steel and power plant guide](/guides/bag-filter-felt-cement-steel-power-india) goes point by point.',
       },
       {
         q: 'Do you make finished filter bags?',
@@ -551,7 +551,7 @@ export const PRODUCT_DETAILS = {
       },
       {
         q: 'Which nonwovens can you not make?',
-        a: 'Spunbond, spunlace and meltblown fabrics, and high-temperature fibres such as aramid or PTFE. We make needle punched and thermal bonded nonwovens only.',
+        a: 'Spunbond, spunlace and meltblown fabrics, and high-temperature fibres such as aramid or PTFE. We supply needle punched and thermal bonded nonwovens only.',
       },
     ],
   },
