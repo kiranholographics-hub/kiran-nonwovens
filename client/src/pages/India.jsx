@@ -120,7 +120,7 @@ export default function India() {
       <section className="block">
         <div className="wrap">
           <p className="eyebrow">Who it is for</p>
-          <h2>Sectors we make material for</h2>
+          <h2>Sectors we supply material for</h2>
           <Reveal>
             <FeatureGrid items={SECTORS} columns={2} />
           </Reveal>

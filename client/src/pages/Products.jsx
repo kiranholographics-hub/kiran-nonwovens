@@ -38,7 +38,7 @@ export default function Products() {
       <PageHero
         trail={[{ to: '/', label: 'Home' }, { label: 'Products' }]}
         title="Products"
-        lead="Every material we make, grouped by the industry it was built for."
+        lead="Every material we supply, grouped by the industry it was built for."
         video={VIDEOS.products}
       >
         <Link to="/contact#enquiry" className="btn btn--light">

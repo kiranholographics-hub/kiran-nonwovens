@@ -44,7 +44,7 @@ export const LANDING = {
     ],
     notTitle: 'What we do not supply',
     notText: [
-      'We make needle punched and thermal bonded nonwovens only. We do not make woven geotextile, geogrid or geocell, geomembrane or liners, erosion-control mats, jute or coir netting, or gabion mesh, and we do not install. If your drawing calls for one of those, you will buy it elsewhere; the [woven vs nonwoven guide](/guides/woven-vs-nonwoven-geotextile) and the [geotextile vs geomembrane guide](/guides/geotextile-vs-geomembrane) help tell which your job needs.',
+      'We supply needle punched and thermal bonded nonwovens only. We do not supply woven geotextile, geogrid or geocell, geomembrane or liners, erosion-control mats, jute or coir netting, or gabion mesh, and we do not install. If your drawing calls for one of those, you will buy it elsewhere; the [woven vs nonwoven guide](/guides/woven-vs-nonwoven-geotextile) and the [geotextile vs geomembrane guide](/guides/geotextile-vs-geomembrane) help tell which your job needs.',
       'Test values on a project come from an independent laboratory, not from us. If your specification names a test, tell us which one and whose method before production, and confirm the current edition of any standard with your engineer.',
     ],
     fibreTitle: 'Choosing the fibre and the weight',
@@ -95,11 +95,11 @@ export const LANDING = {
       },
       {
         q: 'Do you make woven geotextile or geogrid?',
-        a: 'No. We make needle punched and thermal bonded nonwoven fabric only.',
+        a: 'No. We supply needle punched and thermal bonded nonwoven fabric only.',
       },
       {
         q: 'Can you supply to a project specification?',
-        a: 'Send the specification with the enquiry and we will say whether the material we make suits it. Test reports come from an independent laboratory, and the current edition of any standard should be confirmed with your engineer.',
+        a: 'Send the specification with the enquiry and we will say whether the material we supply suits it. Test reports come from an independent laboratory, and the current edition of any standard should be confirmed with your engineer.',
       },
       {
         q: 'Are samples free?',
@@ -127,8 +127,8 @@ export const LANDING = {
     h1: 'Filter felt manufacturer in India',
     lead: 'Needle punched polyester and PP filter felt as roll stock, made to your specification at our manufacturing partner’s plant in Phagi, Jaipur, for cool and moderate-temperature dust collection.',
     intro: [
-      'Dust collectors and bag filters use needle punched felt because its open, tangled fibre structure holds dust at the surface while air passes through. This page is for buyers of felt as roll stock for filter bags: what we make, where it fits, and where it does not.',
-      'Temperature decides the fibre before anything else does. Polyester and PP cover the cool and moderate-temperature range that most dust collection falls into. We do not make aramid, PPS, PTFE or fibreglass media, so for kiln exhaust, furnace fume or hot flue gas we are not your supplier.',
+      'Dust collectors and bag filters use needle punched felt because its open, tangled fibre structure holds dust at the surface while air passes through. This page is for buyers of felt as roll stock for filter bags: what we supply, where it fits, and where it does not.',
+      'Temperature decides the fibre before anything else does. Polyester and PP cover the cool and moderate-temperature range that most dust collection falls into. We do not supply aramid, PPS, PTFE or fibreglass media, so for kiln exhaust, furnace fume or hot flue gas we are not your supplier.',
     ],
     specCaption: 'Filter felt: what we supply',
     specNote:
@@ -147,7 +147,7 @@ export const LANDING = {
     ],
     notTitle: 'What we do not supply',
     notText: [
-      'We do not make aramid, PPS, PTFE or fibreglass media, so we are not the right source for kiln exhaust, clinker coolers, furnace fume or flue gas from a boiler. We would rather say that now than supply something that fails early.',
+      'We do not supply aramid, PPS, PTFE or fibreglass media, so we are not the right source for kiln exhaust, clinker coolers, furnace fume or flue gas from a boiler. We would rather say that now than supply something that fails early.',
       'We supply roll stock, not finished bags, cages or collectors. We do not quote an air permeability or efficiency figure for a felt nobody has tested on your dust; confirm against a sample, and use an independent laboratory where your specification needs a test.',
     ],
     fibreTitle: 'What to settle before you order',
@@ -195,7 +195,7 @@ export const LANDING = {
       },
       {
         q: 'Do you make high-temperature filter media?',
-        a: 'No. We make polyester, PP, viscose and blended felt, which covers cool and moderate-temperature collection points. We do not make aramid, PPS, PTFE or fibreglass media.',
+        a: 'No. We supply polyester, PP, viscose and blended felt, which covers cool and moderate-temperature collection points. We do not supply aramid, PPS, PTFE or fibreglass media.',
       },
       {
         q: 'Do you supply finished filter bags?',
@@ -226,7 +226,7 @@ export const LANDING = {
     h1: 'Automotive felt manufacturer in India',
     lead: 'Needle punched and thermal bonded felt for car interior trim and noise insulation, made to your specification at our manufacturing partner’s plant in Phagi, Jaipur.',
     intro: [
-      'Nonwoven felt sits behind and under much of a car interior, where it shapes parts, cushions them and absorbs noise. This page is for moulders, trim makers and component suppliers looking for the felt itself: what we make, which process suits which part, and what we leave to others.',
+      'Nonwoven felt sits behind and under much of a car interior, where it shapes parts, cushions them and absorbs noise. This page is for moulders, trim makers and component suppliers looking for the felt itself: what we supply, which process suits which part, and what we leave to others.',
       'The felt is made to order. You give us the part, the press temperature and cycle, and the weight, and we confirm a construction to trial. Polyester generally tolerates higher temperatures than PP, so it is the usual choice near the engine.',
     ],
     specCaption: 'Automotive felt: what we supply',
@@ -246,7 +246,7 @@ export const LANDING = {
     ],
     notTitle: 'What we do not supply',
     notText: [
-      'We supply felt, not finished parts. We do not mould or assemble parts, and we do not make the face fabrics, foams or films that are laminated to the felt.',
+      'We supply felt, not finished parts. We do not mould or assemble parts, and we do not supply the face fabrics, foams or films that are laminated to the felt.',
       'OEM and tier-one buyers often need supplier approvals and documents. Tell us at the start which ones your order depends on, and we will say plainly what we can provide rather than leave it to the end.',
     ],
     fibreTitle: 'Choosing the construction',
@@ -289,7 +289,7 @@ export const LANDING = {
       },
       {
         q: 'Do you supply finished moulded parts?',
-        a: 'No. We supply the felt. We do not mould or assemble parts, and we do not make face fabrics, foams or films.',
+        a: 'No. We supply the felt. We do not mould or assemble parts, and we do not supply face fabrics, foams or films.',
       },
       {
         q: 'Which fibre is used near the engine?',
@@ -321,7 +321,7 @@ export const LANDING = {
     h1: 'Polyester felt manufacturer in India',
     lead: 'Needle punched and thermal bonded polyester felt in rolls, made to your specification at our manufacturing partner’s plant in Phagi, Jaipur, for converters, OEMs and distributors in India and abroad.',
     intro: [
-      'Polyester is the fibre most nonwoven felt buyers start from. It recovers its loft after compression, does not absorb moisture, and generally tolerates higher temperatures than PP, so it holds its shape in padding, lining, automotive and flooring work. This page is for buyers of polyester felt as roll stock: what we make, where it is used, and what we do not supply.',
+      'Polyester is the fibre most nonwoven felt buyers start from. It recovers its loft after compression, does not absorb moisture, and generally tolerates higher temperatures than PP, so it holds its shape in padding, lining, automotive and flooring work. This page is for buyers of polyester felt as roll stock: what we supply, where it is used, and what we do not supply.',
       'The felt is made to order. You give us the application, weight, width and colour, we confirm a specification and a sample, and the roll is produced against it. If you are comparing polyester felt manufacturers in India, ask each one the same three things: is the felt made to your specification or sold from stock, which processes they run, and what they do not make. Our answers are on this page.',
     ],
     specCaption: 'Polyester felt: what we supply',
@@ -345,7 +345,7 @@ export const LANDING = {
     ],
     notTitle: 'What we do not supply',
     notText: [
-      'We make needle punched and thermal bonded felt only. We do not make wool felt, pressed felt or high-temperature felts such as aramid, PPS or PTFE, and we do not make spunbond, spunlace or meltblown fabric. If your part needs one of those, you will buy it elsewhere; the [polyester felt vs wool felt guide](/guides/polyester-felt-vs-wool-felt) helps decide whether polyester will do.',
+      'We supply needle punched and thermal bonded felt only. We do not supply wool felt, pressed felt or high-temperature felts such as aramid, PPS or PTFE, and we do not supply spunbond, spunlace or meltblown fabric. If your part needs one of those, you will buy it elsewhere; the [polyester felt vs wool felt guide](/guides/polyester-felt-vs-wool-felt) helps decide whether polyester will do.',
       'We supply rolls, not finished or die-cut parts. Cutting, stitching, laminating and moulding are done on your line or by your converter.',
     ],
     fibreTitle: 'What to settle before you order',
@@ -401,7 +401,7 @@ export const LANDING = {
       },
       {
         q: 'Is polyester felt better than wool felt?',
-        a: 'For most padding, lining, automotive and packaging work it is the usual choice, because it is consistent from batch to batch and does not take up moisture. Wool is still chosen for some hot, polishing or natural-fibre jobs. The [polyester felt vs wool felt guide](/guides/polyester-felt-vs-wool-felt) compares them. We do not make wool felt.',
+        a: 'For most padding, lining, automotive and packaging work it is the usual choice, because it is consistent from batch to batch and does not take up moisture. Wool is still chosen for some hot, polishing or natural-fibre jobs. The [polyester felt vs wool felt guide](/guides/polyester-felt-vs-wool-felt) compares them. We do not supply wool felt.',
       },
       {
         q: 'Do you supply polyester felt to buyers within India?',

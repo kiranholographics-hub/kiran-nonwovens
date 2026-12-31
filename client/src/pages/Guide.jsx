@@ -9,6 +9,7 @@ import ContainerCalculator from '../components/ContainerCalculator.jsx';
 import DensityCalculator from '../components/DensityCalculator.jsx';
 import UnitConverter from '../components/UnitConverter.jsx';
 import ProductCard, { ProductGrid } from '../components/ProductCard.jsx';
+import { PARTNER } from '../data/locations.js';
 import { useCatalogue } from '../CatalogueContext.jsx';
 import { guideBySlug, guides, GUIDES_PUBLISHED } from '../data/guides.js';
 import { plain } from '../data/seo.js';
@@ -25,9 +26,9 @@ const anchor = (text) =>
 // Labels for a guide written in another language (`lang` on the guide).
 // English is the default; anything not listed falls back to it.
 const LABELS = {
-  hi: { productPage: 'प्रोडक्ट पेज', guide: 'गाइड', minRead: 'मिनट', toc: 'इस गाइड में', faq: 'सवाल-जवाब', updated: 'अपडेट', published: 'प्रकाशित', by: 'लेखक', keyPoints: 'मुख्य बातें' },
+  hi: { madeAt: 'हमारे मैन्युफैक्चरिंग पार्टनर के प्लांट में बनता है', productPage: 'प्रोडक्ट पेज', guide: 'गाइड', minRead: 'मिनट', toc: 'इस गाइड में', faq: 'सवाल-जवाब', updated: 'अपडेट', published: 'प्रकाशित', by: 'लेखक', keyPoints: 'मुख्य बातें' },
 };
-const EN = { productPage: 'Product page', guide: 'Guide', minRead: 'min read', toc: 'In this guide', faq: 'Questions', updated: 'Updated', published: 'Published', by: 'By', keyPoints: 'Key points' };
+const EN = { madeAt: 'Produced at our manufacturing partner’s plant', productPage: 'Product page', guide: 'Guide', minRead: 'min read', toc: 'In this guide', faq: 'Questions', updated: 'Updated', published: 'Published', by: 'By', keyPoints: 'Key points' };
 
 /** The person who writes the guides (owner, 29 Oct 2026). Role and experience to be added when confirmed. */
 const AUTHOR = 'Rajneesh Sharma';
@@ -126,6 +127,10 @@ export default function Guide() {
           </nav>
 
           <div className="guide__body">
+            {/* Who makes the material, stated once on every guide. */}
+            <p className="guide__product">
+              {t.madeAt}: <Link to="/manufacturing">{PARTNER.name}</Link>, Phagi, Jaipur.
+            </p>
             {/* The product this guide supports, linked before the detail. */}
             {related.length ? (
               <p className="guide__product">

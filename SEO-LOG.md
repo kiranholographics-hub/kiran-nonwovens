@@ -54,6 +54,15 @@ build uses the real domain (checked live 26 Oct).
   byline and Article author in `pages/Guide.jsx` (all 66 guides) and the off-page drafts in
   `offpage/`. The 29 Oct entry below keeps the old spelling as history.
 
+## 31 Dec 2026 (partner wording in guides, audit item 1)
+
+- "We make / we produce / we do not make" became "we supply / we do not supply" across guides
+  (131), landing pages (17), product buying notes (5), seo.js (3) and three page headings (159 in
+  all). "We make no fire claim" stays as it is.
+- Every guide now says once, above the product link: "Produced at our manufacturing partner's
+  plant: Miracle Nonwoven Industries, Phagi, Jaipur." (Hindi guides in Hindi), linked to
+  /manufacturing.
+
 ## Pending for owner
 - [ ] Search Console: paste last 28 days (Queries + Pages: clicks, impressions, CTR, position) for the Monday review
 - [ ] TradeIndia: GST, year of establishment, export markets, photos; then paste and send the profile URL
