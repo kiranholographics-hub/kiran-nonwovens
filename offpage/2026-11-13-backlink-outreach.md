@@ -63,7 +63,7 @@ Subject: Listing request: Kiran Nonwovens (needle punched nonwoven felt and geot
 > Please let me know if you need anything else for the listing.
 >
 > Regards,
-> Ranjeet Sharma, Kiran Nonwovens
+> Rajneesh Sharma, Kiran Nonwovens
 
 ## Email to an article author (lists naming competitors)
 
@@ -84,7 +84,7 @@ Subject: A needle punched supplier for your list of [list topic]
 >
 > Thank you for your time.
 >
-> Ranjeet Sharma, Kiran Nonwovens · https://kirannonwovens.com
+> Rajneesh Sharma, Kiran Nonwovens · https://kirannonwovens.com
 
 ## Rules
 - Never pay for a link or offer money for a listing in an article. Paid directory listings are

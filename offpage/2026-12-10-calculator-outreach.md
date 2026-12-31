@@ -32,7 +32,7 @@ Subject: Free rolls-per-container calculator for your container guide
 >
 > If it is useful to your readers, a link from your page would help them. No sign-up needed.
 >
-> Ranjeet Sharma, Kiran Nonwovens, Jaipur
+> Rajneesh Sharma, Kiran Nonwovens, Jaipur
 
 ## B. Felt, upholstery and acoustic resource pages (density calculator)
 
@@ -54,7 +54,7 @@ Subject: Free GSM to thickness and density calculator
 >
 > Feel free to link it if it helps your readers.
 >
-> Ranjeet Sharma, Kiran Nonwovens, Jaipur
+> Rajneesh Sharma, Kiran Nonwovens, Jaipur
 
 ---
 
