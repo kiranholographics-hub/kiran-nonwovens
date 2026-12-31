@@ -1,5 +1,7 @@
 # SEO master strategy: India + world (Kiran Nonwovens)
 
+**Nayi strategy (2027, international buyers): [SEO-STRATEGY-2027.md](SEO-STRATEGY-2027.md). Jahan dono alag kahen, woh chalegi.**
+
 Likha: 23 Oct 2026. Roz ka kaam [SEO-ROUTINE.md](SEO-ROUTINE.md) mein hai; ye file batati hai
 **kya, kyun aur kis order mein**. Sach baat pehle: koi bhi SEO "world mein #1" ki guarantee
 nahi de sakta. Jo kar sakte hain: sahi keywords chunna, har mahine authority badhana, aur
