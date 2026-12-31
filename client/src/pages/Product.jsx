@@ -12,7 +12,10 @@ import ProductCard, { ProductGrid } from '../components/ProductCard.jsx';
 import Note from '../components/Note.jsx';
 import { useCatalogue } from '../CatalogueContext.jsx';
 import { ORDERING, PLANT } from '../data/catalog.js';
+import { PARTNER } from '../data/locations.js';
 import Faq from '../components/Faq.jsx';
+import GuideLinks from '../components/GuideLinks.jsx';
+import { guides } from '../data/guides.js';
 import { productFaq, plain } from '../data/seo.js';
 import { productDetails } from '../data/productDetails.js';
 
@@ -32,11 +35,38 @@ const toolsLine = (category) => {
 import RichText from '../components/RichText.jsx';
 import { SITE, VIDEOS, breadcrumbLd, faqLd } from '../lib.js';
 import NotFound from './NotFound.jsx';
+import './Products.css';
 import './Product.css';
+
+/**
+ * Up to GUIDES_PER_PRODUCT guides for each product page, so every guide is
+ * linked from a product page as well as linking to one. One product (PP
+ * geotextile) is named by most guides, so a guide already shown on an earlier
+ * product goes to the next product that names it; a guide's own main product
+ * (first in its relatedProducts) comes first.
+ */
+const GUIDES_PER_PRODUCT = 8;
+let guideMap = null;
+function guidesByProduct(products) {
+  if (guideMap) return guideMap;
+  const taken = new Set();
+  const map = {};
+  for (const p of products) {
+    const key = `${p.category}/${p.slug}`;
+    map[key] = guides
+      .filter((g) => !taken.has(g.slug) && g.relatedProducts?.includes(key))
+      .sort((a, b) => a.relatedProducts.indexOf(key) - b.relatedProducts.indexOf(key))
+      .slice(0, GUIDES_PER_PRODUCT)
+      .map((g) => g.slug);
+    map[key].forEach((s) => taken.add(s));
+  }
+  guideMap = map;
+  return map;
+}
 
 export default function Product() {
   const { category, slug } = useParams();
-  const { productBySlug, productsIn, areaName } = useCatalogue();
+  const { products, productBySlug, productsIn, areaName } = useCatalogue();
   const product = productBySlug(slug);
 
   if (!product) return <NotFound />;
@@ -151,6 +181,7 @@ export default function Product() {
     { to: `/products/${product.category}`, label: area },
     { label: product.name },
   ];
+  const buyerGuides = guidesByProduct(products)[`${product.category}/${product.slug}`] || [];
   const productLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -159,7 +190,8 @@ export default function Product() {
     category: area,
     url: `${SITE.url}/products/${product.category}/${product.slug}`,
     brand: { '@type': 'Brand', name: SITE.name },
-    manufacturer: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    manufacturer: { '@type': 'Organization', name: PARTNER.name },
+    ...(product.images?.[0] ? { image: `${SITE.url}${product.images[0]}` } : {}),
     additionalProperty: specProps.map(([name, value]) => ({
       '@type': 'PropertyValue',
       name,
@@ -203,12 +235,18 @@ export default function Product() {
             <Media
               className="product__image"
               src={product.images?.[0]}
+              priority
               alt={`${product.name} — nonwoven roll by Kiran Nonwovens`}
               variant={2}
               label={`${product.name} photography — pending`}
             />
 
             <div>
+              <p className="product__made">
+                Produced at our manufacturing partner&apos;s plant,{' '}
+                <Link to="/manufacturing">{PARTNER.name}</Link>, Phagi, Jaipur.
+                You can ask for a sample before a bulk order.
+              </p>
               <ul className="product__chips" aria-label="Key figures">
                 {chips.map((chip) => (
                   <li key={chip}>{chip}</li>
@@ -303,6 +341,16 @@ export default function Product() {
           <RuledList items={product.features} />
         </div>
       </section>
+
+      {buyerGuides.length ? (
+        <section className="block">
+          <div className="wrap">
+            <p className="eyebrow">Buyer guides</p>
+            <h2>Guides for {product.name}</h2>
+            <GuideLinks slugs={buyerGuides} />
+          </div>
+        </section>
+      ) : null}
 
       <section className="block">
         <div className="wrap">

@@ -113,6 +113,8 @@ export default function Home() {
       <HeroScreen
         video={VIDEOS.hero}
         eyebrow="Nonwoven felt & geotextiles"
+        title="Needle Punched Felt & Geotextile Exporter, Jaipur, India"
+        lead={`${PLANT.gsmLabel} GSM, rolls ${PLANT.widthLabel} wide, made to your specification.`}
         foot="Needle punched & thermal bonded nonwovens"
         scrollHref="#intro"
       >
@@ -134,9 +136,10 @@ export default function Home() {
           </Reveal>
           <Reveal delay={120}>
             <p className="lead">
-              Kiran Nonwovens manufactures nonwoven felt and geotextiles for
-              civil works, automotive, apparel and footwear, and industrial
-              use — {products.length} standard products across{' '}
+              Kiran Nonwovens supplies and exports nonwoven felt and
+              geotextiles, produced at our manufacturing partner&apos;s plant,
+              Miracle Nonwoven Industries, Phagi, Jaipur, for civil works,
+              automotive, apparel and footwear, and industrial use — {products.length} standard products across{' '}
               {businessAreas.length} industries, plus fully customised
               development. We work to specification rather than from a fixed
               list, and supply export buyers from India.

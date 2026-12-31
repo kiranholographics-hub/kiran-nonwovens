@@ -9,6 +9,9 @@ import './Media.css';
  * there it is shown; if not, the slot paints the theme's woven texture instead
  * of a broken image, so photos can be added one at a time with no code change
  * and no on/off switch.
+ *
+ * width/height are the photo's shape, so the browser can reserve its space;
+ * `priority` loads a picture that sits on the first screen straight away.
  */
 export default function Media({
   src,
@@ -19,6 +22,9 @@ export default function Media({
   ratio,
   minHeight,
   className = '',
+  width = 900,
+  height = 600,
+  priority = false,
 }) {
   // Remember *which* file failed, so moving to another product (same component
   // instance, different src) tries the new photo instead of staying on texture.
@@ -51,7 +57,10 @@ export default function Media({
           className="media__img"
           src={src}
           alt={alt}
-          loading="lazy"
+          width={width}
+          height={height}
+          loading={priority ? 'eager' : 'lazy'}
+          fetchPriority={priority ? 'high' : undefined}
           decoding="async"
           onError={() => setFailedSrc(src)}
         />

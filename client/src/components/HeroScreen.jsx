@@ -12,7 +12,9 @@ import './HeroScreen.css';
  *   video       a VIDEOS entry (see lib.js)
  *   fallback    another VIDEOS entry to play if `video`'s own file is missing
  *   variant     which woven texture shows until a video / photo exists
- *   eyebrow     the page's <h1>, styled as a small tracked label
+ *   eyebrow     a small tracked label; the page's <h1> when there is no title
+ *   title       optional large <h1> under the label (the eyebrow becomes a <p>)
+ *   lead        optional one line under the title
  *   foot        the one-line tag at the bottom left
  *   scrollHref  where the "Scroll" cue jumps to (the next section's id)
  *   children    the buttons
@@ -25,6 +27,8 @@ export default function HeroScreen({
   fallback,
   variant = 1,
   eyebrow,
+  title,
+  lead,
   foot,
   scrollHref = '#main',
   children,
@@ -67,10 +71,21 @@ export default function HeroScreen({
       <div className="hero-screen__shade" aria-hidden="true" />
       <div className="wrap hero-screen__inner">
         <div className="hero-screen__copy">
-          <h1 className="hero-screen__eyebrow">
-            <span className="hero-screen__line" aria-hidden="true" />
-            {eyebrow}
-          </h1>
+          {title ? (
+            <>
+              <p className="hero-screen__eyebrow">
+                <span className="hero-screen__line" aria-hidden="true" />
+                {eyebrow}
+              </p>
+              <h1 className="hero-screen__title">{title}</h1>
+              {lead ? <p className="hero-screen__lead">{lead}</p> : null}
+            </>
+          ) : (
+            <h1 className="hero-screen__eyebrow">
+              <span className="hero-screen__line" aria-hidden="true" />
+              {eyebrow}
+            </h1>
+          )}
           <div className="cta-row">{children}</div>
         </div>
         <div className="hero-screen__foot">

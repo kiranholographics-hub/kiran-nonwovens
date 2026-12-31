@@ -102,7 +102,14 @@ for (const route of routes) {
   // ── SEO checks ──────────────────────────────────────────────────────────
   const head = headOf(html);
   const types = [...head.matchAll(/"@type":"([A-Za-z]+)"/g)].map((m) => m[1]);
-  check(title.length <= 65, `${route} title is ${title.length} chars (max 65): ${title}`);
+  // Count what a searcher sees: entities such as &amp; are one character.
+  const shown = title
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&(#39|apos);/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>');
+  check(shown.length <= 60, `${route} title is ${shown.length} chars (max 60): ${shown}`);
   check(
     desc.length <= 165 && (desc.length >= 90 || /^\/(updates|pages)\//.test(route)),
     `${route} description is ${desc.length} chars (want 90–165)`

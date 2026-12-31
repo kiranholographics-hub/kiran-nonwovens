@@ -193,7 +193,7 @@ export const guides = [
       'industrial/packaging-protective-felt',
       'apparel-footwear/shoulder-pad-nonwoven-fabric',
     ],
-    relatedGuides: ['hs-code-nonwoven-felt-geotextile', 'needle-punched-vs-thermal-bonded-nonwoven', 'carpet-backing-and-underlay-felt', 'geotextile-roll-weight-and-coverage', 'felt-ka-gsm-kaise-nikale', 'airlay-vs-needle-punch-nonwoven'],
+    relatedGuides: ['floor-protection-felt-roll-india', 'hs-code-nonwoven-felt-geotextile', 'needle-punched-vs-thermal-bonded-nonwoven', 'carpet-backing-and-underlay-felt', 'geotextile-roll-weight-and-coverage', 'felt-ka-gsm-kaise-nikale', 'airlay-vs-needle-punch-nonwoven'],
   },
 
   {
@@ -454,7 +454,7 @@ export const guides = [
       'apparel-footwear/shoe-lining-nonwoven-fabric',
       'industrial/multi-colour-needle-punched-felt',
     ],
-    relatedGuides: [
+    relatedGuides: ['shoulder-pad-nonwoven-fabric-india', 
       'nonwoven-geotextile-guide',
       'automotive-nvh-felt-guide',
       'dust-collector-filter-bag-felt',
@@ -652,7 +652,7 @@ export const guides = [
       'geotextile/pp-geotextile-fabric-for-civil-works',
       'automotive/automotive-needle-punched-felt',
     ],
-    relatedGuides: ['hs-code-nonwoven-felt-geotextile', 'gsm-in-nonwoven-fabric', 'polyester-vs-polypropylene-nonwoven'],
+    relatedGuides: ['shoulder-pad-nonwoven-fabric-india', 'hs-code-nonwoven-felt-geotextile', 'gsm-in-nonwoven-fabric', 'polyester-vs-polypropylene-nonwoven'],
   },
 
   {
@@ -739,7 +739,7 @@ export const guides = [
       'automotive/automotive-needle-punched-felt',
       'geotextile/pp-geotextile-fabric-for-civil-works',
     ],
-    relatedGuides: ['nonwoven-manufacturers-in-india', 'how-to-request-a-nonwoven-felt-quote', 'gsm-in-nonwoven-fabric'],
+    relatedGuides: ['polyester-felt-vs-wool-felt', 'nonwoven-manufacturers-in-india', 'how-to-request-a-nonwoven-felt-quote', 'gsm-in-nonwoven-fabric'],
   },
 
   {
@@ -1040,7 +1040,7 @@ export const guides = [
       'industrial/customised-nonwoven-solutions',
       'geotextile/drainage-soil-erosion-control-geotextile',
     ],
-    relatedGuides: ['polyester-vs-polypropylene-nonwoven', 'gsm-in-nonwoven-fabric', 'pp-felt-filter-bag-polypropylene'],
+    relatedGuides: ['bag-filter-felt-cement-steel-power-india', 'polyester-vs-polypropylene-nonwoven', 'gsm-in-nonwoven-fabric', 'pp-felt-filter-bag-polypropylene'],
   },
 
   {
@@ -1514,7 +1514,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['geotextile-for-road-construction', 'gsm-in-nonwoven-fabric', 'geotextile-roll-weight-and-coverage'],
+    relatedGuides: ['geotextile-pipeline-cable-protection-india', 'geotextile-for-road-construction', 'gsm-in-nonwoven-fabric', 'geotextile-roll-weight-and-coverage'],
   },
 
   {
@@ -1604,7 +1604,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['geotextile-for-road-construction', 'nonwoven-geotextile-guide'],
+    relatedGuides: ['geotextile-airport-runway-taxiway-apron-india', 'geotextile-for-road-construction', 'nonwoven-geotextile-guide'],
   },
 
   {
@@ -2152,7 +2152,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['geotextile-for-drainage-and-erosion-control', 'nonwoven-geotextile-guide', 'nonwoven-manufacturers-in-india'],
+    relatedGuides: ['geotextile-airport-runway-taxiway-apron-india', 'geotextile-for-drainage-and-erosion-control', 'nonwoven-geotextile-guide', 'nonwoven-manufacturers-in-india'],
   },
   {
     slug: 'geotextile-canal-pond-lining-india',
@@ -2263,7 +2263,7 @@ export const guides = [
       'geotextile/pp-geotextile-fabric-for-civil-works',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['geotextile-for-drainage-and-erosion-control', 'geobag-fabric-nonwoven-geotextile-india', 'nonwoven-geotextile-guide'],
+    relatedGuides: ['does-water-pass-through-geotextile', 'geotextile-for-drainage-and-erosion-control', 'geobag-fabric-nonwoven-geotextile-india', 'nonwoven-geotextile-guide'],
   },
   {
     slug: 'geotextile-landfill-mining-india',
@@ -2373,7 +2373,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['geotextile-canal-pond-lining-india', 'nonwoven-geotextile-guide', 'geotextile-for-drainage-and-erosion-control'],
+    relatedGuides: ['geotextile-pipeline-cable-protection-india', 'geotextile-canal-pond-lining-india', 'nonwoven-geotextile-guide', 'geotextile-for-drainage-and-erosion-control'],
   },
   {
     slug: 'automotive-felt-oem-interiors-india',
@@ -2591,7 +2591,7 @@ export const guides = [
       'industrial/multi-colour-needle-punched-felt',
       'industrial/customised-nonwoven-solutions',
     ],
-    relatedGuides: [
+    relatedGuides: ['felt-grow-bag-fabric-nonwoven-india', 
       'how-to-request-a-nonwoven-felt-quote',
       'gsm-in-nonwoven-fabric',
       'incoterms-nonwoven-felt-india',
@@ -2728,7 +2728,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'industrial/customised-nonwoven-solutions',
     ],
-    relatedGuides: ['gsm-in-nonwoven-fabric', 'geotextile-gsm-for-road-construction-india', 'how-to-request-a-nonwoven-felt-quote'],
+    relatedGuides: ['geotextile-vs-weed-barrier-fabric', 'gsm-in-nonwoven-fabric', 'geotextile-gsm-for-road-construction-india', 'how-to-request-a-nonwoven-felt-quote'],
   },
 
   {
@@ -2825,7 +2825,7 @@ export const guides = [
       'geotextile/pp-geotextile-fabric-for-civil-works',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['geotextile-for-drainage-and-erosion-control', 'nonwoven-geotextile-guide', 'geotextile-roll-weight-and-coverage'],
+    relatedGuides: ['does-water-pass-through-geotextile', 'geotextile-for-drainage-and-erosion-control', 'nonwoven-geotextile-guide', 'geotextile-roll-weight-and-coverage'],
   },
 
   {
@@ -3103,7 +3103,7 @@ export const guides = [
       'industrial/packaging-protective-felt',
       'industrial/customised-nonwoven-solutions',
     ],
-    relatedGuides: ['gsm-in-nonwoven-fabric', 'needle-punched-vs-thermal-bonded-nonwoven', 'how-to-request-a-nonwoven-felt-quote'],
+    relatedGuides: ['orthopaedic-cast-padding-nonwoven-india', 'gsm-in-nonwoven-fabric', 'needle-punched-vs-thermal-bonded-nonwoven', 'how-to-request-a-nonwoven-felt-quote'],
   },
   {
     slug: 'packaging-protective-felt-india',
@@ -3204,7 +3204,7 @@ export const guides = [
       'industrial/luggage-bag-support-felt',
       'industrial/customised-nonwoven-solutions',
     ],
-    relatedGuides: ['polyester-vs-polypropylene-nonwoven', 'gsm-in-nonwoven-fabric', 'how-to-request-a-nonwoven-felt-quote', 'floor-protection-felt-roll-india'],
+    relatedGuides: ['orthopaedic-cast-padding-nonwoven-india', 'polyester-vs-polypropylene-nonwoven', 'gsm-in-nonwoven-fabric', 'how-to-request-a-nonwoven-felt-quote', 'floor-protection-felt-roll-india'],
   },
   {
     slug: 'non-woven-geotextile-hindi',
@@ -3400,7 +3400,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/filter-geo-bag-felt',
     ],
-    relatedGuides: ['geotextile-for-road-construction', 'geotextile-for-drainage-and-erosion-control', 'geotextile-roll-weight-and-coverage'],
+    relatedGuides: ['geotextile-solar-plant-access-roads-india', 'geotextile-for-road-construction', 'geotextile-for-drainage-and-erosion-control', 'geotextile-roll-weight-and-coverage'],
   },
   {
     slug: 'geotextile-green-roof-terrace-garden-india',
@@ -3617,7 +3617,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['geotextile-roll-weight-and-coverage', 'nonwoven-geotextile-guide', 'geotextile-for-road-construction'],
+    relatedGuides: ['geotextile-vs-weed-barrier-fabric', 'geotextile-roll-weight-and-coverage', 'nonwoven-geotextile-guide', 'geotextile-for-road-construction'],
   },
   {
     slug: 'geotextile-under-paver-blocks-india',
@@ -3732,7 +3732,7 @@ export const guides = [
       'geotextile/pp-geotextile-fabric-for-civil-works',
       'geotextile/drainage-soil-erosion-control-geotextile',
     ],
-    relatedGuides: [
+    relatedGuides: ['geotextile-solar-plant-access-roads-india', 
       'how-to-install-nonwoven-geotextile',
       'geotextile-roll-weight-and-coverage',
       'woven-vs-nonwoven-geotextile',
@@ -4303,7 +4303,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['nonwoven-geotextile-guide', 'geotextile-for-road-construction', 'geotextile-for-drainage-and-erosion-control', 'geotextile-gsm-for-road-construction-india'],
+    relatedGuides: ['geotextile-tunnel-waterproofing-protection-india', 'nonwoven-geotextile-guide', 'geotextile-for-road-construction', 'geotextile-for-drainage-and-erosion-control', 'geotextile-gsm-for-road-construction-india'],
   },
   {
     slug: 'geotextile-gabion-stone-pitching-india',
@@ -4419,7 +4419,7 @@ export const guides = [
       'geotextile/pp-geotextile-fabric-for-civil-works',
       'geotextile/drainage-soil-erosion-control-geotextile',
     ],
-    relatedGuides: [
+    relatedGuides: ['geotextile-warehouse-floor-industrial-yard-india', 
       'geotextile-retaining-wall-drainage-india',
       'how-to-install-nonwoven-geotextile',
       'geotextile-for-drainage-and-erosion-control',
@@ -4997,7 +4997,7 @@ export const guides = [
       'automotive/automotive-needle-punched-felt',
       'industrial/customised-nonwoven-solutions',
     ],
-    relatedGuides: [
+    relatedGuides: ['felt-grow-bag-fabric-nonwoven-india', 
       'needle-punched-vs-thermal-bonded-nonwoven',
       'gsm-in-nonwoven-fabric',
       'polyester-felt-vs-wool-felt',
@@ -5859,7 +5859,7 @@ export const guides = [
       'geotextile/pp-geotextile-fabric-for-civil-works',
       'geotextile/drainage-soil-erosion-control-geotextile',
     ],
-    relatedGuides: [
+    relatedGuides: ['geotextile-warehouse-floor-industrial-yard-india', 
       'geotextile-gsm-for-road-construction-india',
       'geotextile-roll-weight-and-coverage',
       'non-woven-geotextile-price-india',
@@ -6784,7 +6784,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['nonwoven-geotextile-guide', 'woven-vs-nonwoven-geotextile', 'geotextile-gsm-for-road-construction-india', 'how-to-test-a-nonwoven-felt-sample'],
+    relatedGuides: ['geotextile-tunnel-waterproofing-protection-india', 'nonwoven-geotextile-guide', 'woven-vs-nonwoven-geotextile', 'geotextile-gsm-for-road-construction-india', 'how-to-test-a-nonwoven-felt-sample'],
   },
   {
     slug: 'geotextile-vs-geomembrane',
@@ -6911,7 +6911,7 @@ export const guides = [
       'geotextile/drainage-soil-erosion-control-geotextile',
       'geotextile/pipeline-cable-protection-geotextile',
     ],
-    relatedGuides: ['geotextile-canal-pond-lining-india', 'geotextile-landfill-mining-india', 'woven-vs-nonwoven-geotextile', 'geotextile-test-methods-explained'],
+    relatedGuides: ['how-long-does-geotextile-last', 'geotextile-canal-pond-lining-india', 'geotextile-landfill-mining-india', 'woven-vs-nonwoven-geotextile', 'geotextile-test-methods-explained'],
   },
   {
     slug: 'felt-thickness-vs-gsm',

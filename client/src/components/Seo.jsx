@@ -29,6 +29,17 @@ import { applyHead, isServer, setLang } from '../head.js';
 /** og:locale for a page's language. SITE.locale covers everything else. */
 const OG_LOCALE = { en: SITE.locale, hi: 'hi_IN' };
 
+const TITLE_MAX = 60;
+
+function fitTitle(title) {
+  const bare = title.endsWith(SITE.name)
+    ? title.slice(0, -SITE.name.length).replace(/\s*[|—–-]\s*$/, '').trim()
+    : title;
+  const branded = `${bare} | ${SITE.name}`;
+  if (title.endsWith(SITE.name) && title.length <= TITLE_MAX) return title;
+  return branded.length <= TITLE_MAX || !bare ? branded : bare;
+}
+
 export default function Seo({
   title,
   description,
@@ -43,12 +54,10 @@ export default function Seo({
   const noindex = noindexProp || import.meta.env.VITE_NOINDEX === 'true';
   // Catalogue titles already end in the company name — sometimes after a pipe,
   // sometimes after a dash — so only append it when it is not there already.
+  // Search results show about 60 characters, so the name is added (or kept)
+  // only when the whole title still fits; otherwise the page's own words win.
   const trimmed = title?.trim();
-  const fullTitle = !trimmed
-    ? SITE.homeTitle
-    : trimmed.endsWith(SITE.name)
-      ? trimmed
-      : `${trimmed} | ${SITE.name}`;
+  const fullTitle = !trimmed ? SITE.homeTitle : fitTitle(trimmed);
 
   const desc = description || SITE.description;
   const url = `${SITE.url}${path}`;
