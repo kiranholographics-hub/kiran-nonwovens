@@ -99,7 +99,7 @@ export const businessAreas = [
       'Industrial dust-collection filter bags',
     ],
     hasDownloads: true,
-    images: ['/images/business-areas/geotextile.jpg'],
+    images: ['/images/business-areas/geotextile.webp'],
     productsSeo: {
       title: 'Geotextile Products',
       metaDescription:
@@ -128,7 +128,7 @@ export const businessAreas = [
       'Seat padding and NVH control layers',
     ],
     hasDownloads: false,
-    images: ['/images/business-areas/automotive.jpg'],
+    images: ['/images/business-areas/automotive.webp'],
     productsSeo: {
       title: 'Automotive Products',
       metaDescription:
@@ -157,7 +157,7 @@ export const businessAreas = [
       'Sports, safety and casual footwear',
     ],
     hasDownloads: false,
-    images: ['/images/business-areas/apparel-footwear.jpg'],
+    images: ['/images/business-areas/apparel-footwear.webp'],
     productsSeo: {
       title: 'Apparel & Footwear Products',
       metaDescription:
@@ -186,7 +186,7 @@ export const businessAreas = [
       'Coloured felt for craft, décor and display',
     ],
     hasDownloads: true,
-    images: ['/images/business-areas/industrial.jpg'],
+    images: ['/images/business-areas/industrial.webp'],
     productsSeo: {
       title: 'Industrial Products',
       metaDescription:
@@ -215,7 +215,7 @@ function product(p) {
     draft: false, // copy comes from the company's product-description document
     gsmConfirmed: false,
     downloads: [], // datasheets / test reports pending
-    images: [`/images/products/${p.slug}.jpg`],
+    images: [`/images/products/${p.slug}.webp`],
     ...p,
     specs: {
       // Default fibre is the full plant range. Where the product document
@@ -601,7 +601,7 @@ export const products = [
     slug: 'multi-colour-needle-punched-felt',
     // No photo of this product yet, so the page shows the theme's texture
     // rather than advertising an <img> the server answers 404 for. Delete
-    // this line once client/public/images/products/<slug>.jpg exists.
+    // this line once client/public/images/products/<slug>.webp exists.
     images: [],
     category: 'industrial',
     shortDescription: 'Our multi-colour needle-punched felt is a versatile nonwoven fabric made from quality synthetic fibres and available in a wide range of attractive colours.',
@@ -642,7 +642,7 @@ export const products = [
     slug: 'carpet-backing-felt',
     // No photo of this product yet, so the page shows the theme's texture
     // rather than advertising an <img> the server answers 404 for. Delete
-    // this line once client/public/images/products/<slug>.jpg exists.
+    // this line once client/public/images/products/<slug>.webp exists.
     images: [],
     category: 'industrial',
     shortDescription: 'Our needle-punched carpet backing felt is designed to provide strength, cushioning, stability, and improved performance for carpets and floor coverings.',
@@ -756,7 +756,7 @@ export const products = [
     slug: 'flooring-underlay-felt',
     // No photo of this product yet, so the page shows the theme's texture
     // rather than advertising an <img> the server answers 404 for. Delete
-    // this line once client/public/images/products/<slug>.jpg exists.
+    // this line once client/public/images/products/<slug>.webp exists.
     images: [],
     category: 'industrial',
     shortDescription: 'Our needle-punched flooring underlay felt is designed to create a comfortable, stable, and protective layer beneath floor coverings.',
@@ -797,12 +797,12 @@ export const products = [
     slug: 'customised-nonwoven-solutions',
     // No photo of this product yet, so the page shows the theme's texture
     // rather than advertising an <img> the server answers 404 for. Delete
-    // this line once client/public/images/products/<slug>.jpg exists.
+    // this line once client/public/images/products/<slug>.webp exists.
     images: [],
     category: 'industrial',
-    shortDescription: 'We manufacture customized needle-punched nonwoven fabrics developed to meet specific application, performance, and processing requirements.',
+    shortDescription: 'We develop customized needle-punched nonwoven fabrics, produced at our partner’s plant in Phagi, Jaipur, to meet specific application, performance, and processing requirements.',
     description: [
-      'We manufacture customized needle-punched nonwoven fabrics developed to meet specific application, performance, and processing requirements. Our team can tailor the fabric’s GSM, thickness, width, density, fibre blend, colour, surface finish, strength, softness, and roll length according to your product needs.',
+      'We develop customized needle-punched nonwoven fabrics, produced at our partner’s plant in Phagi, Jaipur, to meet specific application, performance, and processing requirements. Our team can tailor the fabric’s GSM, thickness, width, density, fibre blend, colour, surface finish, strength, softness, and roll length according to your product needs.',
       'Whether the requirement is cushioning, filtration, insulation, protection, support, separation, sound absorption, drainage, or decorative use, we provide nonwoven solutions designed for the intended application. Our fabrics are suitable for further processing such as cutting, stitching, laminating, moulding, embossing, die-cutting, and bonding.',
       'Contact us with your required specifications, and we will help develop the right nonwoven fabric solution for your product.',
     ],

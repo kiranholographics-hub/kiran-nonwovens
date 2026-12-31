@@ -277,3 +277,9 @@
   font-size: clamp(1.2rem, 2.2vw, 1.45rem);
   margin-bottom: 8px;
 }
+
+/* The guide's product page, linked at the top of the body. */
+.guide__product {
+  margin: 0 0 1.25rem;
+  font-size: 0.95rem;
+}

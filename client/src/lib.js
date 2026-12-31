@@ -12,7 +12,7 @@ export const SITE = {
   url: import.meta.env.VITE_SITE_URL || 'http://localhost:3100',
   tagline: 'Needle punched & thermal bonded nonwovens',
   /** Home-page <title>: the phrase buyers search, then the brand. */
-  homeTitle: 'Nonwoven Manufacturer India: Felt, Geotextile | Kiran Nonwovens',
+  homeTitle: 'Nonwoven Felt & Geotextile Exporter, India | Kiran Nonwovens',
   /** Default social-share image (1200×630), used when a page has none. */
   ogImage: '/images/og-default.jpg',
   locale: 'en_IN',

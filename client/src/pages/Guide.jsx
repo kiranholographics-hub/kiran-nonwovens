@@ -25,9 +25,9 @@ const anchor = (text) =>
 // Labels for a guide written in another language (`lang` on the guide).
 // English is the default; anything not listed falls back to it.
 const LABELS = {
-  hi: { guide: 'गाइड', minRead: 'मिनट', toc: 'इस गाइड में', faq: 'सवाल-जवाब', updated: 'अपडेट', published: 'प्रकाशित', by: 'लेखक', keyPoints: 'मुख्य बातें' },
+  hi: { productPage: 'प्रोडक्ट पेज', guide: 'गाइड', minRead: 'मिनट', toc: 'इस गाइड में', faq: 'सवाल-जवाब', updated: 'अपडेट', published: 'प्रकाशित', by: 'लेखक', keyPoints: 'मुख्य बातें' },
 };
-const EN = { guide: 'Guide', minRead: 'min read', toc: 'In this guide', faq: 'Questions', updated: 'Updated', published: 'Published', by: 'By', keyPoints: 'Key points' };
+const EN = { productPage: 'Product page', guide: 'Guide', minRead: 'min read', toc: 'In this guide', faq: 'Questions', updated: 'Updated', published: 'Published', by: 'By', keyPoints: 'Key points' };
 
 /** The person who writes the guides (owner, 29 Oct 2026). Role and experience to be added when confirmed. */
 const AUTHOR = 'Ranjeet Sharma';
@@ -126,6 +126,18 @@ export default function Guide() {
           </nav>
 
           <div className="guide__body">
+            {/* The product this guide supports, linked before the detail. */}
+            {related.length ? (
+              <p className="guide__product">
+                {t.productPage}:{' '}
+                {related.slice(0, 2).map((p, i) => (
+                  <span key={p.slug}>
+                    {i ? ' · ' : ''}
+                    <Link to={`/products/${p.category}/${p.slug}`}>{p.name}</Link>
+                  </span>
+                ))}
+              </p>
+            ) : null}
             {/* The short answer first: the passage AI answers and snippets lift. */}
             {guide.keyPoints?.length ? (
               <section className="guide__section guide__keypoints" aria-labelledby="key-points">

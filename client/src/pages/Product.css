@@ -34,6 +34,12 @@
   }
 }
 
+.product__made {
+  margin: 0 0 16px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
 .product__chips {
   display: flex;
   flex-wrap: wrap;

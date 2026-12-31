@@ -14,6 +14,40 @@ Actions `.github/workflows/deploy.yml` on push to main and daily at 19:00 IST; I
 Note: a local build writes `localhost` into robots.txt/sitemap (no VITE_SITE_URL); the deployed
 build uses the real domain (checked live 26 Oct).
 
+## 31 Dec 2026 (audit fixes from the owner's SEO audit report, score 79/100)
+
+**Changed (PR, not merged)**
+- Home: a large H1 "Needle Punched Felt & Geotextile Exporter, Jaipur, India" with
+  "100 – 1200 GSM, rolls 5.0 – 5.2 m wide, made to your specification." under it (the small
+  label stays as a <p>). Home title now "Nonwoven Felt & Geotextile Exporter, India | Kiran
+  Nonwovens" (60 chars). Intro says Kiran Nonwovens supplies and exports material produced at
+  the partner's plant, Miracle Nonwoven Industries, Phagi, Jaipur.
+- Product pages: a line naming the partner plant (linked to /manufacturing) and the sample
+  offer; Product schema now has manufacturer = Miracle Nonwoven Industries (brand stays Kiran
+  Nonwovens) and the product image.
+- Titles: the brand is added only when the whole title fits in 60 characters; otherwise the
+  page's own words are kept. Smoke now fails a title over 60 (entities counted as one character).
+  This reverses the 26 Oct backlog note, on the audit's advice.
+- Internal links: every product page lists up to 8 buyer guides that name it (spread so a guide
+  shown on one product goes to the next product that names it); every guide links its product
+  page at the top of the body. 14 low-linked guides added to the related lists of close guides.
+  Lowest guide now has 5 internal links (was 4); 2 guides at 5, the rest 6+.
+- Images: product and business-area photos also as WebP (all 120 KB or less, 900 / 1100 px
+  wide), used by the local catalogue; JPGs kept. Pictures have width/height; the product photo
+  loads first. Home videos re-encoded: hero.mp4 3.9 MB to 1.1 MB, manufacturing.mp4 4.1 MB to
+  1.1 MB, the two -mobile clips about 1.1 MB each. The manufacturing video was already lazy.
+
+**Not done (needs the owner)**
+- Quality and proof page: plant photos, test reports, registration details, customer stories.
+- Author page for Ranjeet Sharma: role, experience, photo.
+- sameAs in Organization markup: only after real profiles exist (GBP, LinkedIn, IndiaMART...).
+- http://www double redirect: the app already does one 301; the first hop is Hostinger's Force
+  HTTPS setting.
+- Products in MongoDB still hold their old text and .jpg paths until re-seeded or edited in /hq;
+  the prerendered HTML uses the local catalogue.
+- Category page merge (/business-areas/* into /products/*) and the two-month pause on new
+  guides: left for the owner to decide.
+
 ## Pending for owner
 - [ ] Search Console: paste last 28 days (Queries + Pages: clicks, impressions, CTR, position) for the Monday review
 - [ ] TradeIndia: GST, year of establishment, export markets, photos; then paste and send the profile URL
