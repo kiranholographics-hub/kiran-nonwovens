@@ -90,11 +90,11 @@ export const LANDING = {
         a: 'We are an exporter working with a manufacturing partner. Miracle Nonwoven Industries makes the material at its plant in Phagi, Jaipur, against the specification agreed with each buyer.',
       },
       {
-        q: 'What GSM and width can you make?',
+        q: 'What GSM and width can you supply?',
         a: '100 to 1200 GSM, in roll widths of 5.0–5.2 m, slit narrower if your layout needs it. Your specification sets the weight; [roll weight and coverage](/guides/geotextile-roll-weight-and-coverage) shows how to work out quantity.',
       },
       {
-        q: 'Do you make woven geotextile or geogrid?',
+        q: 'Do you supply woven geotextile or geogrid?',
         a: 'No. We supply needle punched and thermal bonded nonwoven fabric only.',
       },
       {
@@ -106,10 +106,48 @@ export const LANDING = {
         a: 'Yes, free, to any location. How long a sample takes to reach you depends on where you are.',
       },
       {
+        q: 'Can you ship nonwoven geotextile outside India?',
+        a: 'Yes. We export to buyers worldwide. Agree the trade term (for example FOB or CIF) and the documents your bank and customs need before production; the [import guide](/guides/how-to-import-nonwoven-felt-from-india) walks through the steps.',
+      },
+      {
+        q: 'Which test method will the values be reported to?',
+        a: 'The one your specification names, ISO / EN or ASTM, tested by an independent laboratory. Tell us the method before production, because ISO and ASTM results for the same property are not directly comparable.',
+      },
+      {
         q: 'Do you supply geotextile to buyers within India?',
         a: 'Yes. Our office is in Adarsh Nagar, Jaipur, Rajasthan, and the fabric is made at our partner’s plant in Phagi, Jaipur. Send the application, grade, quantity and delivery location through the [enquiry form](/contact#enquiry); the [India page](/india) covers domestic orders.',
       },
     ],
+    buyers: {
+      title: 'Buying nonwoven geotextile from outside India',
+      intro: [
+        'This section is for buyers outside India: importers, contractors and distributors who need roll stock to a project specification. Below are the points an overseas buyer usually settles before the first order, and where on this site each is answered.',
+      ],
+      steps: [
+        '**Specification and sample.** Send the application, fibre, GSM, width and any test values your specification names. Samples are free to any location, so the fabric can be checked against the specification before bulk.',
+        '**Test methods.** Say which method each value is tested to, ISO / EN or ASTM, because the two give different numbers for the “same” property. The table below lists the common pairs; the [test methods guide](/guides/geotextile-test-methods-explained) explains each.',
+        '**Trade terms.** Agree where our responsibility ends, for example FOB an Indian port or CIF your port. The [Incoterms guide](/guides/incoterms-nonwoven-felt-india) sets out what each term covers.',
+        '**Container loading.** Roll count and weight per container depend on GSM, width, roll length and how tightly the roll is wound. The [rolls per container calculator](/guides/rolls-per-container-nonwoven-felt-india) gives a first figure for a 20 ft, 40 ft or 40 ft high cube.',
+        '**HS code.** Confirm the code with your customs broker. The [HS code guide](/guides/hs-code-nonwoven-felt-geotextile) shows how the nonwoven headings split.',
+        '**Documents.** A commercial invoice, packing list, bill of lading and certificate of origin travel with the goods; your bank, customs or specification may add more. See [export documents](/guides/export-documents-nonwoven-geotextile-india) and the step-by-step [import guide](/guides/how-to-import-nonwoven-felt-from-india).',
+      ],
+      testTitle: 'Common geotextile test methods: ISO / EN and ASTM',
+      testHead: ['Property', 'ISO / EN method', 'ASTM method'],
+      testRows: [
+        ['Mass per unit area (GSM)', 'ISO 9864', 'ASTM D5261'],
+        ['Thickness', 'ISO 9863-1', 'ASTM D5199'],
+        ['Wide-width tensile strength', 'ISO 10319', 'ASTM D4595'],
+        ['Grab tensile strength', '(no direct ISO equivalent)', 'ASTM D4632'],
+        ['Static puncture (CBR)', 'ISO 12236', 'ASTM D6241'],
+        ['Opening size', 'ISO 12956 (O90)', 'ASTM D4751 (AOS)'],
+        ['Water flow through the plane', 'ISO 11058', 'ASTM D4491 (permittivity)'],
+      ],
+      testNote:
+        'Test values come from an independent laboratory, to the method your specification names; confirm the current edition of each standard with your engineer.',
+      ozTitle: 'GSM in ounces per square yard',
+      ozText:
+        'US specifications often give weight in oz/yd². One oz/yd² is about 33.9 g/m², so 150 GSM is about 4.4 oz/yd², 200 GSM about 5.9, 300 GSM about 8.8 and 400 GSM about 11.8. The [GSM to oz/yd² converter](/guides/gsm-to-oz-geotextile-conversion) works out any other weight.',
+    },
     faqTitle: 'Nonwoven geotextile: common questions',
   },
 
