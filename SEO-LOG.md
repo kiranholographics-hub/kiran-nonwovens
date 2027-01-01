@@ -63,6 +63,26 @@ build uses the real domain (checked live 26 Oct).
   plant: Miracle Nonwoven Industries, Phagi, Jaipur." (Hindi guides in Hindi), linked to
   /manufacturing.
 
+## 1 Jan 2027 (Friday: page upgrade 1 of the 2027 plan)
+
+- /non-woven-geotextile-manufacturer-india upgraded for overseas buyers. Under "How an order
+  works": a "Buying nonwoven geotextile from outside India" block (specification and free sample,
+  test method, trade terms, container loading, HS code, documents, each linking its guide), an
+  ISO / EN vs ASTM test-method table (same pairs as the test methods guide), and GSM in oz/yd²
+  (150 → 4.4, 200 → 5.9, 300 → 8.8, 400 → 11.8; 1 oz/yd² = 33.906 g/m²).
+- Two FAQs added (shipping outside India; which test method) and two questions now say
+  "supply" instead of "make". No new claim: no MOQ, price, lead time or certificate.
+
+## Upgrade progress (2027 plan, Tue/Fri)
+
+- [x] 1. /non-woven-geotextile-manufacturer-india (1 Jan)
+- [ ] 2. /needle-punched-felt-india
+- [ ] 3. /filter-felt-manufacturer-india
+- [ ] 4. /automotive-felt-manufacturer-india
+- [ ] 5. /polyester-felt-manufacturer-india
+- [ ] 6–11. export region pages, one per run
+- [ ] 12+. top guides by Search Console impressions
+
 ## Pending for owner
 - [ ] Search Console: paste last 28 days (Queries + Pages: clicks, impressions, CTR, position) for the Monday review
 - [ ] TradeIndia: GST, year of establishment, export markets, photos; then paste and send the profile URL

@@ -15,6 +15,7 @@ import { LANDING_LIST } from '../data/landing.js';
 import { PARTNER } from '../data/locations.js';
 import { plain } from '../data/seo.js';
 import { VIDEOS, breadcrumbLd, collectionLd, faqLd } from '../lib.js';
+import './Guide.css';
 
 const CAPABILITY = {
   process: 'Needle punched (thermal bonded where the job needs it)',
@@ -140,6 +141,46 @@ export default function Landing({ page }) {
           <div style={{ marginTop: 14 }}>
             <OrderingTable caption={`Ordering terms: ${page.trailLabel.toLowerCase()}`} />
           </div>
+          {page.buyers && (
+            <>
+              <h3 style={{ marginTop: 28 }}>{page.buyers.title}</h3>
+              {page.buyers.intro.map((t) => (
+                <p key={t} style={{ marginTop: 10 }}>
+                  <RichText text={t} />
+                </p>
+              ))}
+              <div style={{ marginTop: 14 }}>
+                <RuledList items={page.buyers.steps.map((t) => <RichText key={t} text={t} />)} />
+              </div>
+              <h3 style={{ marginTop: 28 }}>{page.buyers.testTitle}</h3>
+              <div className="guide__table">
+                <table>
+                  <thead>
+                    <tr>
+                      {page.buyers.testHead.map((h) => (
+                        <th key={h} scope="col">{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {page.buyers.testRows.map(([prop, ...cells]) => (
+                      <tr key={prop}>
+                        <th scope="row">{prop}</th>
+                        {cells.map((c, i) => (
+                          <td key={i}>{c}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <Note>{page.buyers.testNote}</Note>
+              <h3 style={{ marginTop: 28 }}>{page.buyers.ozTitle}</h3>
+              <p style={{ marginTop: 8 }}>
+                <RichText text={page.buyers.ozText} />
+              </p>
+            </>
+          )}
         </div>
       </section>
 
